@@ -2419,6 +2419,7 @@ body {
   .v11-direction-item { grid-template-columns: 40px minmax(0, 1fr); }
 }
 
+/* styles-v12.css */
 /* 60/40 topic redesign · strategy-first */
 .v12-6040-page { --c-tech:#4b63d3; --c-income:#178267; --c-barbell:#c46b2b; --c-balanced:#7256a8; padding-bottom:0; }
 .v12-6040-hero {
@@ -5384,42 +5385,33 @@ window.__etfHighData = {"meta":{"title":"ETF 创新高","asOf":"2026-11-25","mai
     PortalPortfolioBoard
   };
 })();
-/* etf-6040-v9.js */
-function ETF6040Value({
-  value
+/* etf-6040-v12.js */
+// etf-6040-v12.jsx · 60/40 ETF 策略分类版（strategy-first redesign）
+// 由 deploy_dist 里的 V12 压缩组件还原为 JSX 源码，纳入正式构建流程。
+// 挂载为 window.ETF6040V9，与 app-v11.jsx 的引用保持一致。
+
+function ETF6040ValueV12({
+  value,
+  signed = true
 }) {
-  const cls = value > 0 ? "positive" : value < 0 ? "negative" : "";
+  if (value === null || value === undefined || !Number.isFinite(Number(value))) {
+    return /*#__PURE__*/React.createElement("span", {
+      className: "v12-number"
+    }, "\u2014");
+  }
+  const number = Number(value);
+  const cls = number > 0 ? "positive" : number < 0 ? "negative" : "";
   return /*#__PURE__*/React.createElement("span", {
-    className: `v9-return ${cls}`
-  }, value > 0 ? "+" : "", value.toFixed(2), "%");
+    className: `v9-return v12-number ${cls}`
+  }, signed && number > 0 ? "+" : "", number.toFixed(2), "%");
 }
-const ETF6040_HIGH_KEYS = ["d5", "d20", "h120", "history"];
-function ETF6040HighRow(code) {
-  return (window.__etfHighData?.rows || []).find(row => row.code === code);
+function ETF6040CategoryV12(data, key) {
+  return data.categories.find(item => item.key === key);
 }
-function ETF6040HighSignals({
-  code
-}) {
-  const row = ETF6040HighRow(code);
-  const periods = window.__etfHighData?.periods || {};
-  const active = ETF6040_HIGH_KEYS.filter(key => row?.signals?.[key]?.hit);
-  if (!active.length) return /*#__PURE__*/React.createElement("div", {
-    className: "v9-high-signals"
-  }, /*#__PURE__*/React.createElement("small", null, "\u6682\u65E0\u65B0\u9AD8\u4FE1\u53F7"));
-  return /*#__PURE__*/React.createElement("div", {
-    className: "v9-high-signals"
-  }, active.map(key => /*#__PURE__*/React.createElement("span", {
-    key: key
-  }, periods[key]?.label || key)));
-}
-function ETF6040HighCount(products, period = "d20") {
-  return products.filter(item => ETF6040HighRow(item.code)?.signals?.[period]?.hit).length;
-}
-function ETF6040PortalEntry({
+function ETF6040PortalEntryV12({
   onOpen
 }) {
   const data = window.__etf6040Data;
-  const candidate = data.candidate;
   const leaders = [...data.products].sort((a, b) => b.ytd - a.ytd).slice(0, 3);
   return /*#__PURE__*/React.createElement("section", {
     className: "v5-portal-section v9-6040-entry",
@@ -5430,283 +5422,203 @@ function ETF6040PortalEntry({
     className: "v2-eyebrow"
   }, "CROSS-MARKET ETF SPECIAL"), /*#__PURE__*/React.createElement("h2", {
     id: "portal-6040-title"
-  }, "\u6E2F\u80A1\u901A 60/40 ETF"), /*#__PURE__*/React.createElement("p", null, "\u5DF2\u7EB3\u5165\u4EA7\u54C1\u6A2A\u5411\u6BD4\u8F83\uFF1A\u4ECE\u8DE8\u5E02\u573A\u65B9\u5411\u3001\u6536\u76CA\u8868\u73B0\u5230\u89C4\u6A21\u4E0E\u8DDF\u8E2A\u6307\u6570\uFF1B\u672C\u671F\u62DF\u540D\u5355\u53E6\u884C\u5217\u793A\u3002"), /*#__PURE__*/React.createElement("div", {
+  }, "\u6E2F\u80A1\u901A 60/40 ETF"), /*#__PURE__*/React.createElement("p", null, "13 \u53EA\u8DE8\u5E02\u573A ETF \u6309\u7B56\u7565\u6027\u8D28\u5206\u6210\u79D1\u6280\u3001\u7EA2\u5229\u4E0E\u73B0\u91D1\u6D41\u3001\u54D1\u94C3\u4E09\u7C7B\u3002"), /*#__PURE__*/React.createElement("div", {
     className: "v9-entry-stats"
-  }, /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.products.length), "\u53EA\u5DF2\u5165\u901A"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, "5"), "\u7C7B\u8DE8\u5E02\u573A\u4E3B\u9898"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, (data.proposed || []).length), "\u53EA\u672C\u671F\u62DF\u7EB3\u5165*"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, ETF6040HighCount([...data.products, ...(data.proposed || [])])), "\u53EA20\u65E5\u65B0\u9AD8")), /*#__PURE__*/React.createElement("button", {
+  }, /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.products.length), "\u53EA\u4EA7\u54C1"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.categories.length), "\u7C7B\u7B56\u7565"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.findings[0].metric), "\u6536\u76CA\u9996\u5C3E\u5DEE"), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.meta.asOf), "\u6570\u636E\u622A\u6B62")), /*#__PURE__*/React.createElement("button", {
     type: "button",
     className: "v9-entry-cta",
     onClick: onOpen
-  }, "\u8FDB\u5165\u4E13\u9898\u6BD4\u8F83 ", /*#__PURE__*/React.createElement("span", {
-    "aria-hidden": "true"
-  }, "\u2192")), /*#__PURE__*/React.createElement("small", null, "* \u62DF\u540D\u5355\u5DF2\u516C\u544A\uFF08\u4E2D\u6295\u4FE1\u30142026\u301564\u53F7\uFF09\uFF0C2026-11-09 \u8D77\u751F\u6548\u3002")), /*#__PURE__*/React.createElement("div", {
+  }, "\u8FDB\u5165\u4E13\u9898\u6BD4\u8F83"), /*#__PURE__*/React.createElement("small", null, "\u5206\u7C7B\u53E3\u5F84\uFF1A\u7B56\u7565\u6027\u8D28\uFF0C\u800C\u975E\u5355\u7EAF\u6309\u5883\u5916\u5E02\u573A\u5212\u5206\u3002")), /*#__PURE__*/React.createElement("div", {
     className: "v9-entry-board",
     "aria-label": "\u5E74\u5185\u8868\u73B0\u524D\u4E09"
   }, /*#__PURE__*/React.createElement("div", {
     className: "v9-entry-board-head"
-  }, /*#__PURE__*/React.createElement("span", null, "\u5E74\u5185\u8868\u73B0"), /*#__PURE__*/React.createElement("em", null, "\u5DF2\u7EB3\u5165\u4EA7\u54C1 \xB7 \u4EF7\u683C\u6DA8\u8DCC\u5E45\u53E3\u5F84")), leaders.map((item, index) => /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement("span", null, "\u5E74\u5185\u8868\u73B0"), /*#__PURE__*/React.createElement("em", null, "\u6309\u7B56\u7565\u5206\u7C7B\u540E\u518D\u6BD4\u8F83")), leaders.map((item, index) => /*#__PURE__*/React.createElement("div", {
     className: "v9-entry-rank",
     key: item.code
-  }, /*#__PURE__*/React.createElement("b", null, "0", index + 1), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, item.name), /*#__PURE__*/React.createElement("small", null, item.code, " \xB7 ", item.market)), /*#__PURE__*/React.createElement(ETF6040Value, {
+  }, /*#__PURE__*/React.createElement("b", null, "0", index + 1), /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, item.name), /*#__PURE__*/React.createElement("small", null, item.code, " \xB7 ", ETF6040CategoryV12(data, item.category)?.label)), /*#__PURE__*/React.createElement(ETF6040ValueV12, {
     value: item.ytd
   }))), /*#__PURE__*/React.createElement("div", {
-    className: "v9-entry-candidate"
-  }, /*#__PURE__*/React.createElement("span", null, "2026 \u5E74 11 \u6708\u62DF\u7EB3\u5165"), /*#__PURE__*/React.createElement("strong", null, candidate.code, " ", candidate.name), /*#__PURE__*/React.createElement("em", null, candidate.level), /*#__PURE__*/React.createElement("small", null, "\u4E0A\u5E02\u65E5\u671F\uFF1A", candidate.listingDate), /*#__PURE__*/React.createElement("small", null, "\u672C\u8F6E\u72B6\u6001\uFF1A", candidate.status))));
+    className: "v12-entry-strategies"
+  }, data.categories.map(category => /*#__PURE__*/React.createElement("div", {
+    className: "v12-entry-strategy",
+    key: category.key
+  }, /*#__PURE__*/React.createElement("b", null, category.label), /*#__PURE__*/React.createElement("span", null, data.products.filter(item => item.category === category.key).length, " \u53EA"))))));
 }
-function ETF6040Review({
-  review
-}) {
-  const steps = [["01", "数据截止", review.cutoff, "半年度检讨取样日"], ["02", "名单公告", review.announcement, "已公告 · 中投信〔2026〕64号"], ["03", "调整生效", review.effective, "名单已公告，待生效"]];
-  return /*#__PURE__*/React.createElement("section", {
-    className: "v9-review",
-    "aria-labelledby": "v9-review-title"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "v9-section-head"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "v2-eyebrow"
-  }, "NEXT REVIEW"), /*#__PURE__*/React.createElement("h2", {
-    id: "v9-review-title"
-  }, "\u4E0B\u4E00\u6B21\u6E2F\u80A1\u901A ETF \u8C03\u6574")), /*#__PURE__*/React.createElement("p", null, review.status)), /*#__PURE__*/React.createElement("ol", null, steps.map(([n, title, date, note], index) => /*#__PURE__*/React.createElement("li", {
-    className: index === 2 ? "active" : "",
-    key: title
-  }, /*#__PURE__*/React.createElement("span", null, n), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("small", null, title), /*#__PURE__*/React.createElement("strong", null, date), /*#__PURE__*/React.createElement("p", null, note))))), /*#__PURE__*/React.createElement("div", {
-    className: "v9-review-links"
-  }, /*#__PURE__*/React.createElement("a", {
-    href: review.noticeUrl,
-    target: "_blank",
-    rel: "noreferrer"
-  }, "\u67E5\u770B\u4E0A\u4EA4\u6240\u8C03\u6574\u516C\u544A \u2197"), /*#__PURE__*/React.createElement("a", {
-    href: review.ruleUrl,
-    target: "_blank",
-    rel: "noreferrer"
-  }, "\u6E2F\u4EA4\u6240\u5B9A\u671F\u68C0\u8BA8\u89C4\u5219 \u2197")));
-}
-function ETF6040Inclusions({
-  inclusions,
-  proposed
+function ETF6040StrategyMapV12({
+  data
 }) {
   return /*#__PURE__*/React.createElement("section", {
-    className: "v9-inclusions",
-    "aria-labelledby": "v9-inclusions-title"
+    className: "v12-section v12-section-shell",
+    "aria-labelledby": "v12-strategy-title"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "v9-section-head"
+    className: "v12-section-head"
   }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
     className: "v2-eyebrow"
-  }, "PROPOSED INCLUSIONS"), /*#__PURE__*/React.createElement("h2", {
-    id: "v9-inclusions-title"
-  }, "\u672C\u671F\u62DF\u540D\u5355")), /*#__PURE__*/React.createElement("p", null, inclusions.notice, " \xB7 \u5168\u5E02\u573A\u8C03\u5165 ", inclusions.total, " \u53EA\uFF0C\u5176\u4E2D\u6E2F / \u5916\u8DE8\u5E02\u573A ", proposed.length, " \u53EA\uFF1B", inclusions.effective, " \u8D77\u751F\u6548\uFF0C\u7EB3\u5165\u540E\u6E2F\u80A1\u901A\u5408\u8D44\u683C ETF \u589E\u81F3 ", inclusions.universeAfter, " \u53EA\uFF0C\u8986\u76D6 ", inclusions.issuers, " \u5BB6\u53D1\u884C\u4EBA\u3002")), /*#__PURE__*/React.createElement("div", {
-    className: "v9-inclusions-grid"
-  }, proposed.map(item => /*#__PURE__*/React.createElement("article", {
-    className: "v9-inclusion",
-    key: item.code
-  }, /*#__PURE__*/React.createElement("code", null, item.code), /*#__PURE__*/React.createElement("strong", null, item.name), /*#__PURE__*/React.createElement("span", {
-    className: "v9-market-tag"
-  }, item.market), /*#__PURE__*/React.createElement("p", null, item.theme), /*#__PURE__*/React.createElement("div", {
-    className: "v9-inclusion-row"
-  }, /*#__PURE__*/React.createElement("span", null, "\u6700\u65B0\u89C4\u6A21"), /*#__PURE__*/React.createElement("strong", null, item.scale.toFixed(2), " \u4EBF")), /*#__PURE__*/React.createElement("div", {
-    className: "v9-inclusion-row"
-  }, /*#__PURE__*/React.createElement("span", null, "\u6210\u7ACB\u4EE5\u6765"), /*#__PURE__*/React.createElement(ETF6040Value, {
-    value: item.since
-  })), /*#__PURE__*/React.createElement(ETF6040HighSignals, {
-    code: item.code
-  }), /*#__PURE__*/React.createElement("em", {
-    className: item.weightVerified ? "verified" : ""
-  }, item.weightNote)))), /*#__PURE__*/React.createElement("p", {
-    className: "v9-inclusions-note"
-  }, inclusions.source, "\u3002", inclusions.note));
+  }, "STRATEGY MAP"), /*#__PURE__*/React.createElement("h2", {
+    id: "v12-strategy-title"
+  }, "\u4E09\u7C7B\u7B56\u7565\uFF0C\u4E09\u79CD\u7EC4\u5408\u89D2\u8272")), /*#__PURE__*/React.createElement("p", null, "\u540C\u6837\u662F 60/40 \u7ED3\u6784\uFF0C\u5883\u5916 40% \u7684\u8D44\u4EA7\u9009\u62E9\u4F1A\u8BA9\u6536\u76CA\u3001\u6CE2\u52A8\u548C\u56DE\u64A4\u8D70\u5411\u5B8C\u5168\u4E0D\u540C\u3002")), /*#__PURE__*/React.createElement("div", {
+    className: "v12-strategy-grid"
+  }, data.categories.map(category => {
+    const products = data.products.filter(item => item.category === category.key);
+    return /*#__PURE__*/React.createElement("article", {
+      className: "v12-strategy-card",
+      style: {
+        "--strategy-color": category.color
+      },
+      key: category.key
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "v12-strategy-card-head"
+    }, /*#__PURE__*/React.createElement("span", null, category.en, " \xB7 ", category.role), /*#__PURE__*/React.createElement("strong", null, products.length)), /*#__PURE__*/React.createElement("h3", null, category.label), /*#__PURE__*/React.createElement("p", null, category.description), /*#__PURE__*/React.createElement("div", {
+      className: "v12-strategy-metrics"
+    }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("small", null, "\u5E74\u5316\u6CE2\u52A8"), /*#__PURE__*/React.createElement("b", null, category.volatility)), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("small", null, "\u6700\u5927\u56DE\u64A4"), /*#__PURE__*/React.createElement("b", null, category.drawdown))), /*#__PURE__*/React.createElement("div", {
+      className: "v12-strategy-codes"
+    }, products.map(item => /*#__PURE__*/React.createElement("code", {
+      key: item.code
+    }, item.code.replace(".HK", "")))));
+  })));
 }
-function ETF6040Table({
-  products
+function ETF6040FindingsV12({
+  findings
 }) {
-  const [sortKey, setSortKey] = React.useState("ytd");
-  const [market, setMarket] = React.useState("全部");
-  const markets = ["全部", "港股 + 美股", "港股 + 韩国", "港股 + 日 / 澳"];
-  const rows = React.useMemo(() => [...products].filter(item => market === "全部" || item.market === market).sort((a, b) => b[sortKey] - a[sortKey]), [products, sortKey, market]);
   return /*#__PURE__*/React.createElement("section", {
-    className: "v9-comparison",
-    "aria-labelledby": "v9-comparison-title"
+    className: "v12-section",
+    "aria-labelledby": "v12-findings-title"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "v9-section-head"
+    className: "v12-section-head"
   }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
     className: "v2-eyebrow"
-  }, "PRODUCT COMPARISON"), /*#__PURE__*/React.createElement("h2", {
-    id: "v9-comparison-title"
-  }, products.length, " \u53EA\u5DF2\u7EB3\u5165 ETF \u6A2A\u5411\u6BD4\u8F83")), /*#__PURE__*/React.createElement("p", null, "\u5148\u770B\u65B9\u5411\uFF0C\u518D\u6BD4\u8F83\u8868\u73B0\u3001\u89C4\u6A21\u4E0E\u4EA7\u54C1\u5386\u53F2\u3002")), /*#__PURE__*/React.createElement("div", {
-    className: "v9-table-tools"
+  }, "KEY FINDINGS"), /*#__PURE__*/React.createElement("h2", {
+    id: "v12-findings-title"
+  }, "\u6536\u76CA\u6BD4\u8F83\u7684\u4E09\u6761\u7ED3\u8BBA")), /*#__PURE__*/React.createElement("p", null, "\u5148\u770B\u5DEE\u5F02\u6765\u81EA\u54EA\u91CC\uFF0C\u518D\u770B\u98CE\u9669\u8C03\u6574\u540E\u7684\u8D28\u91CF\u548C\u53EF\u9A8C\u8BC1\u5468\u671F\u3002")), /*#__PURE__*/React.createElement("div", {
+    className: "v12-findings"
+  }, findings.map((finding, index) => /*#__PURE__*/React.createElement("article", {
+    className: "v12-finding",
+    key: finding.metric
   }, /*#__PURE__*/React.createElement("div", {
-    role: "group",
-    "aria-label": "\u5E02\u573A\u7B5B\u9009"
-  }, markets.map(item => /*#__PURE__*/React.createElement("button", {
-    type: "button",
-    "aria-pressed": market === item,
-    onClick: () => setMarket(item),
-    key: item
-  }, item))), /*#__PURE__*/React.createElement("label", null, "\u6392\u5E8F", /*#__PURE__*/React.createElement("select", {
-    value: sortKey,
-    onChange: event => setSortKey(event.target.value)
-  }, /*#__PURE__*/React.createElement("option", {
-    value: "ytd"
-  }, "\u5E74\u5185\u6DA8\u8DCC\u5E45"), /*#__PURE__*/React.createElement("option", {
-    value: "since"
-  }, "\u6210\u7ACB\u4EE5\u6765\u56DE\u62A5"), /*#__PURE__*/React.createElement("option", {
-    value: "scale"
-  }, "\u6700\u65B0\u89C4\u6A21")))), /*#__PURE__*/React.createElement("div", {
-    className: "v9-table-scroll",
-    tabIndex: "0",
-    "aria-label": "\u53EF\u6A2A\u5411\u6EDA\u52A8\u768460/40 ETF\u6BD4\u8F83\u8868"
-  }, /*#__PURE__*/React.createElement("table", null, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("th", null, "\u4EA7\u54C1"), /*#__PURE__*/React.createElement("th", null, "\u8DE8\u5E02\u573A / \u4E3B\u9898"), /*#__PURE__*/React.createElement("th", null, "\u521B\u65B0\u9AD8"), /*#__PURE__*/React.createElement("th", null, "\u5E74\u5185"), /*#__PURE__*/React.createElement("th", null, "\u6210\u7ACB\u4EE5\u6765"), /*#__PURE__*/React.createElement("th", null, "\u89C4\u6A21"), /*#__PURE__*/React.createElement("th", null, "\u6210\u7ACB / \u7EB3\u5165"), /*#__PURE__*/React.createElement("th", null, "\u8DDF\u8E2A\u6307\u6570"))), /*#__PURE__*/React.createElement("tbody", null, rows.map(item => /*#__PURE__*/React.createElement("tr", {
-    key: item.code
-  }, /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("strong", null, item.name), /*#__PURE__*/React.createElement("code", null, item.code), /*#__PURE__*/React.createElement("small", null, item.manager)), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("span", {
-    className: "v9-market-tag"
-  }, item.market), /*#__PURE__*/React.createElement("p", null, item.theme)), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040HighSignals, {
-    code: item.code
-  })), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040Value, {
-    value: item.ytd
-  })), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040Value, {
-    value: item.since
-  })), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("strong", null, item.scale.toFixed(2)), /*#__PURE__*/React.createElement("small", null, "\u4EBF\u5143")), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("small", null, "\u6210\u7ACB ", item.inception), /*#__PURE__*/React.createElement("small", null, "\u7EB3\u5165 ", item.included)), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("strong", null, item.index), /*#__PURE__*/React.createElement("code", null, item.indexCode))))))), /*#__PURE__*/React.createElement("div", {
-    className: "v9-table-note"
-  }, /*#__PURE__*/React.createElement("p", null, "\u4EC5\u7EDF\u8BA1\u5DF2\u7EB3\u5165\u6E2F\u80A1\u901A\u7684 60/40 ETF\uFF1B2026-11-09 \u62DF\u7EB3\u5165 5 \u53EA\u89C1\u4E0A\u6587\u672C\u671F\u62DF\u540D\u5355\uFF0C\u751F\u6548\u524D\u4E0D\u8BA1\u5165\u3002\u6536\u76CA\u4E3A\u4EF7\u683C\u6DA8\u8DCC\u5E45\u53E3\u5F84\uFF08\u5E74\u5185 = 2025-12-31 \u6536\u76D8 \u2192 \u6700\u65B0\u6536\u76D8\uFF1B\u6210\u7ACB\u4EE5\u6765 = \u4E0A\u5E02\u9996\u65E5\u6536\u76D8 \u2192 \u6700\u65B0\u6536\u76D8\uFF09\uFF0C\u5404\u4EA7\u54C1\u4E0A\u5E02\u65F6\u95F4\u4E0D\u540C\uFF0C\u4E0D\u80FD\u76F4\u63A5\u89C6\u4E3A\u540C\u5468\u671F\u6392\u540D\uFF1B\u201C\u2014\u201D\u8868\u793A\u6E90\u8868\u672A\u63D0\u4F9B\u3002\u89C4\u6A21\u5355\u4F4D\u4E3A\u4EBF\u5143\u3002"), /*#__PURE__*/React.createElement("span", null, "\u6570\u636E\u6765\u6E90\uFF1AWind \u884C\u60C5\uFF08\u4EF7\u683C\u6DA8\u8DCC\u5E45\uFF0C\u622A\u81F3 2026-10-30 \u6536\u76D8\uFF09")));
+    className: "v12-finding-kicker"
+  }, /*#__PURE__*/React.createElement("span", null, "0", index + 1), /*#__PURE__*/React.createElement("b", null, finding.metric)), /*#__PURE__*/React.createElement("h3", null, finding.title), /*#__PURE__*/React.createElement("p", null, finding.text)))));
 }
-function ETF6040Page() {
-  const data = window.__etf6040Data;
-  const highMeta = window.__etfHighData?.meta || {};
-  return /*#__PURE__*/React.createElement("main", {
-    id: "main-content",
-    className: "v2-main v9-6040-page",
-    "data-screen-label": "60/40 ETF \u4E13\u9898\u7248 V9"
-  }, /*#__PURE__*/React.createElement("header", {
-    className: "v9-6040-hero"
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    className: "v2-kicker"
-  }, "HK STOCK CONNECT \xB7 60/40 ETF"), /*#__PURE__*/React.createElement("h1", null, "\u4E00\u5F20\u8868\uFF0C\u770B\u6E05", /*#__PURE__*/React.createElement("br", null), "\u8DE8\u5E02\u573A ETF\u3002"), /*#__PURE__*/React.createElement("p", null, data.meta.note)), /*#__PURE__*/React.createElement("aside", null, /*#__PURE__*/React.createElement("span", null, "\u4E13\u9898\u6837\u672C"), /*#__PURE__*/React.createElement("strong", null, data.products.length), /*#__PURE__*/React.createElement("p", null, "\u53EA\u5DF2\u7EB3\u5165\u6E2F\u80A1\u901A ETF"), /*#__PURE__*/React.createElement("dl", null, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", null, "\u4E3B\u5E02\u573A"), /*#__PURE__*/React.createElement("dd", null, "\u9999\u6E2F")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", null, "\u5916\u90E8\u5E02\u573A"), /*#__PURE__*/React.createElement("dd", null, "\u7F8E\u56FD / \u97E9\u56FD / \u65E5 / \u6FB3")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", null, "20\u65E5\u65B0\u9AD8"), /*#__PURE__*/React.createElement("dd", null, ETF6040HighCount(data.products), " \u53EA")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", null, "\u521B\u65B0\u9AD8\u884C\u60C5"), /*#__PURE__*/React.createElement("dd", null, highMeta.hk6040AsOf || "—")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", null, "\u4E13\u9898\u6570\u636E\u622A\u81F3"), /*#__PURE__*/React.createElement("dd", null, data.meta.asOf))))), /*#__PURE__*/React.createElement(ETF6040Review, {
-    review: data.review
-  }), /*#__PURE__*/React.createElement(ETF6040Inclusions, {
-    inclusions: data.inclusions,
-    proposed: data.proposed
-  }), /*#__PURE__*/React.createElement(ETF6040Table, {
-    products: data.products
-  }), /*#__PURE__*/React.createElement("footer", {
-    className: "v2-footer"
-  }, /*#__PURE__*/React.createElement("span", null, "ETF \u7814\u7A76\u5DE5\u5177\u7BB1 \xB7 60/40 ETF \u4E13\u9898"), /*#__PURE__*/React.createElement("span", null, "\u4EC5\u4F9B\u7814\u7A76\u53C2\u8003\uFF0C\u4E0D\u6784\u6210\u4EA7\u54C1\u63A8\u8350\u6216\u7EB3\u5165\u627F\u8BFA")));
-}
-window.ETF6040V9 = {
-  ETF6040PortalEntry,
-  ETF6040Page
-};
-
-/* etf-6040-v12.js · strategy-first redesign */
-function ETF6040ValueV12({value, signed = true}) {
-  if (value === null || value === undefined || !Number.isFinite(Number(value))) return /*#__PURE__*/React.createElement("span", {className:"v12-number"}, "—");
-  const number = Number(value);
-  const cls = number > 0 ? "positive" : number < 0 ? "negative" : "";
-  return /*#__PURE__*/React.createElement("span", {className:`v9-return v12-number ${cls}`}, signed && number > 0 ? "+" : "", number.toFixed(2), "%");
-}
-function ETF6040CategoryV12(data, key) {
-  return data.categories.find(item => item.key === key);
-}
-function ETF6040PortalEntryV12({onOpen}) {
-  const data = window.__etf6040Data;
-  const leaders = [...data.products].sort((a, b) => b.ytd - a.ytd).slice(0, 3);
-  return /*#__PURE__*/React.createElement("section", {className:"v5-portal-section v9-6040-entry", "aria-labelledby":"portal-6040-title"},
-    /*#__PURE__*/React.createElement("div", {className:"v9-entry-copy"},
-      /*#__PURE__*/React.createElement("div", {className:"v2-eyebrow"}, "CROSS-MARKET ETF SPECIAL"),
-      /*#__PURE__*/React.createElement("h2", {id:"portal-6040-title"}, "港股通 60/40 ETF"),
-      /*#__PURE__*/React.createElement("p", null, "13 只跨市场 ETF 按策略性质分成科技、红利与现金流、哑铃三类。"),
-      /*#__PURE__*/React.createElement("div", {className:"v9-entry-stats"},
-        /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.products.length), "只产品"),
-        /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.categories.length), "类策略"),
-        /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.findings[0].metric), "收益首尾差"),
-        /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, data.meta.asOf), "数据截止")),
-      /*#__PURE__*/React.createElement("button", {type:"button", className:"v9-entry-cta", onClick:onOpen}, "进入专题比较"),
-      /*#__PURE__*/React.createElement("small", null, "分类口径：策略性质，而非单纯按境外市场划分。")),
-    /*#__PURE__*/React.createElement("div", {className:"v9-entry-board", "aria-label":"年内表现前三"},
-      /*#__PURE__*/React.createElement("div", {className:"v9-entry-board-head"}, /*#__PURE__*/React.createElement("span", null, "年内表现"), /*#__PURE__*/React.createElement("em", null, "按策略分类后再比较")),
-      leaders.map((item, index) => /*#__PURE__*/React.createElement("div", {className:"v9-entry-rank", key:item.code},
-        /*#__PURE__*/React.createElement("b", null, "0", index + 1),
-        /*#__PURE__*/React.createElement("span", null, /*#__PURE__*/React.createElement("strong", null, item.name), /*#__PURE__*/React.createElement("small", null, item.code, " · ", ETF6040CategoryV12(data, item.category)?.label)),
-        /*#__PURE__*/React.createElement(ETF6040ValueV12, {value:item.ytd}))),
-      /*#__PURE__*/React.createElement("div", {className:"v12-entry-strategies"}, data.categories.map(category => /*#__PURE__*/React.createElement("div", {className:"v12-entry-strategy", key:category.key},
-        /*#__PURE__*/React.createElement("b", null, category.label),
-        /*#__PURE__*/React.createElement("span", null, data.products.filter(item => item.category === category.key).length, " 只"))))));
-}
-function ETF6040StrategyMapV12({data}) {
-  return /*#__PURE__*/React.createElement("section", {className:"v12-section v12-section-shell", "aria-labelledby":"v12-strategy-title"},
-    /*#__PURE__*/React.createElement("div", {className:"v12-section-head"},
-      /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {className:"v2-eyebrow"}, "STRATEGY MAP"), /*#__PURE__*/React.createElement("h2", {id:"v12-strategy-title"}, "三类策略，三种组合角色")),
-      /*#__PURE__*/React.createElement("p", null, "同样是 60/40 结构，境外 40% 的资产选择会让收益、波动和回撤走向完全不同。")),
-    /*#__PURE__*/React.createElement("div", {className:"v12-strategy-grid"}, data.categories.map(category => {
-      const products = data.products.filter(item => item.category === category.key);
-      return /*#__PURE__*/React.createElement("article", {className:"v12-strategy-card", style:{"--strategy-color":category.color}, key:category.key},
-        /*#__PURE__*/React.createElement("div", {className:"v12-strategy-card-head"}, /*#__PURE__*/React.createElement("span", null, category.en, " · ", category.role), /*#__PURE__*/React.createElement("strong", null, products.length)),
-        /*#__PURE__*/React.createElement("h3", null, category.label), /*#__PURE__*/React.createElement("p", null, category.description),
-        /*#__PURE__*/React.createElement("div", {className:"v12-strategy-metrics"},
-          /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("small", null, "年化波动"), /*#__PURE__*/React.createElement("b", null, category.volatility)),
-          /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("small", null, "最大回撤"), /*#__PURE__*/React.createElement("b", null, category.drawdown))),
-        /*#__PURE__*/React.createElement("div", {className:"v12-strategy-codes"}, products.map(item => /*#__PURE__*/React.createElement("code", {key:item.code}, item.code.replace(".HK", "")))));
-    })));
-}
-function ETF6040FindingsV12({findings}) {
-  return /*#__PURE__*/React.createElement("section", {className:"v12-section", "aria-labelledby":"v12-findings-title"},
-    /*#__PURE__*/React.createElement("div", {className:"v12-section-head"},
-      /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {className:"v2-eyebrow"}, "KEY FINDINGS"), /*#__PURE__*/React.createElement("h2", {id:"v12-findings-title"}, "收益比较的三条结论")),
-      /*#__PURE__*/React.createElement("p", null, "先看差异来自哪里，再看风险调整后的质量和可验证周期。")),
-    /*#__PURE__*/React.createElement("div", {className:"v12-findings"}, findings.map((finding, index) => /*#__PURE__*/React.createElement("article", {className:"v12-finding", key:finding.metric},
-      /*#__PURE__*/React.createElement("div", {className:"v12-finding-kicker"}, /*#__PURE__*/React.createElement("span", null, `0${index + 1}`), /*#__PURE__*/React.createElement("b", null, finding.metric)),
-      /*#__PURE__*/React.createElement("h3", null, finding.title), /*#__PURE__*/React.createElement("p", null, finding.text)))));
-}
-function ETF6040TableV12({data}) {
+function ETF6040TableV12({
+  data
+}) {
   const [sortKey, setSortKey] = React.useState("ytd");
   const [activeCategory, setActiveCategory] = React.useState("all");
   const sorter = (a, b) => sortKey === "vol" ? a.vol - b.vol : b[sortKey] - a[sortKey];
   const categories = activeCategory === "all" ? data.categories : data.categories.filter(item => item.key === activeCategory);
   const bestYtd = Math.max(...data.products.map(item => item.ytd).filter(Number.isFinite));
   const smallestDrawdown = Math.max(...data.products.map(item => item.drawdown).filter(Number.isFinite));
-  return /*#__PURE__*/React.createElement("section", {className:"v12-comparison", "aria-labelledby":"v12-comparison-title"},
-    /*#__PURE__*/React.createElement("div", {className:"v12-section-head"},
-      /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {className:"v2-eyebrow"}, "PRODUCT COMPARISON"), /*#__PURE__*/React.createElement("h2", {id:"v12-comparison-title"}, data.products.length, " 只 ETF 按策略分组")),
-      /*#__PURE__*/React.createElement("p", null, "同类先比收益与风险，再跨类看组合角色，避免把不同性质的产品混在一张排行榜里。")),
-    /*#__PURE__*/React.createElement("div", {className:"v12-table-tools"},
-      /*#__PURE__*/React.createElement("div", {role:"group", "aria-label":"策略类型筛选"}, [{key:"all", label:"全部策略"}, ...data.categories].map(item => /*#__PURE__*/React.createElement("button", {type:"button", "aria-pressed":activeCategory === item.key, onClick:() => setActiveCategory(item.key), key:item.key}, item.label))),
-      /*#__PURE__*/React.createElement("label", null, "组内排序", /*#__PURE__*/React.createElement("select", {value:sortKey, onChange:event => setSortKey(event.target.value)},
-        /*#__PURE__*/React.createElement("option", {value:"ytd"}, "今年以来"),
-        /*#__PURE__*/React.createElement("option", {value:"vol"}, "年化波动（低到高）"),
-        /*#__PURE__*/React.createElement("option", {value:"drawdown"}, "最大回撤（小到大）"),
-        /*#__PURE__*/React.createElement("option", {value:"scale"}, "规模")))),
-    categories.map(category => {
-      const rows = data.products.filter(item => item.category === category.key).sort(sorter);
-      return /*#__PURE__*/React.createElement("section", {className:"v12-group", style:{"--strategy-color":category.color}, key:category.key, "aria-labelledby":`v12-group-${category.key}`},
-        /*#__PURE__*/React.createElement("div", {className:"v12-group-head"},
-          /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {id:`v12-group-${category.key}`}, category.label), /*#__PURE__*/React.createElement("b", null, rows.length, " 只 · ", category.role)),
-          /*#__PURE__*/React.createElement("p", null, "波动 ", category.volatility, " · 回撤 ", category.drawdown)),
-        /*#__PURE__*/React.createElement("div", {className:"v12-table-scroll", tabIndex:"0", "aria-label":`${category.label} ETF 对比表`},
-          /*#__PURE__*/React.createElement("table", null,
-            /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, ["产品", "海外 40% 方向", "今年以来", "成立以来", "年化波动", "最大回撤", "规模", "管理费率"].map(label => /*#__PURE__*/React.createElement("th", {key:label}, label)))),
-            /*#__PURE__*/React.createElement("tbody", null, rows.map(item => /*#__PURE__*/React.createElement("tr", {className:item.focus ? "v12-focus-row" : undefined, key:item.code},
-              /*#__PURE__*/React.createElement("td", {className:"v12-product"}, /*#__PURE__*/React.createElement("strong", null, item.name), item.localHongKong && /*#__PURE__*/React.createElement("span", {className:"v12-product-badge"}, "港股本地股"), item.focus && /*#__PURE__*/React.createElement("span", {className:"v12-focus-badge"}, "重点关注"), /*#__PURE__*/React.createElement("code", null, item.code), /*#__PURE__*/React.createElement("small", null, "成立 ", item.inception)),
-              /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("div", {className:"v12-overseas-direction"}, item.overseas), /*#__PURE__*/React.createElement("small", {className:"v12-overseas-leaders"}, /*#__PURE__*/React.createElement("b", null, "代表："), item.leaders)),
-              /*#__PURE__*/React.createElement("td", {className:item.ytd === bestYtd ? "v12-metric-highlight" : undefined}, /*#__PURE__*/React.createElement(ETF6040ValueV12, {value:item.ytd}), item.ytd === bestYtd && /*#__PURE__*/React.createElement("span", {className:"v12-metric-badge v12-metric-badge--return"}, "年内收益最高")),
-              /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040ValueV12, {value:item.since})),
-              /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040ValueV12, {value:item.vol, signed:false})),
-              /*#__PURE__*/React.createElement("td", {className:item.drawdown === smallestDrawdown ? "v12-metric-highlight" : undefined}, /*#__PURE__*/React.createElement(ETF6040ValueV12, {value:item.drawdown, signed:false}), item.drawdown === smallestDrawdown && /*#__PURE__*/React.createElement("span", {className:"v12-metric-badge v12-metric-badge--drawdown"}, "回撤最小")),
-              /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("span", {className:"v12-number"}, item.scale.toFixed(2)), /*#__PURE__*/React.createElement("small", null, " 亿港元")),
-              /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040ValueV12, {value:item.fee, signed:false}))))))));
-    }),
-    /*#__PURE__*/React.createElement("div", {className:"v12-table-note"},
-      /*#__PURE__*/React.createElement("p", null, "标记按全部 13 只产品比较：收益看今年以来，回撤看最大回撤绝对值。3 月成立的产品仅约 8 个月历史，“今年以来”约等于“成立以来”。不同成立日的累计收益不宜直接作为同周期排名。代表公司根据基金管理人或指数编制方公开资料整理，实际持仓会随调仓变化。"),
-      /*#__PURE__*/React.createElement("span", null, data.meta.source)));
+  return /*#__PURE__*/React.createElement("section", {
+    className: "v12-comparison",
+    "aria-labelledby": "v12-comparison-title"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "v12-section-head"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "v2-eyebrow"
+  }, "PRODUCT COMPARISON"), /*#__PURE__*/React.createElement("h2", {
+    id: "v12-comparison-title"
+  }, data.products.length, " \u53EA ETF \u6309\u7B56\u7565\u5206\u7EC4")), /*#__PURE__*/React.createElement("p", null, "\u540C\u7C7B\u5148\u6BD4\u6536\u76CA\u4E0E\u98CE\u9669\uFF0C\u518D\u8DE8\u7C7B\u770B\u7EC4\u5408\u89D2\u8272\uFF0C\u907F\u514D\u628A\u4E0D\u540C\u6027\u8D28\u7684\u4EA7\u54C1\u6DF7\u5728\u4E00\u5F20\u6392\u884C\u699C\u91CC\u3002")), /*#__PURE__*/React.createElement("div", {
+    className: "v12-table-tools"
+  }, /*#__PURE__*/React.createElement("div", {
+    role: "group",
+    "aria-label": "\u7B56\u7565\u7C7B\u578B\u7B5B\u9009"
+  }, [{
+    key: "all",
+    label: "全部策略"
+  }, ...data.categories].map(item => /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    "aria-pressed": activeCategory === item.key,
+    onClick: () => setActiveCategory(item.key),
+    key: item.key
+  }, item.label))), /*#__PURE__*/React.createElement("label", null, "\u7EC4\u5185\u6392\u5E8F", /*#__PURE__*/React.createElement("select", {
+    value: sortKey,
+    onChange: event => setSortKey(event.target.value)
+  }, /*#__PURE__*/React.createElement("option", {
+    value: "ytd"
+  }, "\u4ECA\u5E74\u4EE5\u6765"), /*#__PURE__*/React.createElement("option", {
+    value: "vol"
+  }, "\u5E74\u5316\u6CE2\u52A8\uFF08\u4F4E\u5230\u9AD8\uFF09"), /*#__PURE__*/React.createElement("option", {
+    value: "drawdown"
+  }, "\u6700\u5927\u56DE\u64A4\uFF08\u5C0F\u5230\u5927\uFF09"), /*#__PURE__*/React.createElement("option", {
+    value: "scale"
+  }, "\u89C4\u6A21")))), categories.map(category => {
+    const rows = data.products.filter(item => item.category === category.key).sort(sorter);
+    return /*#__PURE__*/React.createElement("section", {
+      className: "v12-group",
+      style: {
+        "--strategy-color": category.color
+      },
+      key: category.key,
+      "aria-labelledby": `v12-group-${category.key}`
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "v12-group-head"
+    }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+      id: `v12-group-${category.key}`
+    }, category.label), /*#__PURE__*/React.createElement("b", null, rows.length, " \u53EA \xB7 ", category.role)), /*#__PURE__*/React.createElement("p", null, "\u6CE2\u52A8 ", category.volatility, " \xB7 \u56DE\u64A4 ", category.drawdown)), /*#__PURE__*/React.createElement("div", {
+      className: "v12-table-scroll",
+      tabIndex: "0",
+      "aria-label": `${category.label} ETF 对比表`
+    }, /*#__PURE__*/React.createElement("table", null, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, ["产品", "海外 40% 方向", "今年以来", "成立以来", "年化波动", "最大回撤", "规模", "管理费率"].map(label => /*#__PURE__*/React.createElement("th", {
+      key: label
+    }, label)))), /*#__PURE__*/React.createElement("tbody", null, rows.map(item => /*#__PURE__*/React.createElement("tr", {
+      className: item.focus ? "v12-focus-row" : undefined,
+      key: item.code
+    }, /*#__PURE__*/React.createElement("td", {
+      className: "v12-product"
+    }, /*#__PURE__*/React.createElement("strong", null, item.name), item.localHongKong && /*#__PURE__*/React.createElement("span", {
+      className: "v12-product-badge"
+    }, "\u6E2F\u80A1\u672C\u5730\u80A1"), item.focus && /*#__PURE__*/React.createElement("span", {
+      className: "v12-focus-badge"
+    }, "\u91CD\u70B9\u5173\u6CE8"), /*#__PURE__*/React.createElement("code", null, item.code), /*#__PURE__*/React.createElement("small", null, "\u6210\u7ACB ", item.inception)), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("div", {
+      className: "v12-overseas-direction"
+    }, item.overseas), /*#__PURE__*/React.createElement("small", {
+      className: "v12-overseas-leaders"
+    }, /*#__PURE__*/React.createElement("b", null, "\u4EE3\u8868\uFF1A"), item.leaders)), /*#__PURE__*/React.createElement("td", {
+      className: item.ytd === bestYtd ? "v12-metric-highlight" : undefined
+    }, /*#__PURE__*/React.createElement(ETF6040ValueV12, {
+      value: item.ytd
+    }), item.ytd === bestYtd && /*#__PURE__*/React.createElement("span", {
+      className: "v12-metric-badge v12-metric-badge--return"
+    }, "\u5E74\u5185\u6536\u76CA\u6700\u9AD8")), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040ValueV12, {
+      value: item.since
+    })), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040ValueV12, {
+      value: item.vol,
+      signed: false
+    })), /*#__PURE__*/React.createElement("td", {
+      className: item.drawdown === smallestDrawdown ? "v12-metric-highlight" : undefined
+    }, /*#__PURE__*/React.createElement(ETF6040ValueV12, {
+      value: item.drawdown,
+      signed: false
+    }), item.drawdown === smallestDrawdown && /*#__PURE__*/React.createElement("span", {
+      className: "v12-metric-badge v12-metric-badge--drawdown"
+    }, "\u56DE\u64A4\u6700\u5C0F")), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement("span", {
+      className: "v12-number"
+    }, item.scale.toFixed(2)), /*#__PURE__*/React.createElement("small", null, " \u4EBF\u6E2F\u5143")), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(ETF6040ValueV12, {
+      value: item.fee,
+      signed: false
+    }))))))));
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "v12-table-note"
+  }, /*#__PURE__*/React.createElement("p", null, "\u6807\u8BB0\u6309\u5168\u90E8 13 \u53EA\u4EA7\u54C1\u6BD4\u8F83\uFF1A\u6536\u76CA\u770B\u4ECA\u5E74\u4EE5\u6765\uFF0C\u56DE\u64A4\u770B\u6700\u5927\u56DE\u64A4\u7EDD\u5BF9\u503C\u30023 \u6708\u6210\u7ACB\u7684\u4EA7\u54C1\u4EC5\u7EA6 8 \u4E2A\u6708\u5386\u53F2\uFF0C\"\u4ECA\u5E74\u4EE5\u6765\"\u7EA6\u7B49\u4E8E\"\u6210\u7ACB\u4EE5\u6765\"\u3002\u4E0D\u540C\u6210\u7ACB\u65E5\u7684\u7D2F\u8BA1\u6536\u76CA\u4E0D\u5B9C\u76F4\u63A5\u4F5C\u4E3A\u540C\u5468\u671F\u6392\u540D\u3002\u4EE3\u8868\u516C\u53F8\u6839\u636E\u57FA\u91D1\u7BA1\u7406\u4EBA\u6216\u6307\u6570\u7F16\u5236\u65B9\u516C\u5F00\u8D44\u6599\u6574\u7406\uFF0C\u5B9E\u9645\u6301\u4ED3\u4F1A\u968F\u8C03\u4ED3\u53D8\u5316\u3002"), /*#__PURE__*/React.createElement("span", null, data.meta.source)));
 }
 function ETF6040PageV12() {
   const data = window.__etf6040Data;
-  return /*#__PURE__*/React.createElement("main", {id:"main-content", className:"v2-main v12-6040-page", "data-screen-label":"60/40 ETF 策略分类版"},
-    /*#__PURE__*/React.createElement("header", {className:"v12-6040-hero"},
-      /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {className:"v2-kicker"}, "HK STOCK CONNECT · 60/40 ETF"), /*#__PURE__*/React.createElement("h1", null, "先看策略，", /*#__PURE__*/React.createElement("br", null), "再看收益。"), /*#__PURE__*/React.createElement("p", null, data.meta.note)),
-      /*#__PURE__*/React.createElement("aside", {className:"v12-hero-ledger", "aria-label":"专题核心数据"},
-        /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "产品数量"), /*#__PURE__*/React.createElement("strong", null, data.products.length, " 只")),
-        /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "策略类型"), /*#__PURE__*/React.createElement("strong", null, data.categories.length, " 类")),
-        /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "年内首尾差"), /*#__PURE__*/React.createElement("strong", null, data.findings[0].metric)),
-        /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "数据截至"), /*#__PURE__*/React.createElement("strong", null, data.meta.asOf)))),
-    /*#__PURE__*/React.createElement(ETF6040TableV12, {data}),
-    /*#__PURE__*/React.createElement("footer", {className:"v2-footer"}, /*#__PURE__*/React.createElement("span", null, "ETF 研究工具箱 · 60/40 ETF 策略分类"), /*#__PURE__*/React.createElement("span", null, "基于公开数据的客观分析，不构成投资建议")));
+  return /*#__PURE__*/React.createElement("main", {
+    id: "main-content",
+    className: "v2-main v12-6040-page",
+    "data-screen-label": "60/40 ETF \u7B56\u7565\u5206\u7C7B\u7248"
+  }, /*#__PURE__*/React.createElement("header", {
+    className: "v12-6040-hero"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
+    className: "v2-kicker"
+  }, "HK STOCK CONNECT \xB7 60/40 ETF"), /*#__PURE__*/React.createElement("h1", null, "\u5148\u770B\u7B56\u7565\uFF0C", /*#__PURE__*/React.createElement("br", null), "\u518D\u770B\u6536\u76CA\u3002"), /*#__PURE__*/React.createElement("p", null, data.meta.note)), /*#__PURE__*/React.createElement("aside", {
+    className: "v12-hero-ledger",
+    "aria-label": "\u4E13\u9898\u6838\u5FC3\u6570\u636E"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "\u4EA7\u54C1\u6570\u91CF"), /*#__PURE__*/React.createElement("strong", null, data.products.length, " \u53EA")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "\u7B56\u7565\u7C7B\u578B"), /*#__PURE__*/React.createElement("strong", null, data.categories.length, " \u7C7B")), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "\u5E74\u5185\u9996\u5C3E\u5DEE"), /*#__PURE__*/React.createElement("strong", null, data.findings[0].metric)), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("span", null, "\u6570\u636E\u622A\u81F3"), /*#__PURE__*/React.createElement("strong", null, data.meta.asOf)))), /*#__PURE__*/React.createElement(ETF6040TableV12, {
+    data: data
+  }), /*#__PURE__*/React.createElement("footer", {
+    className: "v2-footer"
+  }, /*#__PURE__*/React.createElement("span", null, "ETF \u7814\u7A76\u5DE5\u5177\u7BB1 \xB7 60/40 ETF \u7B56\u7565\u5206\u7C7B"), /*#__PURE__*/React.createElement("span", null, "\u57FA\u4E8E\u516C\u5F00\u6570\u636E\u7684\u5BA2\u89C2\u5206\u6790\uFF0C\u4E0D\u6784\u6210\u6295\u8D44\u5EFA\u8BAE")));
 }
 window.ETF6040V9 = {
   ETF6040PortalEntry: ETF6040PortalEntryV12,
@@ -6014,7 +5926,7 @@ window.ETFHighsV11 = {
       label: "\u6708\u5EA6"
     }, insights.monthly.length, " \u5957\u673A\u6784\u7EC4\u5408 \xB7 ", insights.latestMonthlyDate, " \u751F\u6548"), /*#__PURE__*/React.createElement(SignalRow, {
       label: "\u4E13\u9898"
-    }, "60/40 \u8DE8\u5E02\u573A \xB7 ", topic?.products?.length || 0, " \u53EA\u4EA7\u54C1 \xB7 ", topic?.categories?.length || 0, " \u7C7B\u7B56\u7565\uFF08\u6570\u636E\u622A\u81F3 ", topic?.meta?.asOf || "—", "\uFF09"), /*#__PURE__*/React.createElement(SignalRow, {
+    }, "60/40 \u8DE8\u5E02\u573A \xB7 ", topic?.products?.length || 0, " \u53EA\u5DF2\u5165\u901A + ", (topic?.proposed || []).length, " \u53EA\u62DF\u7EB3\u5165\uFF08", topic?.review?.effective || "—", " \u751F\u6548\uFF09"), /*#__PURE__*/React.createElement(SignalRow, {
       label: "\u521B\u65B0\u9AD8"
     }, "20 \u65E5\u65B0\u9AD8 ", counts.d20 ?? "—", " \u53EA \xB7 \u5386\u53F2\u65B0\u9AD8 ", counts.history ?? "—", " \u53EA\uFF08", window.__etfHighData?.meta?.asOf || "—", "\uFF09")));
   }
@@ -6271,8 +6183,8 @@ window.ETFHighsV11 = {
     }, /*#__PURE__*/React.createElement(ToolCard, {
       eyebrow: "60/40 TOPIC",
       title: "60/40 \u8DE8\u5E02\u573A\u4E13\u9898",
-      desc: "\u9999\u6E2F\u4E0A\u5E02\u3001\u4EE5\u6E2F\u80A1\u4E3A\u4E3B\u5E76\u914D\u7F6E\u7EA6\u56DB\u6210\u5883\u5916\u80A1\u7968\u7684 ETF\uFF0C\u6309\u7B56\u7565\u6027\u8D28\u5206\u7C7B\u6BD4\u8F83\u3002",
-      stats: [[topic?.products?.length || 0, "只产品"], [topic?.categories?.length || 0, "类策略"], [topic?.meta?.asOf || "—", "数据截止"]],
+      desc: "\u6E2F\u80A1\u4E0A\u5E02\u3001\u4EE5\u6E2F\u80A1\u4E3A\u4E3B\u5E76\u914D\u7F6E\u5883\u5916\u8D44\u4EA7\u7684\u8DE8\u5E02\u573A ETF\uFF0C\u542B\u672C\u671F\u6E2F\u80A1\u901A\u540D\u5355\u53D8\u52A8\u3002",
+      stats: [[topic?.products?.length || 0, "只已入通"], [(topic?.proposed || []).length, "只本期拟纳入"], [topic?.review?.effective || "—", "拟名单生效"]],
       goLabel: "\u8FDB\u5165\u4E13\u9898",
       onOpen: on6040
     }), /*#__PURE__*/React.createElement(ToolCard, {
