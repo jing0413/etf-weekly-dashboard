@@ -6312,8 +6312,8 @@ window.ETFHighsV11 = {
       onOpen: () => onScreen({})
     }), /*#__PURE__*/React.createElement(ToolCard, {
       eyebrow: "INDEX ENHANCEMENT", title: "指数增强",
-      desc: "同一指数、同一期间，对照指数全收益、指增净值收益和超额。",
-      stats: [[56, "只增强 ETF"], [15, "组有全收益基准"], ["2026-12-02", "数据截至"]],
+      desc: "同一指数、同一期间，对照价格指数收益、指增净值收益和超额。",
+      stats: [[56, "只增强 ETF"], [16, "组有价格指数基准"], ["2026-12-02", "数据截至"]],
       goLabel: "查看指增", onOpen: () => { window.location.hash = "enhancement"; }
     })));
   }
@@ -6945,392 +6945,394 @@ function Footer({
   }, /*#__PURE__*/React.createElement("span", null, "ETF \u7814\u7A76\u5DE5\u5177\u7BB1 \xB7 \u5468\u5EA6\u4E0E\u6708\u5EA6\u7B56\u7565"), /*#__PURE__*/React.createElement("span", null, "\u5404\u7B56\u7565\u622A\u6B62\u65E5\u89C1\u5361\u7247\u4E0E\u8BE6\u60C5 \xB7 \u4EC5\u4F9B\u7814\u7A76\u53C2\u8003"));
 }
 
-// Index enhancement uses one comparable total-return benchmark per group.
+// Index enhancement compares fund returns with the related price index.
 window.ETFEnhancementComparison = {
   "asOf": "2026-12-02",
   "groups": [
     {
       "name": "上证50",
-      "code": "H00016",
-      "benchmark": "上证50全收益指数",
+      "code": "000016",
+      "benchmark": "上证50指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -3.9206859
+          "index": -6.3385602
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -1.8808771
+          "index": -4.6826055
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -2.080169
+          "index": -2.5884904
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=H00016"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000016"
     },
     {
       "name": "沪深300",
-      "code": "H00300",
-      "benchmark": "沪深300全收益指数",
+      "code": "000300",
+      "benchmark": "沪深300指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -10.0486038
+          "index": -11.962358
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -8.3881729
+          "index": -10.5007762
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -9.9585178
+          "index": -10.3754211
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=H00300"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000300"
     },
     {
       "name": "中证A50",
-      "code": "930050CNY010",
-      "benchmark": "中证A50全收益指数",
+      "code": "930050",
+      "benchmark": "中证A50指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -9.1674226
+          "index": -11.1413195
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -7.6216875
+          "index": -9.7944789
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -8.852218
+          "index": -9.2014931
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=930050CNY010"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=930050"
     },
     {
       "name": "中证A500",
-      "code": "000510CNY010",
-      "benchmark": "中证A500全收益指数",
+      "code": "000510",
+      "benchmark": "中证A500指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -11.3930007
+          "index": -12.960541
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -8.4791393
+          "index": -10.2301327
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -12.1826637
+          "index": -12.5120015
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000510CNY010"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000510"
     },
     {
       "name": "中证500",
-      "code": "H00905",
-      "benchmark": "中证小盘500全收益指数",
+      "code": "000905",
+      "benchmark": "中证小盘500指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -10.8463527
+          "index": -11.9579617
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -5.4311003
+          "index": -6.6397739
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -14.7204092
+          "index": -14.9612575
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=H00905"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000905"
     },
     {
       "name": "中证800",
-      "code": "H00906",
-      "benchmark": "中证800全收益指数",
+      "code": "000906",
+      "benchmark": "中证800指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -10.2321805
+          "index": -11.9228759
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -7.5738642
+          "index": -9.4437848
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -11.2588615
+          "index": -11.6260573
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=H00906"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000906"
     },
     {
       "name": "中证1000",
-      "code": "H00852",
-      "benchmark": "中证1000全收益指数",
+      "code": "000852",
+      "benchmark": "中证1000指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -16.5437565
+          "index": -17.2948199
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -13.3045546
+          "index": -14.1045346
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -17.0390314
+          "index": -17.1691878
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=H00852"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000852"
     },
     {
       "name": "中证2000",
-      "code": "932000CNY010",
-      "benchmark": "中证2000全收益指数",
+      "code": "932000",
+      "benchmark": "中证2000指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -16.651747
+          "index": -17.2063823
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -13.821869
+          "index": -14.4007566
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -15.8384661
+          "index": -15.9244735
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=932000CNY010"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=932000"
     },
     {
       "name": "上证指数",
-      "code": "000888",
-      "benchmark": "上证综合全收益指数",
+      "code": "000001",
+      "benchmark": "上证综合指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -5.5806719
+          "index": -7.5860957
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -3.5968347
+          "index": -5.899618
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -6.430423
+          "index": -6.9424746
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000888"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000001"
     },
     {
       "name": "创业板指",
-      "code": "399606",
-      "benchmark": "创业板全收益指数",
+      "code": "399006",
+      "benchmark": "创业板指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -21.7802934
+          "index": -22.4424554
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -18.4168943
+          "index": -19.1084773
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -24.8871005
+          "index": -24.9963771
         }
       },
-      "source": "WeStock · 国证创业板R",
-      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399606"
+      "source": "WeStock · 国证指数",
+      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399006"
     },
     {
       "name": "创业板综",
-      "code": null,
-      "benchmark": null,
+      "code": "399102",
+      "benchmark": "创业板综合指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": null
+          "index": -19.3667886
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": null
+          "index": -16.7721761
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": null
+          "index": -20.9050146
         }
-      }
+      },
+      "source": "WeStock · 国证指数",
+      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399102"
     },
     {
       "name": "科创50",
-      "code": "000688CNY01",
-      "benchmark": "上证科创板50成份全收益指数",
+      "code": "000688",
+      "benchmark": "上证科创板50成份指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": 4.2585134
+          "index": 3.9830382
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": 6.1587759
+          "index": 5.8765604
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -13.5499084
+          "index": -13.5917409
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000688CNY01"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000688"
     },
     {
       "name": "科创100",
-      "code": "000698CNY010",
-      "benchmark": "上证科创板100全收益指数",
+      "code": "000698",
+      "benchmark": "上证科创板100指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": 0.7126549
+          "index": 0.4259464
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": 8.4546075
+          "index": 8.1432022
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -19.8990249
+          "index": -19.940289
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000698CNY010"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000698"
     },
     {
       "name": "科创综指",
-      "code": "000680",
-      "benchmark": "上证科创板综合指数",
+      "code": "000681",
+      "benchmark": "上证科创板综合价格指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -3.4630659
+          "index": -3.7610928
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": 0.8000102
+          "index": 0.4831046
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -17.1306592
+          "index": -17.1706716
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000680"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000681",
+      "note": "本组产品跟踪科创综指（000680）。页面超额统一对照对应的科创价格指数（000681）。"
     },
     {
       "name": "科创价格",
-      "code": "000680",
-      "benchmark": "上证科创板综合指数",
+      "code": "000681",
+      "benchmark": "上证科创板综合价格指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -3.4630659
+          "index": -3.7610928
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": 0.8000102
+          "index": 0.4831046
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -17.1306592
+          "index": -17.1706716
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000680",
-      "note": "产品跟踪科创价格（000681）。本页用其对应的全收益版本科创综指（000680）统一比较。"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000681"
     },
     {
       "name": "科创创业50",
-      "code": "931643CNY01",
-      "benchmark": "中证科创创业50全收益指数",
+      "code": "931643",
+      "benchmark": "中证科创创业50指数",
       "periods": {
         "ytd": {
           "start": "2025-12-31",
           "end": "2026-12-02",
-          "index": -13.6437052
+          "index": -14.1463512
         },
         "year": {
           "start": "2025-12-02",
           "end": "2026-12-02",
-          "index": -10.0672317
+          "index": -10.5906675
         },
         "quarter": {
           "start": "2026-09-02",
           "end": "2026-12-02",
-          "index": -24.0351478
+          "index": -24.1339594
         }
       },
       "source": "中证指数官网",
-      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=931643CNY01"
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=931643"
     }
   ],
   "products": [
@@ -7349,15 +7351,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": 2.8276194,
-          "excess": 6.7483053
+          "excess": 9.1661796
         },
         "year": {
           "nav": 7.171481,
-          "excess": 9.0523581
+          "excess": 11.8540865
         },
         "quarter": {
           "nav": -9.3944099,
-          "excess": -7.3142409
+          "excess": -6.8059195
         }
       },
       "originalNote": "唯一可选(近1年超额12.05%)"
@@ -7377,15 +7379,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -1.2756127,
-          "excess": 8.7729911
+          "excess": 10.6867453
         },
         "year": {
           "nav": 1.1318037,
-          "excess": 9.5199766
+          "excess": 11.6325799
         },
         "quarter": {
           "nav": -7.1860246,
-          "excess": 2.7724932
+          "excess": 3.1893965
         }
       },
       "originalNote": "规模+超额双料第一(11.01%)",
@@ -7412,7 +7414,7 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -5.9204625,
-          "excess": 4.1281413
+          "excess": 6.0418955
         },
         "year": {
           "nav": null,
@@ -7421,7 +7423,7 @@ window.ETFEnhancementComparison = {
         },
         "quarter": {
           "nav": -9.3014317,
-          "excess": 0.6570861
+          "excess": 1.0739894
         }
       }
     },
@@ -7440,15 +7442,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -11.4185206,
-          "excess": -1.3699168
+          "excess": 0.5438374
         },
         "year": {
           "nav": -8.50437,
-          "excess": -0.1161971
+          "excess": 1.9964062
         },
         "quarter": {
           "nav": -8.2340195,
-          "excess": 1.7244983
+          "excess": 2.1414016
         }
       }
     },
@@ -7467,15 +7469,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -8.9435484,
-          "excess": 1.1050554
+          "excess": 3.0188096
         },
         "year": {
           "nav": -6.4695162,
-          "excess": 1.9186567
+          "excess": 4.03126
         },
         "quarter": {
           "nav": -12.1733043,
-          "excess": -2.2147865
+          "excess": -1.7978832
         }
       }
     },
@@ -7494,15 +7496,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -6.9252718,
-          "excess": 3.123332
+          "excess": 5.0370862
         },
         "year": {
           "nav": -5.6298381,
-          "excess": 2.7583348
+          "excess": 4.8709381
         },
         "quarter": {
           "nav": -7.4888855,
-          "excess": 2.4696323
+          "excess": 2.8865356
         }
       },
       "originalNote": "超额5.16%"
@@ -7522,15 +7524,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -13.2461677,
-          "excess": -4.0787451
+          "excess": -2.1048482
         },
         "year": {
           "nav": -11.3598673,
-          "excess": -3.7381798
+          "excess": -1.5653884
         },
         "quarter": {
           "nav": -12.1530314,
-          "excess": -3.3008134
+          "excess": -2.9515383
         }
       }
     },
@@ -7549,15 +7551,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -6.925405,
-          "excess": 4.4675957
+          "excess": 6.035136
         },
         "year": {
           "nav": -4.0029379,
-          "excess": 4.4762014
+          "excess": 6.2271948
         },
         "quarter": {
           "nav": -12.1639785,
-          "excess": 0.0186852
+          "excess": 0.348023
         }
       },
       "originalNote": "规模第一+超额6.12%"
@@ -7577,15 +7579,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -10.5263158,
-          "excess": 0.8666849
+          "excess": 2.4342252
         },
         "year": {
           "nav": -8.5195166,
-          "excess": -0.0403773
+          "excess": 1.7106161
         },
         "quarter": {
           "nav": -13.0905187,
-          "excess": -0.907855
+          "excess": -0.5785172
         }
       }
     },
@@ -7604,15 +7606,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -5.4932027,
-          "excess": 5.899798
+          "excess": 7.4673383
         },
         "year": {
           "nav": -0.7141078,
-          "excess": 7.7650315
+          "excess": 9.5160249
         },
         "quarter": {
           "nav": -13.1473814,
-          "excess": -0.9647177
+          "excess": -0.6353799
         }
       },
       "originalNote": "超额最高(9.57%)"
@@ -7632,15 +7634,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -7.525207,
-          "excess": 3.8677937
+          "excess": 5.435334
         },
         "year": {
           "nav": -4.6246195,
-          "excess": 3.8545198
+          "excess": 5.6055132
         },
         "quarter": {
           "nav": -10.2545744,
-          "excess": 1.9280893
+          "excess": 2.2574271
         }
       },
       "originalNote": "超额4.69%"
@@ -7660,15 +7662,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -15.3510218,
-          "excess": -3.9580211
+          "excess": -2.3904808
         },
         "year": {
           "nav": -13.1320819,
-          "excess": -4.6529426
+          "excess": -2.9019492
         },
         "quarter": {
           "nav": -17.2333226,
-          "excess": -5.0506589
+          "excess": -4.7213211
         }
       }
     },
@@ -7687,15 +7689,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -13.5176799,
-          "excess": -2.1246792
+          "excess": -0.5571389
         },
         "year": {
           "nav": -10.7753479,
-          "excess": -2.2962086
+          "excess": -0.5452152
         },
         "quarter": {
           "nav": -13.0653753,
-          "excess": -0.8827116
+          "excess": -0.5533738
         }
       }
     },
@@ -7714,15 +7716,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -12.4817162,
-          "excess": -1.0887155
+          "excess": 0.4788248
         },
         "year": {
           "nav": -9.7233864,
-          "excess": -1.2442471
+          "excess": 0.5067463
         },
         "quarter": {
           "nav": -14.3470654,
-          "excess": -2.1644017
+          "excess": -1.8350639
         }
       }
     },
@@ -7741,15 +7743,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -9.7074896,
-          "excess": 1.6855111
+          "excess": 3.2530514
         },
         "year": {
           "nav": -6.9482402,
-          "excess": 1.5308991
+          "excess": 3.2818925
         },
         "quarter": {
           "nav": -12.184447,
-          "excess": -0.0017833
+          "excess": 0.3275545
         }
       }
     },
@@ -7768,15 +7770,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -10.2441697,
-          "excess": 0.602183
+          "excess": 1.713792
         },
         "year": {
           "nav": -4.1934675,
-          "excess": 1.2376328
+          "excess": 2.4463064
         },
         "quarter": {
           "nav": -17.5485262,
-          "excess": -2.828117
+          "excess": -2.5872687
         }
       }
     },
@@ -7795,15 +7797,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -2.5494277,
-          "excess": 8.296925
+          "excess": 9.408534
         },
         "year": {
           "nav": 2.3657089,
-          "excess": 7.7968092
+          "excess": 9.0054828
         },
         "quarter": {
           "nav": -16.035863,
-          "excess": -1.3154538
+          "excess": -1.0746055
         }
       },
       "originalNote": "超额断层第一(9.71%)，费率低"
@@ -7823,15 +7825,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -6.4931556,
-          "excess": 4.3531971
+          "excess": 5.4648061
         },
         "year": {
           "nav": -1.8156028,
-          "excess": 3.6154975
+          "excess": 4.8241711
         },
         "quarter": {
           "nav": -16.882805,
-          "excess": -2.1623958
+          "excess": -1.9215475
         }
       },
       "originalNote": "超额第三(4.85%)"
@@ -7851,15 +7853,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -6.6604995,
-          "excess": 4.1858532
+          "excess": 5.2974622
         },
         "year": {
           "nav": -0.4024298,
-          "excess": 5.0286705
+          "excess": 6.2373441
         },
         "quarter": {
           "nav": -14.2847808,
-          "excess": 0.4356284
+          "excess": 0.6764767
         }
       },
       "originalNote": "超额第二(5.60%)"
@@ -7879,15 +7881,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -14.5426851,
-          "excess": -3.6963324
+          "excess": -2.5847234
         },
         "year": {
           "nav": -10.0610687,
-          "excess": -4.6299684
+          "excess": -3.4212948
         },
         "quarter": {
           "nav": -14.1441376,
-          "excess": 0.5762716
+          "excess": 0.8171199
         }
       }
     },
@@ -7906,15 +7908,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -10.6422165,
-          "excess": 0.2041362
+          "excess": 1.3157452
         },
         "year": {
           "nav": -5.5362736,
-          "excess": -0.1051733
+          "excess": 1.1035003
         },
         "quarter": {
           "nav": -16.0472465,
-          "excess": -1.3268373
+          "excess": -1.085989
         }
       }
     },
@@ -7933,15 +7935,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -12.0702597,
-          "excess": -1.223907
+          "excess": -0.112298
         },
         "year": {
           "nav": -7.5234862,
-          "excess": -2.0923859
+          "excess": -0.8837123
         },
         "quarter": {
           "nav": -14.0950425,
-          "excess": 0.6253667
+          "excess": 0.866215
         }
       }
     },
@@ -7960,15 +7962,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -10.0201644,
-          "excess": 0.2120161
+          "excess": 1.9027115
         },
         "year": {
           "nav": -6.4731963,
-          "excess": 1.1006679
+          "excess": 2.9705885
         },
         "quarter": {
           "nav": -13.1781786,
-          "excess": -1.9193171
+          "excess": -1.5521213
         }
       },
       "originalNote": "唯一可选(近1年超额2.64%)"
@@ -7988,15 +7990,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -8.0031436,
-          "excess": 8.5406129
+          "excess": 9.2916763
         },
         "year": {
           "nav": -4.5006459,
-          "excess": 8.8039087
+          "excess": 9.6038887
         },
         "quarter": {
           "nav": -15.1136089,
-          "excess": 1.9254225
+          "excess": 2.0555789
         }
       },
       "originalNote": "规模最大+超额9.07%，综合最稳"
@@ -8016,15 +8018,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -7.0874139,
-          "excess": 9.4563426
+          "excess": 10.207406
         },
         "year": {
           "nav": -2.2588523,
-          "excess": 11.0457023
+          "excess": 11.8456823
         },
         "quarter": {
           "nav": -14.2761529,
-          "excess": 2.7628785
+          "excess": 2.8930349
         }
       },
       "originalNote": "近1年超额最高(11.76%)"
@@ -8044,15 +8046,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -12.5008067,
-          "excess": 4.0429498
+          "excess": 4.7940132
         },
         "year": {
           "nav": -7.4854998,
-          "excess": 5.8190548
+          "excess": 6.6190348
         },
         "quarter": {
           "nav": -15.7050485,
-          "excess": 1.3339829
+          "excess": 1.4641393
         }
       }
     },
@@ -8071,15 +8073,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -13.6459555,
-          "excess": 2.897801
+          "excess": 3.6488644
         },
         "year": {
           "nav": -9.5085995,
-          "excess": 3.7959551
+          "excess": 4.5959351
         },
         "quarter": {
           "nav": -13.8479532,
-          "excess": 3.1910782
+          "excess": 3.3212346
         }
       }
     },
@@ -8098,15 +8100,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -11.4256898,
-          "excess": 5.1180667
+          "excess": 5.8691301
         },
         "year": {
           "nav": -7.9371022,
-          "excess": 5.3674524
+          "excess": 6.1674324
         },
         "quarter": {
           "nav": -15.2010483,
-          "excess": 1.8379831
+          "excess": 1.9681395
         }
       }
     },
@@ -8125,15 +8127,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -8.3196945,
-          "excess": 8.224062
+          "excess": 8.9751254
         },
         "year": {
           "nav": -4.6997944,
-          "excess": 8.6047602
+          "excess": 9.4047402
         },
         "quarter": {
           "nav": -13.1131649,
-          "excess": 3.9258665
+          "excess": 4.0560229
         }
       }
     },
@@ -8152,15 +8154,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -10.7867465,
-          "excess": 5.75701
+          "excess": 6.5080734
         },
         "year": {
           "nav": -7.1970847,
-          "excess": 6.1074699
+          "excess": 6.9074499
         },
         "quarter": {
           "nav": -16.1533713,
-          "excess": 0.8856601
+          "excess": 1.0158165
         }
       }
     },
@@ -8179,15 +8181,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -15.1068123,
-          "excess": 1.4369442
+          "excess": 2.1880076
         },
         "year": {
           "nav": -10.3336763,
-          "excess": 2.9708783
+          "excess": 3.7708583
         },
         "quarter": {
           "nav": -15.2777778,
-          "excess": 1.7612536
+          "excess": 1.89141
         }
       }
     },
@@ -8206,15 +8208,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -5.2075621,
-          "excess": 11.4441849
+          "excess": 11.9988202
         },
         "year": {
           "nav": -3.2544081,
-          "excess": 10.5674609
+          "excess": 11.1463485
         },
         "quarter": {
           "nav": -15.2178712,
-          "excess": 0.6205949
+          "excess": 0.7066023
         }
       },
       "originalNote": "规模+超额双第一(10.34%)"
@@ -8234,15 +8236,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -6.9825436,
-          "excess": 9.6692034
+          "excess": 10.2238387
         },
         "year": {
           "nav": -4.6511628,
-          "excess": 9.1707062
+          "excess": 9.7495938
         },
         "quarter": {
           "nav": -13.9827887,
-          "excess": 1.8556774
+          "excess": 1.9416848
         }
       },
       "originalNote": "超额9.47%"
@@ -8262,15 +8264,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -13.023838,
-          "excess": 3.627909
+          "excess": 4.1825443
         },
         "year": {
           "nav": -10.8402142,
-          "excess": 2.9816548
+          "excess": 3.5605424
         },
         "quarter": {
           "nav": -13.7001836,
-          "excess": 2.1382825
+          "excess": 2.2242899
         }
       }
     },
@@ -8289,15 +8291,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -13.1710927,
-          "excess": 3.4806543
+          "excess": 4.0352896
         },
         "year": {
           "nav": -10.6816644,
-          "excess": 3.1402046
+          "excess": 3.7190922
         },
         "quarter": {
           "nav": -14.0263758,
-          "excess": 1.8120903
+          "excess": 1.8980977
         }
       }
     },
@@ -8347,15 +8349,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -5.1451417,
-          "excess": 0.4355302
+          "excess": 2.440954
         },
         "year": {
           "nav": -4.3889619,
-          "excess": -0.7921272
+          "excess": 1.5106561
         },
         "quarter": {
           "nav": -6.4781491,
-          "excess": -0.0477261
+          "excess": 0.4643255
         }
       },
       "contract": [
@@ -8381,7 +8383,7 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -0.4796163,
-          "excess": 5.1010556
+          "excess": 7.1064794
         },
         "year": {
           "nav": null,
@@ -8390,7 +8392,7 @@ window.ETFEnhancementComparison = {
         },
         "quarter": {
           "nav": -5.9401265,
-          "excess": 0.4902965
+          "excess": 1.0023481
         }
       },
       "originalNote": "今年超额6.23%"
@@ -8410,15 +8412,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -16.223218,
-          "excess": 5.5570754
+          "excess": 6.2192374
         },
         "year": {
           "nav": -11.8145637,
-          "excess": 6.6023306
+          "excess": 7.2939136
         },
         "quarter": {
           "nav": -22.536579,
-          "excess": 2.3505215
+          "excess": 2.4597981
         }
       },
       "originalNote": "规模+超额双优(6.72%)"
@@ -8438,15 +8440,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -21.7903238,
-          "excess": -0.0100304
+          "excess": 0.6521316
         },
         "year": {
           "nav": -18.7166614,
-          "excess": -0.2997671
+          "excess": 0.3918159
         },
         "quarter": {
           "nav": -24.5412176,
-          "excess": 0.3458829
+          "excess": 0.4551595
         }
       },
       "originalNote": "低费率"
@@ -8496,18 +8498,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -16.3571819,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 3.0096067
         },
         "year": {
           "nav": -13.1310267,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 3.6411494
         },
         "quarter": {
           "nav": -20.7571576,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 0.147857
         }
       },
       "originalNote": "规模第二+低费率"
@@ -8527,18 +8526,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -13.9320668,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 5.4347218
         },
         "year": {
           "nav": -9.6585759,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 7.1136002
         },
         "quarter": {
           "nav": -20.7877075,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 0.1173071
         }
       },
       "originalNote": "超额最高(6.83%)"
@@ -8558,18 +8554,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -14.9706731,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 4.3961155
         },
         "year": {
           "nav": -12.4100892,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 4.3620869
         },
         "quarter": {
           "nav": -21.5040825,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": -0.5990679
         }
       },
       "originalNote": "超额3.34%"
@@ -8589,8 +8582,7 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -17.3486743,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": 2.0181143
         },
         "year": {
           "nav": null,
@@ -8599,8 +8591,7 @@ window.ETFEnhancementComparison = {
         },
         "quarter": {
           "nav": -21.6669827,
-          "excess": null,
-          "status": "暂无可比指数数据"
+          "excess": -0.7619681
         }
       }
     },
@@ -8619,15 +8610,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": 6.4903395,
-          "excess": 2.2318261
+          "excess": 2.5073013
         },
         "year": {
           "nav": 9.7428958,
-          "excess": 3.5841199
+          "excess": 3.8663354
         },
         "quarter": {
           "nav": -15.1208572,
-          "excess": -1.5709488
+          "excess": -1.5291163
         }
       },
       "originalNote": "规模断层第一"
@@ -8647,15 +8638,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": 4.9800682,
-          "excess": 0.7215548
+          "excess": 0.99703
         },
         "year": {
           "nav": 9.259816,
-          "excess": 3.1010401
+          "excess": 3.3832556
         },
         "quarter": {
           "nav": -14.0891684,
-          "excess": -0.53926
+          "excess": -0.4974275
         }
       },
       "originalNote": "低费率+超额3.08%"
@@ -8675,15 +8666,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": 4.2911233,
-          "excess": 0.0326099
+          "excess": 0.3080851
         },
         "year": {
           "nav": 7.9703833,
-          "excess": 1.8116074
+          "excess": 2.0938229
         },
         "quarter": {
           "nav": -13.9236111,
-          "excess": -0.3737027
+          "excess": -0.3318702
         }
       }
     },
@@ -8702,15 +8693,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -4.8702754,
-          "excess": -5.5829303
+          "excess": -5.2962218
         },
         "year": {
           "nav": 4.0071868,
-          "excess": -4.4474207
+          "excess": -4.1360154
         },
         "quarter": {
           "nav": -23.132947,
-          "excess": -3.2339221
+          "excess": -3.192658
         }
       }
     },
@@ -8729,15 +8720,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": 4.0390041,
-          "excess": 3.3263492
+          "excess": 3.6130577
         },
         "year": {
           "nav": 11.0882089,
-          "excess": 2.6336014
+          "excess": 2.9450067
         },
         "quarter": {
           "nav": -17.2415151,
-          "excess": 2.6575098
+          "excess": 2.6987739
         }
       },
       "originalNote": "超额为正(2.95%)"
@@ -8767,7 +8758,7 @@ window.ETFEnhancementComparison = {
         },
         "quarter": {
           "nav": -17.8197294,
-          "excess": -0.6890702
+          "excess": -0.6490578
         }
       }
     },
@@ -8786,15 +8777,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -2.1619607,
-          "excess": 1.3011052
+          "excess": 1.5991321
         },
         "year": {
           "nav": 3.550646,
-          "excess": 2.7506358
+          "excess": 3.0675414
         },
         "quarter": {
           "nav": -20.4741706,
-          "excess": -3.3435114
+          "excess": -3.303499
         }
       },
       "originalNote": "超额1.56%"
@@ -8814,15 +8805,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -0.2095118,
-          "excess": 3.2535541
+          "excess": 3.551581
         },
         "year": {
           "nav": 5.2054189,
-          "excess": 4.4054087
+          "excess": 4.7223143
         },
         "quarter": {
           "nav": -16.9630404,
-          "excess": 0.1676188
+          "excess": 0.2076312
         }
       },
       "originalNote": "超额最高(4.14%)"
@@ -8842,15 +8833,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -6.211533,
-          "excess": -2.7484671
+          "excess": -2.4504402
         },
         "year": {
           "nav": -2.4234066,
-          "excess": -3.2234168
+          "excess": -2.9065112
         },
         "quarter": {
           "nav": -16.0450924,
-          "excess": 1.0855668
+          "excess": 1.1255792
         }
       }
     },
@@ -8869,15 +8860,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -7.7067817,
-          "excess": -4.2437158
+          "excess": -3.9456889
         },
         "year": {
           "nav": -1.9653564,
-          "excess": -2.7653666
+          "excess": -2.448461
         },
         "quarter": {
           "nav": -13.8466042,
-          "excess": 3.284055
+          "excess": 3.3240674
         }
       },
       "originalNote": "唯一可选(超额缺失)"
@@ -8897,15 +8888,15 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "nav": -14.2818684,
-          "excess": -0.6381632
+          "excess": -0.1355172
         },
         "year": {
           "nav": -10.5052351,
-          "excess": -0.4380034
+          "excess": 0.0854324
         },
         "quarter": {
           "nav": -23.8459699,
-          "excess": 0.1891779
+          "excess": 0.2879895
         }
       },
       "originalNote": "唯一可选(合计费率最低0.55%)"
@@ -8914,7 +8905,7 @@ window.ETFEnhancementComparison = {
 };
 const enhancementData = window.ETFEnhancementComparison;
 const enhancementPeriods = [["ytd", "今年以来"], ["year", "近一年"], ["quarter", "近三个月"]];
-const enhancementColumns = [["nav", "指增净值收益"], ["excess", "超额（百分点）"], ["scale", "规模（亿元）"], ["fee", "合计费率"]];
+const enhancementColumns = [["nav", "指增净值收益"], ["excess", "相对价格指数超额（百分点）"], ["scale", "规模（亿元）"], ["fee", "合计费率"]];
 function enhancementFormat(value, suffix) {
   if (value == null) return "—";
   const rounded = Number(value.toFixed(2));
@@ -8981,9 +8972,9 @@ function IndexEnhancementPage() {
     className: "ie-hero"
   }, /*#__PURE__*/React.createElement("div", {
     className: "v2-kicker"
-  }, "INDEX ENHANCEMENT"), /*#__PURE__*/React.createElement("h1", null, "\u6307\u6570\u589E\u5F3A"), /*#__PURE__*/React.createElement("p", null, "\u6BD4\u8F83\u589E\u5F3A ETF \u7684\u51C0\u503C\u6536\u76CA\uFF0C\u4EE5\u53CA\u5B83\u8DD1\u8D62\u6216\u8DD1\u8F93\u540C\u4E00\u6307\u6570\u591A\u5C11\u3002"), /*#__PURE__*/React.createElement("div", {
+  }, "INDEX ENHANCEMENT"), /*#__PURE__*/React.createElement("h1", null, "\u6307\u6570\u589E\u5F3A"), /*#__PURE__*/React.createElement("p", null, "\u6BD4\u8F83\u589E\u5F3A ETF \u7684\u51C0\u503C\u6536\u76CA\uFF0C\u4EE5\u53CA\u5B83\u8DD1\u8D62\u6216\u8DD1\u8F93\u6807\u7684\u4EF7\u683C\u6307\u6570\u591A\u5C11\u3002"), /*#__PURE__*/React.createElement("div", {
     className: "ie-cover"
-  }, /*#__PURE__*/React.createElement("span", null, "\u622A\u81F3 ", asOf), /*#__PURE__*/React.createElement("span", null, products.length, " \u53EA ETF \xB7 ", groups.filter(group => group.code).length, "/", groups.length, " \u7EC4\u6709\u5168\u6536\u76CA\u57FA\u51C6"))), /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement("span", null, "\u622A\u81F3 ", asOf), /*#__PURE__*/React.createElement("span", null, products.length, " \u53EA ETF \xB7 ", groups.filter(group => group.code).length, "/", groups.length, " \u7EC4\u6709\u4EF7\u683C\u6307\u6570\u57FA\u51C6"))), /*#__PURE__*/React.createElement("div", {
     className: "ie-controls"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ie-periods",
@@ -9034,11 +9025,11 @@ function IndexEnhancementPage() {
       className: "ie-group-head"
     }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", null, group.name), /*#__PURE__*/React.createElement("p", null, window.start, " \u81F3 ", window.end, " \xB7 ", rows.length, " \u53EA ETF")), /*#__PURE__*/React.createElement("div", {
       className: "ie-index-value"
-    }, /*#__PURE__*/React.createElement("span", null, "\u6307\u6570\u5168\u6536\u76CA"), /*#__PURE__*/React.createElement("strong", null, enhancementFormat(window.index, "%")), group.code ? /*#__PURE__*/React.createElement("a", {
+    }, /*#__PURE__*/React.createElement("span", null, "\u4EF7\u683C\u6307\u6570\u6536\u76CA"), /*#__PURE__*/React.createElement("strong", null, enhancementFormat(window.index, "%")), group.code ? /*#__PURE__*/React.createElement("a", {
       href: group.url,
       target: "_blank",
       rel: "noreferrer"
-    }, group.benchmark, " \xB7 ", group.code) : /*#__PURE__*/React.createElement("small", null, "\u5168\u6536\u76CA\u5E8F\u5217\u5F85\u6838\u5B9E"))), group.note && /*#__PURE__*/React.createElement("div", {
+    }, group.benchmark, " \xB7 ", group.code) : /*#__PURE__*/React.createElement("small", null, "\u4EF7\u683C\u6307\u6570\u5E8F\u5217\u5F85\u6838\u5B9E"))), group.note && /*#__PURE__*/React.createElement("div", {
       className: "ie-group-note"
     }, group.note), /*#__PURE__*/React.createElement("div", {
       className: "ie-scroll",
@@ -9081,7 +9072,7 @@ function IndexEnhancementPage() {
   }), /*#__PURE__*/React.createElement("details", {
     className: "ie-method",
     id: "enhancement-method"
-  }, /*#__PURE__*/React.createElement("summary", null, "\u6536\u76CA\u53E3\u5F84\u548C\u6570\u636E\u6765\u6E90"), /*#__PURE__*/React.createElement("p", null, "\u8D85\u989D\uFF1D\u6307\u589E ETF \u540C\u671F\u51C0\u503C\u6536\u76CA \u2212 \u6307\u6570\u5168\u6536\u76CA\uFF0C\u5355\u4F4D\u4E3A\u767E\u5206\u70B9\u3002\u6307\u6570\u5168\u6536\u76CA\u8BA1\u5165\u6210\u5206\u80A1\u73B0\u91D1\u5206\u7EA2\u518D\u6295\u8D44\u3002\u57FA\u91D1\u51C0\u503C\u6309\u5206\u7EA2\u518D\u6295\u8D44\u53E3\u5F84\u8BA1\u7B97\uFF0C\u5DF2\u53CD\u6620\u57FA\u91D1\u8FD0\u4F5C\u8D39\u7528\uFF0C\u672A\u8BA1\u5165\u4E2A\u4EBA\u573A\u5185\u4EA4\u6613\u6210\u672C\u3002"), /*#__PURE__*/React.createElement("p", null, "\u4ECA\u5E74\u4EE5\u6765\u4EE5\u4E0A\u5E74\u6700\u540E\u4E00\u4E2A\u4EA4\u6613\u65E5\u6536\u76D8\u4E3A\u8D77\u70B9\u3002\u8FD1\u4E00\u5E74\u548C\u8FD1\u4E09\u4E2A\u6708\u6309\u65E5\u5386\u56DE\u63A8\uFF0C\u9047\u975E\u4EA4\u6613\u65E5\u53D6\u6B64\u524D\u6700\u8FD1\u4EA4\u6613\u65E5\u3002\u540C\u7EC4\u57FA\u91D1\u4F7F\u7528\u5171\u540C\u6709\u6570\u636E\u7684\u622A\u6B62\u65E5\u3002\u51C0\u503C\u6216\u6307\u6570\u7F3A\u5931\u65F6\u4E0D\u53C2\u4E0E\u8D85\u989D\u6392\u5E8F\u3002"), /*#__PURE__*/React.createElement("p", null, "\u6307\u6570\u70B9\u4F4D\u6765\u81EA\u4E2D\u8BC1\u6307\u6570\u5B98\u7F51\uFF0C\u521B\u4E1A\u677F R \u6765\u81EA WeStock\u3002\u57FA\u91D1\u5386\u53F2\u51C0\u503C\u6765\u81EA\u5929\u5929\u57FA\u91D1\uFF0C\u89C4\u6A21\u3001\u5408\u8BA1\u8D39\u7387\u548C\u539F\u8868\u5165\u9009\u6765\u81EA\u300A\u5BBD\u57FA\u6307\u6570\u589E\u5F3A ETF \u4F18\u9009\u300B\uFF0C\u539F\u8868\u6570\u636E\u65E5\u671F\u672A\u6CE8\u660E\u3002")));
+  }, /*#__PURE__*/React.createElement("summary", null, "\u6536\u76CA\u53E3\u5F84\u548C\u6570\u636E\u6765\u6E90"), /*#__PURE__*/React.createElement("p", null, "\u8D85\u989D\uFF1D\u6307\u589E ETF \u540C\u671F\u51C0\u503C\u6536\u76CA \u2212 \u4EF7\u683C\u6307\u6570\u6536\u76CA\uFF0C\u5355\u4F4D\u4E3A\u767E\u5206\u70B9\u3002\u4EF7\u683C\u6307\u6570\u6536\u76CA\u4E0D\u542B\u6210\u5206\u80A1\u73B0\u91D1\u5206\u7EA2\u518D\u6295\u8D44\u3002\u57FA\u91D1\u51C0\u503C\u6309\u5206\u7EA2\u518D\u6295\u8D44\u53E3\u5F84\u8BA1\u7B97\uFF0C\u5DF2\u53CD\u6620\u57FA\u91D1\u8FD0\u4F5C\u8D39\u7528\uFF0C\u672A\u8BA1\u5165\u4E2A\u4EBA\u573A\u5185\u4EA4\u6613\u6210\u672C\u3002"), /*#__PURE__*/React.createElement("p", null, "\u4ECA\u5E74\u4EE5\u6765\u4EE5\u4E0A\u5E74\u6700\u540E\u4E00\u4E2A\u4EA4\u6613\u65E5\u6536\u76D8\u4E3A\u8D77\u70B9\u3002\u8FD1\u4E00\u5E74\u548C\u8FD1\u4E09\u4E2A\u6708\u6309\u65E5\u5386\u56DE\u63A8\uFF0C\u9047\u975E\u4EA4\u6613\u65E5\u53D6\u6B64\u524D\u6700\u8FD1\u4EA4\u6613\u65E5\u3002\u540C\u7EC4\u57FA\u91D1\u4F7F\u7528\u5171\u540C\u6709\u6570\u636E\u7684\u622A\u6B62\u65E5\u3002\u51C0\u503C\u6216\u6307\u6570\u7F3A\u5931\u65F6\u4E0D\u53C2\u4E0E\u8D85\u989D\u6392\u5E8F\u3002"), /*#__PURE__*/React.createElement("p", null, "\u6307\u6570\u70B9\u4F4D\u6765\u81EA\u4E2D\u8BC1\u6307\u6570\u5B98\u7F51\uFF0C\u521B\u4E1A\u677F\u6307\u3001\u521B\u4E1A\u677F\u7EFC\u6765\u81EA WeStock\u3002\u57FA\u91D1\u5386\u53F2\u51C0\u503C\u6765\u81EA\u5929\u5929\u57FA\u91D1\uFF0C\u89C4\u6A21\u3001\u5408\u8BA1\u8D39\u7387\u548C\u539F\u8868\u5165\u9009\u6765\u81EA\u300A\u5BBD\u57FA\u6307\u6570\u589E\u5F3A ETF \u4F18\u9009\u300B\uFF0C\u539F\u8868\u6570\u636E\u65E5\u671F\u672A\u6CE8\u660E\u3002")));
 }
 
 function initialView() {
