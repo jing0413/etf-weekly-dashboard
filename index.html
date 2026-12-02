@@ -2533,7 +2533,54 @@ body {
   .v12-entry-strategies { grid-template-columns:1fr; }
 }
 
-  .ie-hero {
+  .ie-leader-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-bottom: none;
+}
+.ie-leader-rules { flex: 1 1 185px; color: var(--ink); font-size: 13px; align-self: center; }
+.ie-leader-rules summary { cursor: pointer; font-weight: 700; }
+.ie-leader-rules p { margin: 6px 0 0; color: var(--muted); }
+.ie-leader-tools button {
+  border: 1px solid var(--blue);
+  border-radius: 3px;
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ie-leader-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  padding: 8px 16px;
+  font-size: 13px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+.ie-leader-summary strong { color: var(--ink); }
+.ie-leader-badge {
+  padding: 1px 6px;
+  border-radius: 3px;
+  color: var(--blue-dark);
+  background: var(--blue-soft);
+  font-weight: 700;
+}
+.ie-leader-muted { color: var(--ink); background: var(--paper-2); }
+.ie-leader-caution { color: var(--ink); }
+.ie-scroll .ie-leader-row > th:first-child { box-shadow: inset 3px 0 var(--blue); }
+.ie-leader-row-label { margin-left: 5px; color: var(--blue-dark); white-space: nowrap; font-weight: 700; }
+
+.ie-hero {
   background: linear-gradient(115deg, #12366f, #315a9e);
   color: #fff;
   padding: clamp(18px, 3vw, 35px) clamp(18px, 4vw, 50px);
@@ -9249,6 +9296,58 @@ function enhancementFormat(value, suffix) {
   const rounded = Number(value.toFixed(2));
   return (rounded > 0 ? "+" : "") + rounded.toFixed(2) + suffix;
 }
+const leadershipPeriods = ["year", "ytd", "quarter"];
+const leadershipPeriodLabel = Object.fromEntries(enhancementPeriods);
+function pickEnhancementLeader(products) {
+  // Rank a group using one common period, independent of the table filter and sort.
+  const basis = leadershipPeriods.find(key => products.some(row => Number.isFinite(row.periods[key].excess)));
+  if (!basis) return null;
+  const eligible = products.filter(row => Number.isFinite(row.periods[basis].excess));
+  const positiveBoth = row => row.periods.year.excess > 0 && row.periods.ytd.excess > 0;
+  function compare(a, b) {
+    if (basis === "year" && positiveBoth(a) !== positiveBoth(b)) {
+      return Number(positiveBoth(b)) - Number(positiveBoth(a));
+    }
+    for (const key of [basis, ...leadershipPeriods.filter(key => key !== basis)]) {
+      const aValue = a.periods[key].excess ?? -Infinity;
+      const bValue = b.periods[key].excess ?? -Infinity;
+      if (aValue !== bValue) return bValue - aValue;
+    }
+    return a.fee - b.fee || b.scale - a.scale || a.code.localeCompare(b.code);
+  }
+  const product = eligible.sort(compare)[0];
+  const status = products.length === 1 ? "唯一产品" : eligible.length === 1 ? "仅一只可比" : "组内领先";
+  return {
+    product,
+    basis,
+    status,
+    count: eligible.length,
+    total: products.length
+  };
+}
+const enhancementLeaders = new Map(enhancementData.groups.map(group => [group.name, pickEnhancementLeader(enhancementData.products.filter(row => row.group === group.name))]));
+function EnhancementLeader({
+  leader
+}) {
+  if (!leader) return null;
+  const {
+    product,
+    basis,
+    status,
+    count,
+    total
+  } = leader;
+  const excess = product.periods[basis].excess;
+  return /*#__PURE__*/React.createElement("div", {
+    className: "ie-leader-summary"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: status === "组内领先" ? "ie-leader-badge" : "ie-leader-badge ie-leader-muted"
+  }, status), /*#__PURE__*/React.createElement("strong", null, product.name), /*#__PURE__*/React.createElement("span", null, leadershipPeriodLabel[basis], "\u8D85\u989D ", enhancementFormat(excess, " 个百分点")), excess < 0 && /*#__PURE__*/React.createElement("span", {
+    className: "ie-leader-caution"
+  }, "\u8BE5\u533A\u95F4\u8DD1\u8F93\u6307\u6570"), excess === 0 && /*#__PURE__*/React.createElement("span", null, "\u8BE5\u533A\u95F4\u6301\u5E73"), basis === "year" && product.periods.quarter.excess < 0 && /*#__PURE__*/React.createElement("span", {
+    className: "ie-leader-caution"
+  }, "\u8FD1\u4E09\u4E2A\u6708\u8DD1\u8F93"), count < total && /*#__PURE__*/React.createElement("span", null, count, "/", total, " \u53EA\u53EF\u6BD4"));
+}
 function EnhancementDetails({
   product,
   metrics,
@@ -9290,8 +9389,15 @@ function IndexEnhancementPage() {
     key: "excess",
     descending: true
   });
+  const [leadersOnly, setLeadersOnly] = React.useState(false);
   const search = query.trim().toLowerCase();
-  const filtered = products.filter(row => (!index || row.group === index) && (!selectedOnly || row.selected) && (!search || (row.name + " " + row.code).toLowerCase().includes(search)));
+  const filtered = products.filter(row => (!index || row.group === index) && (!selectedOnly || row.selected) && (!leadersOnly || enhancementLeaders.get(row.group)?.product.code === row.code) && (!search || (row.name + " " + row.code).toLowerCase().includes(search)));
+  function showAllLeaders() {
+    setIndex("");
+    setQuery("");
+    setSelectedOnly(false);
+    setLeadersOnly(true);
+  }
   function changeSort(key) {
     setSort(previous => ({
       key,
@@ -9315,6 +9421,16 @@ function IndexEnhancementPage() {
   }, "INDEX ENHANCEMENT"), /*#__PURE__*/React.createElement("h1", null, "\u6307\u6570\u589E\u5F3A"), /*#__PURE__*/React.createElement("p", null, "\u7528\u573A\u5185\u6536\u76D8\u4EF7\u6BD4\u8F83\u589E\u5F3A ETF \u4E0E\u6807\u7684\u4EF7\u683C\u6307\u6570\u7684\u540C\u671F\u6DA8\u8DCC\u5E45\u3002"), /*#__PURE__*/React.createElement("div", {
     className: "ie-cover"
   }, /*#__PURE__*/React.createElement("span", null, "\u622A\u81F3 ", asOf), /*#__PURE__*/React.createElement("span", null, products.length, " \u53EA ETF \xB7 ", groups.filter(group => group.code).length, "/", groups.length, " \u7EC4\u6709\u4EF7\u683C\u6307\u6570\u57FA\u51C6"))), /*#__PURE__*/React.createElement("div", {
+    className: "ie-leader-tools"
+  }, /*#__PURE__*/React.createElement("details", {
+    className: "ie-leader-rules"
+  }, /*#__PURE__*/React.createElement("summary", null, "\u600E\u4E48\u770B\u7EC4\u5185\u9886\u5148"), /*#__PURE__*/React.createElement("p", null, "\u4EC5\u6BD4\u8F83\u540C\u6307\u6570\u4E0B\u7684\u4EA7\u54C1\u3002\u4F18\u5148\u770B\u6709\u8FD1\u4E00\u5E74\u884C\u60C5\u7684\u4EA7\u54C1\uFF0C\u5176\u4E2D\u8FD1\u4E00\u5E74\u548C\u4ECA\u5E74\u4EE5\u6765\u90FD\u8DD1\u8D62\u7684\u4F18\u5148\uFF0C\u518D\u6309\u8FD1\u4E00\u5E74\u8D85\u989D\u4ECE\u9AD8\u5230\u4F4E\u6392\u5E8F\u3002"), /*#__PURE__*/React.createElement("p", null, "\u540C\u503C\u4F9D\u6B21\u770B\u4ECA\u5E74\u4EE5\u6765\u3001\u8FD1\u4E09\u4E2A\u6708\u8D85\u989D\u3001\u5408\u8BA1\u8D39\u7387\u8F83\u4F4E\u3001\u89C4\u6A21\u8F83\u5927\u3002\u5168\u7EC4\u90FD\u6CA1\u6709\u8FD1\u4E00\u5E74\u6570\u636E\u65F6\uFF0C\u6309\u4ECA\u5E74\u4EE5\u6765\u6216\u8FD1\u4E09\u4E2A\u6708\u8D85\u989D\u6BD4\u8F83\u3002"), /*#__PURE__*/React.createElement("p", null, "\u53EA\u5269\u4E00\u53EA\u53EF\u6BD4\u65F6\u5355\u72EC\u6807\u8BB0\uFF0C\u8D85\u989D\u4E3A\u8D1F\u65F6\u6807\u660E\u8DD1\u8F93\u3002\u6392\u540D\u57FA\u4E8E\u672A\u590D\u6743\u573A\u5185\u6536\u76D8\u4EF7\uFF0C\u6210\u4EA4\u91CF\u548C\u4E70\u5356\u4EF7\u5DEE\u9700\u53E6\u5916\u6838\u5BF9\u3002")), leadersOnly ? /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setLeadersOnly(false)
+  }, "\u663E\u793A\u5168\u90E8\u4EA7\u54C1") : /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: showAllLeaders
+  }, "\u67E5\u770B\u5404\u6307\u6570\u7ED3\u679C")), /*#__PURE__*/React.createElement("div", {
     className: "ie-controls"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ie-periods",
@@ -9351,13 +9467,17 @@ function IndexEnhancementPage() {
     "aria-live": "polite"
   }, "\u663E\u793A ", filtered.length, " \u53EA ETF"), !filtered.length && /*#__PURE__*/React.createElement("div", {
     className: "ie-empty"
-  }, "\u5F53\u524D\u6761\u4EF6\u4E0B\u6CA1\u6709\u5339\u914D\u7684 ETF\u3002", selectedOnly && /*#__PURE__*/React.createElement("button", {
+  }, "\u5F53\u524D\u6761\u4EF6\u4E0B\u6CA1\u6709\u5339\u914D\u7684 ETF\u3002", (selectedOnly || leadersOnly) && /*#__PURE__*/React.createElement("button", {
     type: "button",
-    onClick: () => setSelectedOnly(false)
+    onClick: () => {
+      setSelectedOnly(false);
+      setLeadersOnly(false);
+    }
   }, "\u67E5\u770B\u5168\u91CF\u4EA7\u54C1")), groups.map(group => {
     const rows = filtered.filter(row => row.group === group.name).sort(compare);
     if (!rows.length) return null;
     const dates = group.periods[period];
+    const leader = enhancementLeaders.get(group.name);
     return /*#__PURE__*/React.createElement("section", {
       className: "ie-group",
       key: group.name
@@ -9369,7 +9489,9 @@ function IndexEnhancementPage() {
       href: group.url,
       target: "_blank",
       rel: "noreferrer"
-    }, group.benchmark, " \xB7 ", group.code) : /*#__PURE__*/React.createElement("small", null, "\u4EF7\u683C\u6307\u6570\u5E8F\u5217\u5F85\u6838\u5B9E"))), group.note && /*#__PURE__*/React.createElement("div", {
+    }, group.benchmark, " \xB7 ", group.code) : /*#__PURE__*/React.createElement("small", null, "\u4EF7\u683C\u6307\u6570\u5E8F\u5217\u5F85\u6838\u5B9E"))), /*#__PURE__*/React.createElement(EnhancementLeader, {
+      leader: leader
+    }), group.note && /*#__PURE__*/React.createElement("div", {
       className: "ie-group-note"
     }, group.note), /*#__PURE__*/React.createElement("div", {
       className: "ie-scroll",
@@ -9394,12 +9516,16 @@ function IndexEnhancementPage() {
       scope: "col"
     }, "\u8BE6\u60C5"))), /*#__PURE__*/React.createElement("tbody", null, rows.map(row => {
       const metrics = row.periods[period];
+      const isLeader = leader?.product.code === row.code;
       const positive = metrics.excess > 0 ? "ie-up" : metrics.excess < 0 ? "ie-down" : "";
       return /*#__PURE__*/React.createElement("tr", {
-        key: row.code
+        key: row.code,
+        className: isLeader ? "ie-leader-row" : undefined
       }, /*#__PURE__*/React.createElement("th", {
         scope: "row"
-      }, /*#__PURE__*/React.createElement("span", null, row.name), /*#__PURE__*/React.createElement("small", null, row.code, row.selected && /*#__PURE__*/React.createElement("span", {
+      }, /*#__PURE__*/React.createElement("span", null, row.name), /*#__PURE__*/React.createElement("small", null, row.code, isLeader && /*#__PURE__*/React.createElement("span", {
+        className: "ie-leader-row-label"
+      }, leader.status), row.selected && /*#__PURE__*/React.createElement("span", {
         className: "ie-selected"
       }, "\u539F\u8868\u5165\u9009"))), /*#__PURE__*/React.createElement("td", null, enhancementFormat(metrics.priceReturn, "%")), /*#__PURE__*/React.createElement("td", {
         className: "ie-excess " + positive
