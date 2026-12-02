@@ -2533,9 +2533,114 @@ body {
   .v12-entry-strategies { grid-template-columns:1fr; }
 }
 
-  .enhancement-page .hero{background:var(--blue-dark);border-radius:8px;color:white;padding:clamp(30px,4vw,56px);position:relative;overflow:hidden}.enhancement-page .hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #8aa7e655;border-radius:50%;right:-80px;top:-130px;box-shadow:0 0 0 35px #8aa7e60d,0 0 0 75px #8aa7e609}.enhancement-page .kicker{font:650 14px monospace;letter-spacing:.14em;color:#90b2ff}.enhancement-page .hero h1{font:700 clamp(38px,5vw,62px) var(--serif);margin:20px 0}.enhancement-page .hero p{color:#cbd6e0;line-height:1.8;max-width:720px;margin:0}.enhancement-page .stats{display:flex;gap:16px;margin:20px 0;flex-wrap:wrap}.enhancement-page .stat,.enhancement-page .panel,.enhancement-page .group{background:rgba(255,254,250,.94);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 30px #11233409}.enhancement-page .stat{flex:1;min-width:145px;padding:20px 24px}.enhancement-page .stat strong{display:block;font-size:28px;font-family:var(--serif)}.enhancement-page .stat span,.enhancement-page .small{font-size:14px;color:var(--muted)}.enhancement-page .panel{padding:26px;margin:20px 0}.enhancement-page .panel h2,.enhancement-page .group h3{font-family:var(--serif);margin:0 0 8px}.enhancement-page .panel h2{font-size:27px}.enhancement-page .panel p{color:var(--muted);line-height:1.7}.enhancement-page .controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.enhancement-page input,.enhancement-page select,.enhancement-page button{font:inherit;padding:10px 12px;border:1px solid #cbd1d3;background:white;border-radius:5px;color:var(--ink)}.enhancement-page button{cursor:pointer}.enhancement-page button.active{background:var(--blue-dark);color:#fff}.enhancement-page .group{overflow:hidden;margin:16px 0}.enhancement-page .group-head{padding:20px 24px;background:#faf8f3;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px}.enhancement-page .group h3{font-size:23px;margin:0}.enhancement-page .group-head span{color:var(--muted);font-size:14px}.enhancement-page .tablewrap{overflow:auto}.enhancement-page table{border-collapse:collapse;width:100%;min-width:960px;text-align:left}.enhancement-page th,.enhancement-page td{padding:14px 16px;border-bottom:1px solid #ebeae4}.enhancement-page th{font-size:14px;color:var(--muted);white-space:nowrap}.enhancement-page th button{border:0;background:transparent;color:inherit;padding:0;font-size:14px}.enhancement-page td{font-size:15px}.enhancement-page td:first-child{min-width:210px}.enhancement-page tr:last-child td{border-bottom:0}.enhancement-page .pos{color:#c8473d}.enhancement-page .neg{color:#18805d}.enhancement-page .code{color:var(--muted);font:13px monospace;display:block;margin-top:6px}.enhancement-page .group-note{border-top:1px solid #ebeae4;padding:14px 24px;font-size:14px;color:#687783;line-height:1.6}.enhancement-page .risk{border-left:3px solid #d66c12;padding:12px 16px;background:#fff8ed;color:#5c5b50;line-height:1.7}.enhancement-page .notes{color:var(--muted);font-size:14px;line-height:1.7}.enhancement-page .empty{padding:30px;color:var(--muted)}@media(max-width:600px){.site-shell{width:calc(100% - 32px)}.enhancement-page .masthead nav{display:none}.enhancement-page .stat{min-width:100px}.enhancement-page .group-head{padding:16px}.enhancement-page .panel{padding:20px}}
+  .ie-hero {
+  background: linear-gradient(115deg, #12366f, #315a9e);
+  color: #fff;
+  padding: clamp(18px, 3vw, 35px) clamp(18px, 4vw, 50px);
+  margin-bottom: 20px;
+}
+.ie-hero h1 {
+  margin: 6px 0;
+  font: 500 clamp(30px, 4vw, 48px) var(--serif);
+}
+.ie-hero p { margin: 8px 0; color: #edf2ff; }
+.ie-cover {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  color: #dce7fd;
+  font-size: 13px;
+}
+.ie-controls {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  padding: 13px 16px;
+  gap: 12px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.ie-control, .ie-check { font-size: 13px; font-weight: 700; }
+.ie-control { display: grid; gap: 4px; }
+.ie-control select, .ie-control input, .ie-periods button {
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  padding: 8px 11px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+}
+.ie-periods { display: flex; gap: 4px; }
+.ie-periods button { font-size: 14px; white-space: nowrap; cursor: pointer; }
+.ie-periods button[aria-pressed="true"] {
+  color: var(--blue-dark);
+  border-color: var(--blue);
+  background: var(--blue-soft);
+  font-weight: 700;
+}
+.ie-check { display: flex; align-items: center; align-self: end; margin: 0 0 8px; gap: 5px; }
+.ie-results { margin: 8px 0; font-size: 13px; color: var(--muted); }
+.ie-group, .ie-method, .ie-empty {
+  margin-bottom: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.ie-group-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 13px 16px;
+  background: var(--paper-2);
+  border-bottom: 1px solid var(--line);
+}
+.ie-group-head h2 { margin: 0; font-size: 24px; }
+.ie-group-head p, .ie-index-value a, .ie-index-value small {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.ie-index-value { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; font-size: 13px; }
+.ie-index-value strong { font-size: 21px; color: var(--blue-dark); font-variant-numeric: tabular-nums; }
+.ie-scroll { overflow-x: auto; }
+.ie-scroll table { width: 100%; min-width: 660px; border-collapse: separate; border-spacing: 0; }
+.ie-scroll th, .ie-scroll td { padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.ie-scroll thead th { background: var(--paper-2); font-size: 13px; white-space: nowrap; }
+.ie-scroll th { text-align: left; }
+.ie-scroll tbody th { min-width: 125px; max-width: 245px; width: min(26vw, 245px); font-size: 14px; font-weight: 600; }
+.ie-scroll th:first-child { position: sticky; left: 0; z-index: 1; background: var(--surface); }
+.ie-scroll thead th:first-child { background: var(--paper-2); }
+.ie-scroll td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ie-scroll td small, .ie-scroll tbody th small { display: block; color: var(--muted); font-size: 12px; }
+.ie-scroll thead button { font: inherit; font-weight: 700; color: inherit; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.ie-excess { background: #edf2fc; }
+.ie-up strong { color: var(--red); }
+.ie-down strong { color: var(--green); }
+.ie-selected { margin-left: 5px; white-space: nowrap; color: var(--blue); }
+.ie-group-note { padding: 7px 16px; font-size: 12px; color: var(--muted); }
+.ie-empty, .ie-method { padding: 14px 16px; }
+.ie-empty button { margin-left: 8px; }
+.ie-details summary, .ie-method summary { color: var(--blue); cursor: pointer; }
+.ie-details-body { width: 280px; white-space: normal; font-size: 13px; }
+.ie-details-body p { margin: 4px 0; }
+.ie-details-body strong { display: block; margin-top: 10px; }
+.ie-method p { margin: 7px 0 0; color: var(--muted); font-size: 13px; }
+@media (max-width: 620px) {
+  .enhancement-page { width: calc(100% - 20px); padding-top: 12px; }
+  .ie-hero { margin-bottom: 10px; }
+  .ie-controls { padding: 9px; gap: 7px 12px; }
+  .ie-periods { width: 100%; }
+  .ie-control { flex: 1; min-width: 105px; }
+  .ie-control select, .ie-control input { width: 100%; min-width: 0; }
+  .ie-check { margin-bottom: 0; }
+  .ie-group-head { padding: 8px 10px; }
+  .ie-group-head h2 { font-size: 20px; }
+  .ie-scroll th, .ie-scroll td { padding: 8px; }
+  .ie-scroll tbody th { min-width: 112px; width: 112px; }
+  .ie-scroll thead th { font-size: 12px; }
+}
 
-.enhancement-page .hero{border-radius:0;background:linear-gradient(115deg,#12366f,#315a9e);padding:48px 5vw}.enhancement-page .hero h1{font-weight:500}.enhancement-page .hero:after{display:none}.enhancement-page .stat,.enhancement-page .panel,.enhancement-page .group{border-radius:0;box-shadow:none}.enhancement-page .code{font-family:var(--mono);}.enhancement-page input{min-width:240px}.enhancement-page th button{font-family:inherit}.v2-global-nav button{font-family:inherit}.enhancement-page .small{font-size:14px}
 
 </style>
 </head>
@@ -6206,9 +6311,9 @@ window.ETFHighsV11 = {
       goLabel: "\u5F00\u59CB\u7B5B\u9009",
       onOpen: () => onScreen({})
     }), /*#__PURE__*/React.createElement(ToolCard, {
-      eyebrow: "INDEX ENHANCEMENT", title: "指增优选",
-      desc: "按跟踪指数集中比较增强 ETF 的超额收益、规模与费率。",
-      stats: [[28, "只优选产品"], [56, "只全量产品"], [16, "个跟踪指数"]],
+      eyebrow: "INDEX ENHANCEMENT", title: "指数增强",
+      desc: "同一指数、同一期间，对照价格指数收益、指增净值收益和超额。",
+      stats: [[56, "只增强 ETF"], [16, "组有价格指数基准"], ["2026-12-02", "数据截至"]],
       goLabel: "查看指增", onOpen: () => { window.location.hash = "enhancement"; }
     })));
   }
@@ -6840,24 +6945,2136 @@ function Footer({
   }, /*#__PURE__*/React.createElement("span", null, "ETF \u7814\u7A76\u5DE5\u5177\u7BB1 \xB7 \u5468\u5EA6\u4E0E\u6708\u5EA6\u7B56\u7565"), /*#__PURE__*/React.createElement("span", null, "\u5404\u7B56\u7565\u622A\u6B62\u65E5\u89C1\u5361\u7247\u4E0E\u8BE6\u60C5 \xB7 \u4EC5\u4F9B\u7814\u7A76\u53C2\u8003"));
 }
 
-// Index enhancement shares the main application header and navigation.
-const enhancementMarkup = "<section class=\"hero\"><div class=\"kicker\">INDEX ENHANCEMENT / 指数增强</div><h1>指数增强</h1><p>同一指数的增强 ETF 放在一起，从超额收益、规模和费率三个维度，比较不同产品的表现。</p></section><div class=\"stats\" id=\"stats\"></div><div class=\"risk\">数据来自提供的原始表格；数据截止日及超额收益计算口径原表未明确标注，使用前请核实。异常数据以原表标记为准。</div><section class=\"panel\"><h2>同指数产品对比</h2><p>选择优选清单或全量明细。每组按跟踪指数排列，点击表头可在各组内排序。</p><div class=\"controls\"><button class=\"active\" data-view=\"selected\">优选清单</button><button data-view=\"all\">全量明细</button><select id=\"index\" aria-label=\"筛选跟踪指数\"><option value=\"\">全部指数</option></select><input id=\"search\" placeholder=\"搜索产品名称或代码\" aria-label=\"搜索产品\"></div><p id=\"count\" class=\"small\" aria-live=\"polite\"></p></section><div id=\"groups\"></div><p class=\"notes\">数据来源：用户提供的《宽基指数增强ETF优选》；合计费率为管理费率与托管费率之和。历史数据仅供研究参考，不代表未来表现。</p>";
-function IndexEnhancementPage() {
-  const container = React.useRef(null);
-  React.useEffect(() => {
-    const root = container.current;
-const data={"1": [{"A": "1", "B": "中证500", "C": "563030.SH", "D": "易方达中证500增强策略ETF", "E": "易方达", "F": "1.737", "G": "0.6", "H": "10.012", "I": "9.7138", "J": "超额断层第一(9.71%)，费率低"}, {"A": "3", "B": "中证500", "C": "159610.SZ", "D": "景顺长城中证500增强策略ETF", "E": "景顺长城", "F": "1.6368", "G": "0.6", "H": "5.5113", "I": "4.8529", "J": "超额第三(4.85%)"}, {"A": "2", "B": "中证500", "C": "159678.SZ", "D": "博时中证500增强策略ETF", "E": "博时", "F": "1.1604", "G": "0.6", "H": "4.5873", "I": "5.5954", "J": "超额第二(5.60%)"}, {"A": "2", "B": "中证1000", "C": "159680.SZ", "D": "招商中证1000增强策略ETF", "E": "招商", "F": "18.4667", "G": "0.6", "H": "8.6927", "I": "9.0687", "J": "规模最大+超额9.07%，综合最稳"}, {"A": "1", "B": "中证1000", "C": "561590.SH", "D": "华泰柏瑞中证1000增强策略ETF", "E": "华泰柏瑞", "F": "1.3614", "G": "0.8", "H": "10.2457", "I": "11.7626", "J": "近1年超额最高(11.76%)"}, {"A": "1", "B": "沪深300", "C": "561300.SH", "D": "国泰沪深300增强策略ETF", "E": "国泰", "F": "9.9971", "G": "0.6", "H": "9.9716", "I": "11.0115", "J": "规模+超额双料第一(11.01%)"}, {"A": "2", "B": "沪深300", "C": "561000.SH", "D": "华安沪深300增强策略ETF", "E": "华安", "F": "0.6702", "G": "0.6", "H": "5.2448", "I": "5.16", "J": "超额5.16%"}, {"A": "1", "B": "科创50", "C": "588460.SH", "D": "鹏华上证科创板50成份增强策略ETF", "E": "鹏华", "F": "13.8717", "G": "1.1", "H": "2.0905", "I": "3.1033", "J": "规模断层第一"}, {"A": "2", "B": "科创50", "C": "588450.SH", "D": "招商上证科创板50成份增强策略ETF", "E": "招商", "F": "2.4431", "G": "0.6", "H": "0.6827", "I": "3.0784", "J": "低费率+超额3.08%"}, {"A": "1", "B": "中证2000", "C": "159552.SZ", "D": "招商中证2000增强策略ETF", "E": "招商", "F": "16.4181", "G": "0.6", "H": "11.1901", "I": "10.3434", "J": "规模+超额双第一(10.34%)"}, {"A": "2", "B": "中证2000", "C": "159555.SZ", "D": "银华中证2000增强策略ETF", "E": "银华", "F": "0.705", "G": "0.6", "H": "9.712", "I": "9.4715", "J": "超额9.47%"}, {"A": "2", "B": "中证A500", "C": "512370.SH", "D": "华夏中证A500增强策略ETF", "E": "华夏", "F": "3.1134", "G": "0.6", "H": "5.836", "I": "6.1234", "J": "规模第一+超额6.12%"}, {"A": "1", "B": "中证A500", "C": "159249.SZ", "D": "工银中证A500增强策略ETF", "E": "工银瑞信", "F": "1.5917", "G": "0.6", "H": "7.4781", "I": "9.5714", "J": "超额最高(9.57%)"}, {"A": "3", "B": "中证A500", "C": "159226.SZ", "D": "国泰中证A500增强策略ETF", "E": "国泰", "F": "1.2512", "G": "0.6", "H": "4.6264", "I": "4.6916", "J": "超额4.69%"}, {"A": "2", "B": "创业板综", "C": "159292.SZ", "D": "华宝创业板综合增强策略ETF", "E": "华宝", "F": "1.6231", "G": "0.6", "H": "2.7523", "I": "3.3376", "J": "规模第二+低费率"}, {"A": "1", "B": "创业板综", "C": "159290.SZ", "D": "东财创业板综合增强策略ETF", "E": "东财", "F": "0.5979", "G": "0.6", "H": "5.2149", "I": "6.8281", "J": "超额最高(6.83%)"}, {"A": "3", "B": "创业板综", "C": "159291.SZ", "D": "招商创业板综合增强策略ETF", "E": "招商", "F": "0.2144", "G": "0.9", "H": "3.5029", "I": "3.3365", "J": "超额3.34%"}, {"A": "1", "B": "创业板指", "C": "159676.SZ", "D": "富国创业板增强策略ETF", "E": "富国", "F": "3.2903", "G": "0.8", "H": "5.7846", "I": "6.7174", "J": "规模+超额双优(6.72%)"}, {"A": "2", "B": "创业板指", "C": "159675.SZ", "D": "嘉实创业板增强策略ETF", "E": "嘉实", "F": "1.1229", "G": "0.6", "H": "0.7095", "I": "0.3941", "J": "低费率"}, {"A": "2", "B": "科创综指", "C": "588550.SH", "D": "易方达上证科创板综合增强策略ETF", "E": "易方达", "F": "0.9546", "G": "0.6", "H": "0.2669", "I": "1.5625", "J": "超额1.56%"}, {"A": "1", "B": "科创综指", "C": "588670.SH", "D": "嘉实上证科创板综合增强策略ETF", "E": "嘉实", "F": "0.6283", "G": "0.6", "H": "3.0158", "I": "4.144", "J": "超额最高(4.14%)"}, {"A": "1", "B": "科创创业50", "C": "588320.SH", "D": "广发中证科创创业50增强策略ETF", "E": "广发", "F": "2.5775", "G": "0.55", "H": "-0.4821", "I": "-0.3854", "J": "唯一可选(合计费率最低0.55%)"}, {"A": "1", "B": "上证指数", "C": "562710.SH", "D": "鹏华上证综合增强策略ETF", "E": "鹏华", "F": "1.2142", "G": "0.9", "H": "10.5965", "I": "—", "J": "今年超额最高(10.60%)"}, {"A": "2", "B": "上证指数", "C": "563930.SH", "D": "招商上证综合增强策略ETF", "E": "招商", "F": "0.4311", "G": "0.9", "H": "6.2275", "I": "—", "J": "今年超额6.23%"}, {"A": "1", "B": "科创100", "C": "588680.SH", "D": "广发上证科创板100增强策略ETF", "E": "广发", "F": "0.8685", "G": "0.6", "H": "3.3791", "I": "2.9509", "J": "超额为正(2.95%)"}, {"A": "1", "B": "上证50", "C": "563090.SH", "D": "易方达上证50增强策略ETF", "E": "易方达", "F": "0.8005", "G": "0.9", "H": "9.6221", "I": "12.046", "J": "唯一可选(近1年超额12.05%)"}, {"A": "1", "B": "科创价格", "C": "588520.SH", "D": "永赢上证科创板综合价格增强策略ETF", "E": "永赢", "F": "0.2958", "G": "0.6", "H": "—", "I": "—", "J": "唯一可选(超额缺失)"}, {"A": "1", "B": "中证800", "C": "159517.SZ", "D": "银华中证800增强策略ETF", "E": "银华", "F": "0.1367", "G": "0.6", "H": "1.5966", "I": "2.6369", "J": "唯一可选(近1年超额2.64%)"}], "2": [{"A": "1", "B": "中证500", "C": "561550.SH", "D": "华泰柏瑞中证500增强策略ETF", "E": "华泰柏瑞", "F": "上交所", "G": "17.0679", "H": "0.7", "I": "0.1", "J": "1.817", "K": "2.7444"}, {"A": "2", "B": "中证500", "C": "563030.SH", "D": "易方达中证500增强策略ETF", "E": "易方达", "F": "上交所", "G": "1.737", "H": "0.5", "I": "0.1", "J": "10.012", "K": "9.7138"}, {"A": "3", "B": "中证500", "C": "159610.SZ", "D": "景顺长城中证500增强策略ETF", "E": "景顺长城", "F": "深交所", "G": "1.6368", "H": "0.5", "I": "0.1", "J": "5.5113", "K": "4.8529"}, {"A": "4", "B": "中证500", "C": "159678.SZ", "D": "博时中证500增强策略ETF", "E": "博时", "F": "深交所", "G": "1.1604", "H": "0.5", "I": "0.1", "J": "4.5873", "K": "5.5954"}, {"A": "5", "B": "中证500", "C": "561950.SH", "D": "招商中证500增强策略ETF", "E": "招商", "F": "上交所", "G": "0.9469", "H": "0.5", "I": "0.1", "J": "-3.4102", "K": "-4.0821"}, {"A": "6", "B": "中证500", "C": "560100.SH", "D": "南方中证500增强策略ETF", "E": "南方", "F": "上交所", "G": "0.7479", "H": "0.5", "I": "0.05", "J": "1.2451", "K": "1.2186"}, {"A": "7", "B": "中证500", "C": "560950.SH", "D": "汇添富中证500增强策略ETF", "E": "汇添富", "F": "上交所", "G": "0.2513", "H": "0.8", "I": "0.1", "J": "-0.231", "K": "-0.8224"}, {"A": "8", "B": "中证1000", "C": "159680.SZ", "D": "招商中证1000增强策略ETF", "E": "招商", "F": "深交所", "G": "18.4667", "H": "0.5", "I": "0.1", "J": "8.6927", "K": "9.0687"}, {"A": "9", "B": "中证1000", "C": "561590.SH", "D": "华泰柏瑞中证1000增强策略ETF", "E": "华泰柏瑞", "F": "上交所", "G": "1.3614", "H": "0.7", "I": "0.1", "J": "10.2457", "K": "11.7626"}, {"A": "10", "B": "中证1000", "C": "561280.SH", "D": "工银中证1000增强策略ETF", "E": "工银瑞信", "F": "上交所", "G": "1.2253", "H": "0.5", "I": "0.1", "J": "4.5555", "K": "6.3998"}, {"A": "11", "B": "中证1000", "C": "159679.SZ", "D": "国泰中证1000增强策略ETF", "E": "国泰", "F": "深交所", "G": "0.698", "H": "1", "I": "0.1", "J": "3.1651", "K": "3.9939"}, {"A": "12", "B": "中证1000", "C": "159677.SZ", "D": "银华中证1000增强策略ETF", "E": "银华", "F": "深交所", "G": "0.4389", "H": "0.5", "I": "0.1", "J": "5.5701", "K": "5.914"}, {"A": "13", "B": "中证1000", "C": "561780.SH", "D": "博时中证1000增强策略ETF", "E": "博时", "F": "上交所", "G": "0.3906", "H": "0.5", "I": "0.1", "J": "8.2469", "K": "8.7637"}, {"A": "14", "B": "中证1000", "C": "159685.SZ", "D": "天弘中证1000增强策略ETF", "E": "天弘", "F": "深交所", "G": "0.3341", "H": "0.5", "I": "0.1", "J": "6.3628", "K": "6.9259"}, {"A": "15", "B": "中证1000", "C": "560590.SH", "D": "鹏华中证1000增强策略ETF", "E": "鹏华", "F": "上交所", "G": "0.2398", "H": "0.8", "I": "0.15", "J": "2.1711", "K": "3.6651"}, {"A": "16", "B": "沪深300", "C": "561300.SH", "D": "国泰沪深300增强策略ETF", "E": "国泰", "F": "上交所", "G": "9.9971", "H": "0.5", "I": "0.1", "J": "9.9716", "K": "11.0115"}, {"A": "17", "B": "沪深300", "C": "562070.SH", "D": "华宝沪深300增强策略ETF", "E": "华宝", "F": "上交所", "G": "5.3735", "H": "0.8", "I": "0.1", "J": "5.5053"}, {"A": "18", "B": "沪深300", "C": "561990.SH", "D": "招商沪深300增强策略ETF", "E": "招商", "F": "上交所", "G": "2.9301", "H": "0.5", "I": "0.1", "J": "-0.0441", "K": "1.5257"}, {"A": "19", "B": "沪深300", "C": "159238.SZ", "D": "景顺长城沪深300增强策略ETF", "E": "景顺长城", "F": "深交所", "G": "0.9325", "H": "0.5", "I": "0.1", "J": "2.8302", "K": "3.9107"}, {"A": "20", "B": "沪深300", "C": "561000.SH", "D": "华安沪深300增强策略ETF", "E": "华安", "F": "上交所", "G": "0.6702", "H": "0.5", "I": "0.1", "J": "5.2448", "K": "5.16"}, {"A": "21", "B": "科创50", "C": "588460.SH", "D": "鹏华上证科创板50成份增强策略ETF", "E": "鹏华", "F": "上交所", "G": "13.8717", "H": "1", "I": "0.1", "J": "2.0905", "K": "3.1033"}, {"A": "22", "B": "科创50", "C": "588450.SH", "D": "招商上证科创板50成份增强策略ETF", "E": "招商", "F": "上交所", "G": "2.4431", "H": "0.5", "I": "0.1", "J": "0.6827", "K": "3.0784"}, {"A": "23", "B": "科创50", "C": "588370.SH", "D": "南方上证科创板50成份增强策略ETF", "E": "南方", "F": "上交所", "G": "1.7109", "H": "0.5", "I": "0.1", "J": "0.1159", "K": "1.8333"}, {"A": "24", "B": "中证2000", "C": "159552.SZ", "D": "招商中证2000增强策略ETF", "E": "招商", "F": "深交所", "G": "16.4181", "H": "0.5", "I": "0.1", "J": "11.1901", "K": "10.3434"}, {"A": "25", "B": "中证2000", "C": "159555.SZ", "D": "银华中证2000增强策略ETF", "E": "银华", "F": "深交所", "G": "0.705", "H": "0.5", "I": "0.1", "J": "9.712", "K": "9.4715"}, {"A": "26", "B": "中证2000", "C": "159553.SZ", "D": "海富通中证2000增强策略ETF", "E": "海富通", "F": "深交所", "G": "0.2263", "H": "0.5", "I": "0.1", "J": "3.3774", "K": "2.6421"}, {"A": "27", "B": "中证2000", "C": "159556.SZ", "D": "平安中证2000增强策略ETF", "E": "平安", "F": "深交所", "G": "0.1637", "H": "0.5", "I": "0.1", "J": "3.9244", "K": "3.7024"}, {"A": "28", "B": "中证A500", "C": "512370.SH", "D": "华夏中证A500增强策略ETF", "E": "华夏", "F": "上交所", "G": "3.1134", "H": "0.5", "I": "0.1", "J": "5.836", "K": "6.1234"}, {"A": "29", "B": "中证A500", "C": "561090.SH", "D": "华安中证A500增强策略ETF", "E": "华安", "F": "上交所", "G": "2.293", "H": "0.5", "I": "0.1", "J": "2.5803", "K": "1.9114"}, {"A": "30", "B": "中证A500", "C": "159249.SZ", "D": "工银中证A500增强策略ETF", "E": "工银瑞信", "F": "深交所", "G": "1.5917", "H": "0.5", "I": "0.1", "J": "7.4781", "K": "9.5714"}, {"A": "31", "B": "中证A500", "C": "159226.SZ", "D": "国泰中证A500增强策略ETF", "E": "国泰", "F": "深交所", "G": "1.2512", "H": "0.5", "I": "0.1", "J": "4.6264", "K": "4.6916"}, {"A": "32", "B": "中证A500", "C": "563550.SH", "D": "摩根中证A500增强策略ETF", "E": "摩根", "F": "上交所", "G": "0.8799", "H": "0.5", "I": "0.1", "J": "-2.953", "K": "-3.2814"}, {"A": "33", "B": "中证A500", "C": "563600.SH", "D": "易方达中证A500增强策略ETF", "E": "易方达", "F": "上交所", "G": "0.6263", "H": "0.5", "I": "0.1", "J": "-0.8442", "K": "-0.7419"}, {"A": "34", "B": "中证A500", "C": "563630.SH", "D": "国联安中证A500增强策略ETF", "E": "国联安", "F": "上交所", "G": "0.4748", "H": "0.5", "I": "0.1", "J": "0.1101", "K": "0.1282"}, {"A": "35", "B": "中证A500", "C": "159240.SZ", "D": "天弘中证A500增强策略ETF", "E": "天弘", "F": "深交所", "G": "0.233", "H": "0.5", "I": "0.1", "J": "3.1223", "K": "3.2055"}, {"A": "36", "B": "创业板综", "C": "158022.SZ", "D": "国联创业板综合增强策略ETF", "E": "国联", "F": "深交所", "G": "2.2708", "H": "0.8", "I": "0.1", "J": "-1.6023"}, {"A": "37", "B": "创业板综", "C": "159292.SZ", "D": "华宝创业板综合增强策略ETF", "E": "华宝", "F": "深交所", "G": "1.6231", "H": "0.5", "I": "0.1", "J": "2.7523", "K": "3.3376"}, {"A": "38", "B": "创业板综", "C": "159290.SZ", "D": "东财创业板综合增强策略ETF", "E": "东财", "F": "深交所", "G": "0.5979", "H": "0.5", "I": "0.1", "J": "5.2149", "K": "6.8281"}, {"A": "39", "B": "创业板综", "C": "159291.SZ", "D": "招商创业板综合增强策略ETF", "E": "招商", "F": "深交所", "G": "0.2144", "H": "0.8", "I": "0.1", "J": "3.5029", "K": "3.3365"}, {"A": "40", "B": "创业板综", "C": "159293.SZ", "D": "建信创业板综合增强策略ETF", "E": "建信", "F": "深交所", "G": "0.2087", "H": "0.5", "I": "0.1", "J": "1.4192"}, {"A": "41", "B": "创业板指", "C": "159676.SZ", "D": "富国创业板增强策略ETF", "E": "富国", "F": "深交所", "G": "3.2903", "H": "0.7", "I": "0.1", "J": "5.7846", "K": "6.7174"}, {"A": "42", "B": "创业板指", "C": "159675.SZ", "D": "嘉实创业板增强策略ETF", "E": "嘉实", "F": "深交所", "G": "1.1229", "H": "0.5", "I": "0.1", "J": "0.7095", "K": "0.3941"}, {"A": "43", "B": "科创综指", "C": "589280.SH", "D": "华宝上证科创板综合增强策略ETF", "E": "华宝", "F": "上交所", "G": "1.3482", "H": "0.5", "I": "0.1", "J": "-21.8897"}, {"A": "44", "B": "科创综指", "C": "588550.SH", "D": "易方达上证科创板综合增强策略ETF", "E": "易方达", "F": "上交所", "G": "0.9546", "H": "0.5", "I": "0.1", "J": "0.2669", "K": "1.5625"}, {"A": "45", "B": "科创综指", "C": "588670.SH", "D": "嘉实上证科创板综合增强策略ETF", "E": "嘉实", "F": "上交所", "G": "0.6283", "H": "0.5", "I": "0.1", "J": "3.0158", "K": "4.144"}, {"A": "46", "B": "科创综指", "C": "588690.SH", "D": "银华上证科创板综合增强策略ETF", "E": "银华", "F": "上交所", "G": "0.5909", "H": "0.5", "I": "0.1", "J": "-3.3628", "K": "-3.8419"}, {"A": "47", "B": "科创创业50", "C": "588320.SH", "D": "广发中证科创创业50增强策略ETF", "E": "广发", "F": "上交所", "G": "2.5775", "H": "0.5", "I": "0.05", "J": "-0.4821", "K": "-0.3854"}, {"A": "48", "B": "上证指数", "C": "562710.SH", "D": "鹏华上证综合增强策略ETF", "E": "鹏华", "F": "上交所", "G": "1.2142", "H": "0.8", "I": "0.1", "J": "10.5965"}, {"A": "49", "B": "上证指数", "C": "562810.SH", "D": "嘉实上证综合增强策略ETF", "E": "嘉实", "F": "上交所", "G": "0.607", "H": "0.5", "I": "0.1", "J": "2.5495", "K": "1.7511"}, {"A": "50", "B": "上证指数", "C": "563930.SH", "D": "招商上证综合增强策略ETF", "E": "招商", "F": "上交所", "G": "0.4311", "H": "0.8", "I": "0.1", "J": "6.2275"}, {"A": "51", "B": "科创100", "C": "588500.SH", "D": "易方达上证科创板100增强策略ETF", "E": "易方达", "F": "上交所", "G": "1.2843", "H": "0.5", "I": "0.1", "J": "-6.0089", "K": "-4.8439"}, {"A": "52", "B": "科创100", "C": "588680.SH", "D": "广发上证科创板100增强策略ETF", "E": "广发", "F": "上交所", "G": "0.8685", "H": "0.5", "I": "0.1", "J": "3.3791", "K": "2.9509"}, {"A": "53", "B": "上证50", "C": "563090.SH", "D": "易方达上证50增强策略ETF", "E": "易方达", "F": "上交所", "G": "0.8005", "H": "0.8", "I": "0.1", "J": "9.6221", "K": "12.046"}, {"A": "54", "B": "中证A50", "C": "512030.SH", "D": "易方达中证A50增强策略ETF", "E": "易方达", "F": "上交所", "G": "0.4509", "H": "0.8", "I": "0.1", "J": "-2.0021", "K": "-1.6498"}, {"A": "55", "B": "科创价格", "C": "588520.SH", "D": "永赢上证科创板综合价格增强策略ETF", "E": "永赢", "F": "上交所", "G": "0.2958", "H": "0.5", "I": "0.1"}, {"A": "56", "B": "中证800", "C": "159517.SZ", "D": "银华中证800增强策略ETF", "E": "银华", "F": "深交所", "G": "0.1367", "H": "0.5", "I": "0.1", "J": "1.5966", "K": "2.6369"}], "3": [{"A": "中证500", "B": "7", "C": "563030.SH·易方达中证500增强策略ETF / 159678.SZ·博时中证500增强策略ETF / 159610.SZ·景顺长城中证500增强策略ETF", "D": "563030.SH", "E": "9.7138", "F": "1.737", "G": "0.6", "H": "龙头华泰柏瑞(17亿)超额仅2.74%掉出前三；招商/汇添富超额为负"}, {"A": "中证1000", "B": "8", "C": "561590.SH·华泰柏瑞中证1000增强策略ETF / 159680.SZ·招商中证1000增强策略ETF / 561780.SH·博时中证1000增强策略ETF", "D": "561590.SH", "E": "11.7626", "F": "1.3614", "G": "0.8", "H": "华泰柏瑞超额最高但规模仅1.36亿、费率0.8%"}, {"A": "沪深300", "B": "5", "C": "561300.SH·国泰沪深300增强策略ETF / 561000.SH·华安沪深300增强策略ETF / 159238.SZ·景顺长城沪深300增强策略ETF", "D": "561300.SH", "E": "11.0115", "F": "9.9971", "G": "0.6", "H": "国泰双料第一；招商超额仅1.53%"}, {"A": "科创50", "B": "3", "C": "588460.SH·鹏华上证科创板50成份增强策略ETF / 588450.SH·招商上证科创板50成份增强策略ETF / 588370.SH·南方上证科创板50成份增强策略ETF", "D": "588460.SH", "E": "3.1033", "F": "13.8717", "G": "1.1", "H": "三只超额均低，龙头1.1%费率吃增厚"}, {"A": "中证2000", "B": "4", "C": "159552.SZ·招商中证2000增强策略ETF / 159555.SZ·银华中证2000增强策略ETF / 159556.SZ·平安中证2000增强策略ETF", "D": "159552.SZ", "E": "10.3434", "F": "16.4181", "G": "0.6", "H": "招商规模+超额双第一，最理想"}, {"A": "中证A500", "B": "8", "C": "159249.SZ·工银中证A500增强策略ETF / 512370.SH·华夏中证A500增强策略ETF / 159226.SZ·国泰中证A500增强策略ETF", "D": "159249.SZ", "E": "9.5714", "F": "1.5917", "G": "0.6", "H": "工银超额反超华夏；摩根/易方达超额为负"}, {"A": "创业板综", "B": "5", "C": "159290.SZ·东财创业板综合增强策略ETF / 159292.SZ·华宝创业板综合增强策略ETF / 159291.SZ·招商创业板综合增强策略ETF", "D": "159290.SZ", "E": "6.8281", "F": "0.5979", "G": "0.6", "H": "规模第一国联今年超额-1.60%被淘汰"}, {"A": "创业板指", "B": "2", "C": "159676.SZ·富国创业板增强策略ETF / 159675.SZ·嘉实创业板增强策略ETF", "D": "159676.SZ", "E": "6.7174", "F": "3.2903", "G": "0.8", "H": "嘉实超额近乎为零"}, {"A": "科创综指", "B": "4", "C": "588670.SH·嘉实上证科创板综合增强策略ETF / 588550.SH·易方达上证科创板综合增强策略ETF", "D": "588670.SH", "E": "4.144", "F": "0.6283", "G": "0.6", "H": "华宝今年超额-21.89%严重异常需核查"}, {"A": "科创创业50", "B": "1", "C": "588320.SH·广发中证科创创业50增强策略ETF", "D": "588320.SH", "E": "-0.3854", "F": "2.5775", "G": "0.55", "H": "唯一可选但超额为负，仅作配置通道"}, {"A": "上证指数", "B": "3", "C": "562710.SH·鹏华上证综合增强策略ETF / 563930.SH·招商上证综合增强策略ETF / 562810.SH·嘉实上证综合增强策略ETF", "D": "562710.SH", "F": "1.2142", "G": "0.9", "H": "龙头费率0.9%偏高"}, {"A": "科创100", "B": "2", "C": "588680.SH·广发上证科创板100增强策略ETF", "D": "588680.SH", "E": "2.9509", "F": "0.8685", "G": "0.6", "H": "易方达超额-4.84%，广发反超"}, {"A": "上证50", "B": "1", "C": "563090.SH·易方达上证50增强策略ETF", "D": "563090.SH", "E": "12.046", "F": "0.8005", "G": "0.9", "H": "唯一可选，近1年超额12.05%"}, {"A": "中证A50", "B": "1", "C": "512030.SH·易方达中证A50增强策略ETF", "D": "512030.SH", "E": "-1.6498", "F": "0.4509", "G": "0.9", "H": "唯一可选，超额为负"}, {"A": "科创价格", "B": "1", "C": "588520.SH·永赢上证科创板综合价格增强策略ETF", "D": "588520.SH", "F": "0.2958", "G": "0.6", "H": "唯一可选，超额缺失"}, {"A": "中证800", "B": "1", "C": "159517.SZ·银华中证800增强策略ETF", "D": "159517.SZ", "E": "2.6369", "F": "0.1367", "G": "0.6", "H": "唯一可选，超额2.64%"}], "4": [{"A": "中证500", "B": "561950.SH", "C": "招商中证500增强策略ETF", "D": "0.9469", "E": "-3.4102", "F": "-4.0821", "G": "今年超额-3.41%严重跑输；近1年超额-4.08%为负"}, {"A": "中证500", "B": "560950.SH", "C": "汇添富中证500增强策略ETF", "D": "0.2513", "E": "-0.231", "F": "-0.8224", "G": "今年超额-0.23%为负；近1年超额-0.82%为负"}, {"A": "沪深300", "B": "561990.SH", "C": "招商沪深300增强策略ETF", "D": "2.9301", "E": "-0.0441", "F": "1.5257", "G": "今年超额-0.04%为负"}, {"A": "中证A500", "B": "563550.SH", "C": "摩根中证A500增强策略ETF", "D": "0.8799", "E": "-2.953", "F": "-3.2814", "G": "今年超额-2.95%为负；近1年超额-3.28%为负"}, {"A": "中证A500", "B": "563600.SH", "C": "易方达中证A500增强策略ETF", "D": "0.6263", "E": "-0.8442", "F": "-0.7419", "G": "今年超额-0.84%为负；近1年超额-0.74%为负"}, {"A": "创业板综", "B": "158022.SZ", "C": "国联创业板综合增强策略ETF", "D": "2.2708", "E": "-1.6023", "F": "—", "G": "今年超额-1.60%为负；近1年数据缺失"}, {"A": "科创综指", "B": "589280.SH", "C": "华宝上证科创板综合增强策略ETF", "D": "1.3482", "E": "-21.8897", "F": "—", "G": "今年超额-21.89%严重跑输；近1年数据缺失"}, {"A": "科创综指", "B": "588690.SH", "C": "银华上证科创板综合增强策略ETF", "D": "0.5909", "E": "-3.3628", "F": "-3.8419", "G": "今年超额-3.36%严重跑输；近1年超额-3.84%为负"}, {"A": "科创创业50", "B": "588320.SH", "C": "广发中证科创创业50增强策略ETF", "D": "2.5775", "E": "-0.4821", "F": "-0.3854", "G": "今年超额-0.48%为负；近1年超额-0.39%为负"}, {"A": "科创100", "B": "588500.SH", "C": "易方达上证科创板100增强策略ETF", "D": "1.2843", "E": "-6.0089", "F": "-4.8439", "G": "今年超额-6.01%严重跑输；近1年超额-4.84%为负"}, {"A": "中证A50", "B": "512030.SH", "C": "易方达中证A50增强策略ETF", "D": "0.4509", "E": "-2.0021", "F": "-1.6498", "G": "今年超额-2.00%为负；近1年超额-1.65%为负"}]};
-const esc=x=>String(x??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const selected=data['1'].filter(r=>r.C&&r.D).map(r=>({index:r.B,code:r.C,name:r.D,manager:r.E,scale:r.F,fee:r.G,year:r.H,one:r.I,note:r.J}));
-const all=data['2'].filter(r=>r.C&&r.D).map(r=>({index:r.B,code:r.C,name:r.D,manager:r.E,scale:r.G,fee:r.H&&r.I?(+r.H + +r.I).toFixed(2):'',year:r.J,one:r.K,note:''}));
-const idx=root.querySelector('#index'),search=root.querySelector('#search');let view='selected',sort='one',direction=-1;const preferredOrder=['上证50','沪深300','中证A50','中证A500','中证500','中证800','中证1000','中证2000','上证指数','创业板指','创业板综','科创50','科创100','科创综指','科创价格','科创创业50'];const availableIndices=[...new Set(all.map(r=>r.index).filter(Boolean))];const indices=[...preferredOrder.filter(i=>availableIndices.includes(i)),...availableIndices.filter(i=>!preferredOrder.includes(i))];indices.forEach(v=>idx.add(new Option(v,v)));root.querySelector('#stats').innerHTML=`<div class="stat"><strong>${all.length}</strong><span>全量产品</span></div><div class="stat"><strong>${indices.length}</strong><span>覆盖指数</span></div><div class="stat"><strong>${selected.length}</strong><span>原表优选产品</span></div>`;
-function num(v){return v!==undefined&&v!==null&&v!==''&&!isNaN(Number(v))?Number(v):null}function fmt(v){const x=num(v);return x===null?'—':x.toFixed(2)}function compare(a,b){let x=num(a[sort]),y=num(b[sort]);if(x!==null&&y!==null)return direction*(x-y);if(x===null&&y!==null)return 1;if(x!==null&&y===null)return -1;return direction*String(a[sort]||'').localeCompare(String(b[sort]||''),'zh')}
-const headers=[['name','产品'],['year','今年超额（%）'],['one','近1年超额（%）'],['scale','规模（亿元）'],['fee','合计费率（%）']];
-function render(){let arr=(view==='selected'?selected:all).filter(r=>(!idx.value||r.index===idx.value)&&(!search.value||[r.name,r.code].join(' ').toLowerCase().includes(search.value.toLowerCase())));root.querySelector('#count').textContent=`显示 ${arr.length} 只产品 · ${new Set(arr.map(r=>r.index)).size} 个指数`;root.querySelector('#groups').innerHTML=indices.filter(i=>arr.some(r=>r.index===i)).map(i=>{const items=arr.filter(r=>r.index===i).sort(compare);const info=data['3'].find(r=>r.A===i);return `<section class="group"><div class="group-head"><h3>${esc(i)}</h3><span>本组 ${items.length} 只产品</span></div><div class="tablewrap"><table><thead><tr>${headers.map(([key,label])=>`<th><button data-key="${key}" aria-label="按${label}排序">${label}${sort===key?(direction<0?' ↓':' ↑'):''}</button></th>`).join('')}<th>原表入选说明</th></tr></thead><tbody>${items.map(r=>`<tr><td>${esc(r.name)}<span class="code">${esc(r.code)}</span></td><td class="${num(r.year)>0?'pos':num(r.year)<0?'neg':''}">${fmt(r.year)}</td><td class="${num(r.one)>0?'pos':num(r.one)<0?'neg':''}">${fmt(r.one)}</td><td>${fmt(r.scale)}</td><td>${fmt(r.fee)}</td><td>${esc(r.note||'—')}</td></tr>`).join('')}</tbody></table></div>${info?.H?`<div class="group-note">原表提示：${esc(info.H)}</div>`:''}</section>`}).join('')||'<div class="panel empty">没有符合条件的产品</div>'}
-root.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;root.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('active',x===b));render()});root.querySelector('#groups').addEventListener('click',e=>{const b=e.target.closest('[data-key]');if(!b)return;let k=b.dataset.key;direction=sort===k?-direction:-1;sort=k;render()});idx.onchange=render;search.oninput=render;render();
-  }, []);
-  return React.createElement("main", {id:"main-content", className:"v2-main enhancement-page", ref:container, dangerouslySetInnerHTML:{__html:enhancementMarkup}});
+// Index enhancement compares fund returns with the related price index.
+window.ETFEnhancementComparison = {
+  "asOf": "2026-12-02",
+  "groups": [
+    {
+      "name": "上证50",
+      "code": "000016",
+      "benchmark": "上证50指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -6.3385602
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -4.6826055
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -2.5884904
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000016"
+    },
+    {
+      "name": "沪深300",
+      "code": "000300",
+      "benchmark": "沪深300指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -11.962358
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -10.5007762
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -10.3754211
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000300"
+    },
+    {
+      "name": "中证A50",
+      "code": "930050",
+      "benchmark": "中证A50指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -11.1413195
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -9.7944789
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -9.2014931
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=930050"
+    },
+    {
+      "name": "中证A500",
+      "code": "000510",
+      "benchmark": "中证A500指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -12.960541
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -10.2301327
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -12.5120015
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000510"
+    },
+    {
+      "name": "中证500",
+      "code": "000905",
+      "benchmark": "中证小盘500指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -11.9579617
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -6.6397739
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -14.9612575
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000905"
+    },
+    {
+      "name": "中证800",
+      "code": "000906",
+      "benchmark": "中证800指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -11.9228759
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -9.4437848
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -11.6260573
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000906"
+    },
+    {
+      "name": "中证1000",
+      "code": "000852",
+      "benchmark": "中证1000指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -17.2948199
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -14.1045346
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -17.1691878
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000852"
+    },
+    {
+      "name": "中证2000",
+      "code": "932000",
+      "benchmark": "中证2000指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -17.2063823
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -14.4007566
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -15.9244735
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=932000"
+    },
+    {
+      "name": "上证指数",
+      "code": "000001",
+      "benchmark": "上证综合指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -7.5860957
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -5.899618
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -6.9424746
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000001"
+    },
+    {
+      "name": "创业板指",
+      "code": "399006",
+      "benchmark": "创业板指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -22.4424554
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -19.1084773
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -24.9963771
+        }
+      },
+      "source": "WeStock · 国证指数",
+      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399006"
+    },
+    {
+      "name": "创业板综",
+      "code": "399102",
+      "benchmark": "创业板综合指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -19.3667886
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -16.7721761
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -20.9050146
+        }
+      },
+      "source": "WeStock · 国证指数",
+      "url": "https://www.cnindex.com.cn/module/index-detail.html?act_menu=1&indexCode=399102"
+    },
+    {
+      "name": "科创50",
+      "code": "000688",
+      "benchmark": "上证科创板50成份指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": 3.9830382
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": 5.8765604
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -13.5917409
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000688"
+    },
+    {
+      "name": "科创100",
+      "code": "000698",
+      "benchmark": "上证科创板100指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": 0.4259464
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": 8.1432022
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -19.940289
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000698"
+    },
+    {
+      "name": "科创综指",
+      "code": "000681",
+      "benchmark": "上证科创板综合价格指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -3.7610928
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": 0.4831046
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -17.1706716
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000681",
+      "note": "本组产品跟踪科创综指（000680）。页面超额统一对照对应的科创价格指数（000681）。"
+    },
+    {
+      "name": "科创价格",
+      "code": "000681",
+      "benchmark": "上证科创板综合价格指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -3.7610928
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": 0.4831046
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -17.1706716
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=000681"
+    },
+    {
+      "name": "科创创业50",
+      "code": "931643",
+      "benchmark": "中证科创创业50指数",
+      "periods": {
+        "ytd": {
+          "start": "2025-12-31",
+          "end": "2026-12-02",
+          "index": -14.1463512
+        },
+        "year": {
+          "start": "2025-12-02",
+          "end": "2026-12-02",
+          "index": -10.5906675
+        },
+        "quarter": {
+          "start": "2026-09-02",
+          "end": "2026-12-02",
+          "index": -24.1339594
+        }
+      },
+      "source": "中证指数官网",
+      "url": "https://www.csindex.com.cn/#/indices/family/detail?indexCode=931643"
+    }
+  ],
+  "products": [
+    {
+      "name": "易方达上证50增强策略ETF",
+      "code": "563090.SH",
+      "group": "上证50",
+      "selected": true,
+      "scale": 0.8005,
+      "fee": 0.9,
+      "history": {
+        "ytd": "9.6221",
+        "year": "12.046"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_563090.html",
+      "periods": {
+        "ytd": {
+          "nav": 2.8276194,
+          "excess": 9.1661796
+        },
+        "year": {
+          "nav": 7.171481,
+          "excess": 11.8540865
+        },
+        "quarter": {
+          "nav": -9.3944099,
+          "excess": -6.8059195
+        }
+      },
+      "originalNote": "唯一可选(近1年超额12.05%)"
+    },
+    {
+      "name": "国泰沪深300增强策略ETF",
+      "code": "561300.SH",
+      "group": "沪深300",
+      "selected": true,
+      "scale": 9.9971,
+      "fee": 0.6,
+      "history": {
+        "ytd": "9.9716",
+        "year": "11.0115"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561300.html",
+      "periods": {
+        "ytd": {
+          "nav": -1.2756127,
+          "excess": 10.6867453
+        },
+        "year": {
+          "nav": 1.1318037,
+          "excess": 11.6325799
+        },
+        "quarter": {
+          "nav": -7.1860246,
+          "excess": 3.1893965
+        }
+      },
+      "originalNote": "规模+超额双料第一(11.01%)",
+      "contract": [
+        "沪深300指数收益率",
+        -2.88,
+        -3.89,
+        1.01,
+        "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-04-22/561300_20260422_7HLQ.pdf#page=5"
+      ]
+    },
+    {
+      "name": "华宝沪深300增强策略ETF",
+      "code": "562070.SH",
+      "group": "沪深300",
+      "selected": false,
+      "scale": 5.3735,
+      "fee": 0.9,
+      "history": {
+        "ytd": "5.5053",
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_562070.html",
+      "periods": {
+        "ytd": {
+          "nav": -5.9204625,
+          "excess": 6.0418955
+        },
+        "year": {
+          "nav": null,
+          "excess": null,
+          "status": "未满一年"
+        },
+        "quarter": {
+          "nav": -9.3014317,
+          "excess": 1.0739894
+        }
+      }
+    },
+    {
+      "name": "招商沪深300增强策略ETF",
+      "code": "561990.SH",
+      "group": "沪深300",
+      "selected": false,
+      "scale": 2.9301,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-0.0441",
+        "year": "1.5257"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561990.html",
+      "periods": {
+        "ytd": {
+          "nav": -11.4185206,
+          "excess": 0.5438374
+        },
+        "year": {
+          "nav": -8.50437,
+          "excess": 1.9964062
+        },
+        "quarter": {
+          "nav": -8.2340195,
+          "excess": 2.1414016
+        }
+      }
+    },
+    {
+      "name": "景顺长城沪深300增强策略ETF",
+      "code": "159238.SZ",
+      "group": "沪深300",
+      "selected": false,
+      "scale": 0.9325,
+      "fee": 0.6,
+      "history": {
+        "ytd": "2.8302",
+        "year": "3.9107"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159238.html",
+      "periods": {
+        "ytd": {
+          "nav": -8.9435484,
+          "excess": 3.0188096
+        },
+        "year": {
+          "nav": -6.4695162,
+          "excess": 4.03126
+        },
+        "quarter": {
+          "nav": -12.1733043,
+          "excess": -1.7978832
+        }
+      }
+    },
+    {
+      "name": "华安沪深300增强策略ETF",
+      "code": "561000.SH",
+      "group": "沪深300",
+      "selected": true,
+      "scale": 0.6702,
+      "fee": 0.6,
+      "history": {
+        "ytd": "5.2448",
+        "year": "5.16"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561000.html",
+      "periods": {
+        "ytd": {
+          "nav": -6.9252718,
+          "excess": 5.0370862
+        },
+        "year": {
+          "nav": -5.6298381,
+          "excess": 4.8709381
+        },
+        "quarter": {
+          "nav": -7.4888855,
+          "excess": 2.8865356
+        }
+      },
+      "originalNote": "超额5.16%"
+    },
+    {
+      "name": "易方达中证A50增强策略ETF",
+      "code": "512030.SH",
+      "group": "中证A50",
+      "selected": false,
+      "scale": 0.4509,
+      "fee": 0.9,
+      "history": {
+        "ytd": "-2.0021",
+        "year": "-1.6498"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_512030.html",
+      "periods": {
+        "ytd": {
+          "nav": -13.2461677,
+          "excess": -2.1048482
+        },
+        "year": {
+          "nav": -11.3598673,
+          "excess": -1.5653884
+        },
+        "quarter": {
+          "nav": -12.1530314,
+          "excess": -2.9515383
+        }
+      }
+    },
+    {
+      "name": "华夏中证A500增强策略ETF",
+      "code": "512370.SH",
+      "group": "中证A500",
+      "selected": true,
+      "scale": 3.1134,
+      "fee": 0.6,
+      "history": {
+        "ytd": "5.836",
+        "year": "6.1234"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_512370.html",
+      "periods": {
+        "ytd": {
+          "nav": -6.925405,
+          "excess": 6.035136
+        },
+        "year": {
+          "nav": -4.0029379,
+          "excess": 6.2271948
+        },
+        "quarter": {
+          "nav": -12.1639785,
+          "excess": 0.348023
+        }
+      },
+      "originalNote": "规模第一+超额6.12%"
+    },
+    {
+      "name": "华安中证A500增强策略ETF",
+      "code": "561090.SH",
+      "group": "中证A500",
+      "selected": false,
+      "scale": 2.293,
+      "fee": 0.6,
+      "history": {
+        "ytd": "2.5803",
+        "year": "1.9114"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561090.html",
+      "periods": {
+        "ytd": {
+          "nav": -10.5263158,
+          "excess": 2.4342252
+        },
+        "year": {
+          "nav": -8.5195166,
+          "excess": 1.7106161
+        },
+        "quarter": {
+          "nav": -13.0905187,
+          "excess": -0.5785172
+        }
+      }
+    },
+    {
+      "name": "工银中证A500增强策略ETF",
+      "code": "159249.SZ",
+      "group": "中证A500",
+      "selected": true,
+      "scale": 1.5917,
+      "fee": 0.6,
+      "history": {
+        "ytd": "7.4781",
+        "year": "9.5714"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159249.html",
+      "periods": {
+        "ytd": {
+          "nav": -5.4932027,
+          "excess": 7.4673383
+        },
+        "year": {
+          "nav": -0.7141078,
+          "excess": 9.5160249
+        },
+        "quarter": {
+          "nav": -13.1473814,
+          "excess": -0.6353799
+        }
+      },
+      "originalNote": "超额最高(9.57%)"
+    },
+    {
+      "name": "国泰中证A500增强策略ETF",
+      "code": "159226.SZ",
+      "group": "中证A500",
+      "selected": true,
+      "scale": 1.2512,
+      "fee": 0.6,
+      "history": {
+        "ytd": "4.6264",
+        "year": "4.6916"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159226.html",
+      "periods": {
+        "ytd": {
+          "nav": -7.525207,
+          "excess": 5.435334
+        },
+        "year": {
+          "nav": -4.6246195,
+          "excess": 5.6055132
+        },
+        "quarter": {
+          "nav": -10.2545744,
+          "excess": 2.2574271
+        }
+      },
+      "originalNote": "超额4.69%"
+    },
+    {
+      "name": "摩根中证A500增强策略ETF",
+      "code": "563550.SH",
+      "group": "中证A500",
+      "selected": false,
+      "scale": 0.8799,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-2.953",
+        "year": "-3.2814"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_563550.html",
+      "periods": {
+        "ytd": {
+          "nav": -15.3510218,
+          "excess": -2.3904808
+        },
+        "year": {
+          "nav": -13.1320819,
+          "excess": -2.9019492
+        },
+        "quarter": {
+          "nav": -17.2333226,
+          "excess": -4.7213211
+        }
+      }
+    },
+    {
+      "name": "易方达中证A500增强策略ETF",
+      "code": "563600.SH",
+      "group": "中证A500",
+      "selected": false,
+      "scale": 0.6263,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-0.8442",
+        "year": "-0.7419"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_563600.html",
+      "periods": {
+        "ytd": {
+          "nav": -13.5176799,
+          "excess": -0.5571389
+        },
+        "year": {
+          "nav": -10.7753479,
+          "excess": -0.5452152
+        },
+        "quarter": {
+          "nav": -13.0653753,
+          "excess": -0.5533738
+        }
+      }
+    },
+    {
+      "name": "国联安中证A500增强策略ETF",
+      "code": "563630.SH",
+      "group": "中证A500",
+      "selected": false,
+      "scale": 0.4748,
+      "fee": 0.6,
+      "history": {
+        "ytd": "0.1101",
+        "year": "0.1282"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_563630.html",
+      "periods": {
+        "ytd": {
+          "nav": -12.4817162,
+          "excess": 0.4788248
+        },
+        "year": {
+          "nav": -9.7233864,
+          "excess": 0.5067463
+        },
+        "quarter": {
+          "nav": -14.3470654,
+          "excess": -1.8350639
+        }
+      }
+    },
+    {
+      "name": "天弘中证A500增强策略ETF",
+      "code": "159240.SZ",
+      "group": "中证A500",
+      "selected": false,
+      "scale": 0.233,
+      "fee": 0.6,
+      "history": {
+        "ytd": "3.1223",
+        "year": "3.2055"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159240.html",
+      "periods": {
+        "ytd": {
+          "nav": -9.7074896,
+          "excess": 3.2530514
+        },
+        "year": {
+          "nav": -6.9482402,
+          "excess": 3.2818925
+        },
+        "quarter": {
+          "nav": -12.184447,
+          "excess": 0.3275545
+        }
+      }
+    },
+    {
+      "name": "华泰柏瑞中证500增强策略ETF",
+      "code": "561550.SH",
+      "group": "中证500",
+      "selected": false,
+      "scale": 17.0679,
+      "fee": 0.8,
+      "history": {
+        "ytd": "1.817",
+        "year": "2.7444"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561550.html",
+      "periods": {
+        "ytd": {
+          "nav": -10.2441697,
+          "excess": 1.713792
+        },
+        "year": {
+          "nav": -4.1934675,
+          "excess": 2.4463064
+        },
+        "quarter": {
+          "nav": -17.5485262,
+          "excess": -2.5872687
+        }
+      }
+    },
+    {
+      "name": "易方达中证500增强策略ETF",
+      "code": "563030.SH",
+      "group": "中证500",
+      "selected": true,
+      "scale": 1.737,
+      "fee": 0.6,
+      "history": {
+        "ytd": "10.012",
+        "year": "9.7138"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_563030.html",
+      "periods": {
+        "ytd": {
+          "nav": -2.5494277,
+          "excess": 9.408534
+        },
+        "year": {
+          "nav": 2.3657089,
+          "excess": 9.0054828
+        },
+        "quarter": {
+          "nav": -16.035863,
+          "excess": -1.0746055
+        }
+      },
+      "originalNote": "超额断层第一(9.71%)，费率低"
+    },
+    {
+      "name": "景顺长城中证500增强策略ETF",
+      "code": "159610.SZ",
+      "group": "中证500",
+      "selected": true,
+      "scale": 1.6368,
+      "fee": 0.6,
+      "history": {
+        "ytd": "5.5113",
+        "year": "4.8529"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159610.html",
+      "periods": {
+        "ytd": {
+          "nav": -6.4931556,
+          "excess": 5.4648061
+        },
+        "year": {
+          "nav": -1.8156028,
+          "excess": 4.8241711
+        },
+        "quarter": {
+          "nav": -16.882805,
+          "excess": -1.9215475
+        }
+      },
+      "originalNote": "超额第三(4.85%)"
+    },
+    {
+      "name": "博时中证500增强策略ETF",
+      "code": "159678.SZ",
+      "group": "中证500",
+      "selected": true,
+      "scale": 1.1604,
+      "fee": 0.6,
+      "history": {
+        "ytd": "4.5873",
+        "year": "5.5954"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159678.html",
+      "periods": {
+        "ytd": {
+          "nav": -6.6604995,
+          "excess": 5.2974622
+        },
+        "year": {
+          "nav": -0.4024298,
+          "excess": 6.2373441
+        },
+        "quarter": {
+          "nav": -14.2847808,
+          "excess": 0.6764767
+        }
+      },
+      "originalNote": "超额第二(5.60%)"
+    },
+    {
+      "name": "招商中证500增强策略ETF",
+      "code": "561950.SH",
+      "group": "中证500",
+      "selected": false,
+      "scale": 0.9469,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-3.4102",
+        "year": "-4.0821"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561950.html",
+      "periods": {
+        "ytd": {
+          "nav": -14.5426851,
+          "excess": -2.5847234
+        },
+        "year": {
+          "nav": -10.0610687,
+          "excess": -3.4212948
+        },
+        "quarter": {
+          "nav": -14.1441376,
+          "excess": 0.8171199
+        }
+      }
+    },
+    {
+      "name": "南方中证500增强策略ETF",
+      "code": "560100.SH",
+      "group": "中证500",
+      "selected": false,
+      "scale": 0.7479,
+      "fee": 0.55,
+      "history": {
+        "ytd": "1.2451",
+        "year": "1.2186"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_560100.html",
+      "periods": {
+        "ytd": {
+          "nav": -10.6422165,
+          "excess": 1.3157452
+        },
+        "year": {
+          "nav": -5.5362736,
+          "excess": 1.1035003
+        },
+        "quarter": {
+          "nav": -16.0472465,
+          "excess": -1.085989
+        }
+      }
+    },
+    {
+      "name": "汇添富中证500增强策略ETF",
+      "code": "560950.SH",
+      "group": "中证500",
+      "selected": false,
+      "scale": 0.2513,
+      "fee": 0.9,
+      "history": {
+        "ytd": "-0.231",
+        "year": "-0.8224"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_560950.html",
+      "periods": {
+        "ytd": {
+          "nav": -12.0702597,
+          "excess": -0.112298
+        },
+        "year": {
+          "nav": -7.5234862,
+          "excess": -0.8837123
+        },
+        "quarter": {
+          "nav": -14.0950425,
+          "excess": 0.866215
+        }
+      }
+    },
+    {
+      "name": "银华中证800增强策略ETF",
+      "code": "159517.SZ",
+      "group": "中证800",
+      "selected": true,
+      "scale": 0.1367,
+      "fee": 0.6,
+      "history": {
+        "ytd": "1.5966",
+        "year": "2.6369"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159517.html",
+      "periods": {
+        "ytd": {
+          "nav": -10.0201644,
+          "excess": 1.9027115
+        },
+        "year": {
+          "nav": -6.4731963,
+          "excess": 2.9705885
+        },
+        "quarter": {
+          "nav": -13.1781786,
+          "excess": -1.5521213
+        }
+      },
+      "originalNote": "唯一可选(近1年超额2.64%)"
+    },
+    {
+      "name": "招商中证1000增强策略ETF",
+      "code": "159680.SZ",
+      "group": "中证1000",
+      "selected": true,
+      "scale": 18.4667,
+      "fee": 0.6,
+      "history": {
+        "ytd": "8.6927",
+        "year": "9.0687"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159680.html",
+      "periods": {
+        "ytd": {
+          "nav": -8.0031436,
+          "excess": 9.2916763
+        },
+        "year": {
+          "nav": -4.5006459,
+          "excess": 9.6038887
+        },
+        "quarter": {
+          "nav": -15.1136089,
+          "excess": 2.0555789
+        }
+      },
+      "originalNote": "规模最大+超额9.07%，综合最稳"
+    },
+    {
+      "name": "华泰柏瑞中证1000增强策略ETF",
+      "code": "561590.SH",
+      "group": "中证1000",
+      "selected": true,
+      "scale": 1.3614,
+      "fee": 0.8,
+      "history": {
+        "ytd": "10.2457",
+        "year": "11.7626"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561590.html",
+      "periods": {
+        "ytd": {
+          "nav": -7.0874139,
+          "excess": 10.207406
+        },
+        "year": {
+          "nav": -2.2588523,
+          "excess": 11.8456823
+        },
+        "quarter": {
+          "nav": -14.2761529,
+          "excess": 2.8930349
+        }
+      },
+      "originalNote": "近1年超额最高(11.76%)"
+    },
+    {
+      "name": "工银中证1000增强策略ETF",
+      "code": "561280.SH",
+      "group": "中证1000",
+      "selected": false,
+      "scale": 1.2253,
+      "fee": 0.6,
+      "history": {
+        "ytd": "4.5555",
+        "year": "6.3998"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561280.html",
+      "periods": {
+        "ytd": {
+          "nav": -12.5008067,
+          "excess": 4.7940132
+        },
+        "year": {
+          "nav": -7.4854998,
+          "excess": 6.6190348
+        },
+        "quarter": {
+          "nav": -15.7050485,
+          "excess": 1.4641393
+        }
+      }
+    },
+    {
+      "name": "国泰中证1000增强策略ETF",
+      "code": "159679.SZ",
+      "group": "中证1000",
+      "selected": false,
+      "scale": 0.698,
+      "fee": 1.1,
+      "history": {
+        "ytd": "3.1651",
+        "year": "3.9939"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159679.html",
+      "periods": {
+        "ytd": {
+          "nav": -13.6459555,
+          "excess": 3.6488644
+        },
+        "year": {
+          "nav": -9.5085995,
+          "excess": 4.5959351
+        },
+        "quarter": {
+          "nav": -13.8479532,
+          "excess": 3.3212346
+        }
+      }
+    },
+    {
+      "name": "银华中证1000增强策略ETF",
+      "code": "159677.SZ",
+      "group": "中证1000",
+      "selected": false,
+      "scale": 0.4389,
+      "fee": 0.6,
+      "history": {
+        "ytd": "5.5701",
+        "year": "5.914"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159677.html",
+      "periods": {
+        "ytd": {
+          "nav": -11.4256898,
+          "excess": 5.8691301
+        },
+        "year": {
+          "nav": -7.9371022,
+          "excess": 6.1674324
+        },
+        "quarter": {
+          "nav": -15.2010483,
+          "excess": 1.9681395
+        }
+      }
+    },
+    {
+      "name": "博时中证1000增强策略ETF",
+      "code": "561780.SH",
+      "group": "中证1000",
+      "selected": false,
+      "scale": 0.3906,
+      "fee": 0.6,
+      "history": {
+        "ytd": "8.2469",
+        "year": "8.7637"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_561780.html",
+      "periods": {
+        "ytd": {
+          "nav": -8.3196945,
+          "excess": 8.9751254
+        },
+        "year": {
+          "nav": -4.6997944,
+          "excess": 9.4047402
+        },
+        "quarter": {
+          "nav": -13.1131649,
+          "excess": 4.0560229
+        }
+      }
+    },
+    {
+      "name": "天弘中证1000增强策略ETF",
+      "code": "159685.SZ",
+      "group": "中证1000",
+      "selected": false,
+      "scale": 0.3341,
+      "fee": 0.6,
+      "history": {
+        "ytd": "6.3628",
+        "year": "6.9259"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159685.html",
+      "periods": {
+        "ytd": {
+          "nav": -10.7867465,
+          "excess": 6.5080734
+        },
+        "year": {
+          "nav": -7.1970847,
+          "excess": 6.9074499
+        },
+        "quarter": {
+          "nav": -16.1533713,
+          "excess": 1.0158165
+        }
+      }
+    },
+    {
+      "name": "鹏华中证1000增强策略ETF",
+      "code": "560590.SH",
+      "group": "中证1000",
+      "selected": false,
+      "scale": 0.2398,
+      "fee": 0.95,
+      "history": {
+        "ytd": "2.1711",
+        "year": "3.6651"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_560590.html",
+      "periods": {
+        "ytd": {
+          "nav": -15.1068123,
+          "excess": 2.1880076
+        },
+        "year": {
+          "nav": -10.3336763,
+          "excess": 3.7708583
+        },
+        "quarter": {
+          "nav": -15.2777778,
+          "excess": 1.89141
+        }
+      }
+    },
+    {
+      "name": "招商中证2000增强策略ETF",
+      "code": "159552.SZ",
+      "group": "中证2000",
+      "selected": true,
+      "scale": 16.4181,
+      "fee": 0.6,
+      "history": {
+        "ytd": "11.1901",
+        "year": "10.3434"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159552.html",
+      "periods": {
+        "ytd": {
+          "nav": -5.2075621,
+          "excess": 11.9988202
+        },
+        "year": {
+          "nav": -3.2544081,
+          "excess": 11.1463485
+        },
+        "quarter": {
+          "nav": -15.2178712,
+          "excess": 0.7066023
+        }
+      },
+      "originalNote": "规模+超额双第一(10.34%)"
+    },
+    {
+      "name": "银华中证2000增强策略ETF",
+      "code": "159555.SZ",
+      "group": "中证2000",
+      "selected": true,
+      "scale": 0.705,
+      "fee": 0.6,
+      "history": {
+        "ytd": "9.712",
+        "year": "9.4715"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159555.html",
+      "periods": {
+        "ytd": {
+          "nav": -6.9825436,
+          "excess": 10.2238387
+        },
+        "year": {
+          "nav": -4.6511628,
+          "excess": 9.7495938
+        },
+        "quarter": {
+          "nav": -13.9827887,
+          "excess": 1.9416848
+        }
+      },
+      "originalNote": "超额9.47%"
+    },
+    {
+      "name": "海富通中证2000增强策略ETF",
+      "code": "159553.SZ",
+      "group": "中证2000",
+      "selected": false,
+      "scale": 0.2263,
+      "fee": 0.6,
+      "history": {
+        "ytd": "3.3774",
+        "year": "2.6421"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159553.html",
+      "periods": {
+        "ytd": {
+          "nav": -13.023838,
+          "excess": 4.1825443
+        },
+        "year": {
+          "nav": -10.8402142,
+          "excess": 3.5605424
+        },
+        "quarter": {
+          "nav": -13.7001836,
+          "excess": 2.2242899
+        }
+      }
+    },
+    {
+      "name": "平安中证2000增强策略ETF",
+      "code": "159556.SZ",
+      "group": "中证2000",
+      "selected": false,
+      "scale": 0.1637,
+      "fee": 0.6,
+      "history": {
+        "ytd": "3.9244",
+        "year": "3.7024"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159556.html",
+      "periods": {
+        "ytd": {
+          "nav": -13.1710927,
+          "excess": 4.0352896
+        },
+        "year": {
+          "nav": -10.6816644,
+          "excess": 3.7190922
+        },
+        "quarter": {
+          "nav": -14.0263758,
+          "excess": 1.8980977
+        }
+      }
+    },
+    {
+      "name": "鹏华上证综合增强策略ETF",
+      "code": "562710.SH",
+      "group": "上证指数",
+      "selected": true,
+      "scale": 1.2142,
+      "fee": 0.9,
+      "history": {
+        "ytd": "10.5965",
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_562710.html",
+      "periods": {
+        "ytd": {
+          "nav": null,
+          "excess": null,
+          "status": "净值未覆盖起点"
+        },
+        "year": {
+          "nav": null,
+          "excess": null,
+          "status": "未满一年"
+        },
+        "quarter": {
+          "nav": null,
+          "excess": null,
+          "status": "净值未覆盖起点"
+        }
+      },
+      "originalNote": "今年超额最高(10.60%)"
+    },
+    {
+      "name": "嘉实上证综合增强策略ETF",
+      "code": "562810.SH",
+      "group": "上证指数",
+      "selected": false,
+      "scale": 0.607,
+      "fee": 0.6,
+      "history": {
+        "ytd": "2.5495",
+        "year": "1.7511"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_562810.html",
+      "periods": {
+        "ytd": {
+          "nav": -5.1451417,
+          "excess": 2.440954
+        },
+        "year": {
+          "nav": -4.3889619,
+          "excess": 1.5106561
+        },
+        "quarter": {
+          "nav": -6.4781491,
+          "excess": 0.4643255
+        }
+      },
+      "contract": [
+        "上证综合指数收益率",
+        -4.68,
+        -1.94,
+        -2.74,
+        "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-04-22/562810_20260422_N8TC.pdf#page=3"
+      ]
+    },
+    {
+      "name": "招商上证综合增强策略ETF",
+      "code": "563930.SH",
+      "group": "上证指数",
+      "selected": true,
+      "scale": 0.4311,
+      "fee": 0.9,
+      "history": {
+        "ytd": "6.2275",
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_563930.html",
+      "periods": {
+        "ytd": {
+          "nav": -0.4796163,
+          "excess": 7.1064794
+        },
+        "year": {
+          "nav": null,
+          "excess": null,
+          "status": "未满一年"
+        },
+        "quarter": {
+          "nav": -5.9401265,
+          "excess": 1.0023481
+        }
+      },
+      "originalNote": "今年超额6.23%"
+    },
+    {
+      "name": "富国创业板增强策略ETF",
+      "code": "159676.SZ",
+      "group": "创业板指",
+      "selected": true,
+      "scale": 3.2903,
+      "fee": 0.8,
+      "history": {
+        "ytd": "5.7846",
+        "year": "6.7174"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159676.html",
+      "periods": {
+        "ytd": {
+          "nav": -16.223218,
+          "excess": 6.2192374
+        },
+        "year": {
+          "nav": -11.8145637,
+          "excess": 7.2939136
+        },
+        "quarter": {
+          "nav": -22.536579,
+          "excess": 2.4597981
+        }
+      },
+      "originalNote": "规模+超额双优(6.72%)"
+    },
+    {
+      "name": "嘉实创业板增强策略ETF",
+      "code": "159675.SZ",
+      "group": "创业板指",
+      "selected": true,
+      "scale": 1.1229,
+      "fee": 0.6,
+      "history": {
+        "ytd": "0.7095",
+        "year": "0.3941"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159675.html",
+      "periods": {
+        "ytd": {
+          "nav": -21.7903238,
+          "excess": 0.6521316
+        },
+        "year": {
+          "nav": -18.7166614,
+          "excess": 0.3918159
+        },
+        "quarter": {
+          "nav": -24.5412176,
+          "excess": 0.4551595
+        }
+      },
+      "originalNote": "低费率"
+    },
+    {
+      "name": "国联创业板综合增强策略ETF",
+      "code": "158022.SZ",
+      "group": "创业板综",
+      "selected": false,
+      "scale": 2.2708,
+      "fee": 0.9,
+      "history": {
+        "ytd": "-1.6023",
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_158022.html",
+      "periods": {
+        "ytd": {
+          "nav": null,
+          "excess": null,
+          "status": "净值未覆盖起点"
+        },
+        "year": {
+          "nav": null,
+          "excess": null,
+          "status": "未满一年"
+        },
+        "quarter": {
+          "nav": null,
+          "excess": null,
+          "status": "净值未覆盖起点"
+        }
+      }
+    },
+    {
+      "name": "华宝创业板综合增强策略ETF",
+      "code": "159292.SZ",
+      "group": "创业板综",
+      "selected": true,
+      "scale": 1.6231,
+      "fee": 0.6,
+      "history": {
+        "ytd": "2.7523",
+        "year": "3.3376"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159292.html",
+      "periods": {
+        "ytd": {
+          "nav": -16.3571819,
+          "excess": 3.0096067
+        },
+        "year": {
+          "nav": -13.1310267,
+          "excess": 3.6411494
+        },
+        "quarter": {
+          "nav": -20.7571576,
+          "excess": 0.147857
+        }
+      },
+      "originalNote": "规模第二+低费率"
+    },
+    {
+      "name": "东财创业板综合增强策略ETF",
+      "code": "159290.SZ",
+      "group": "创业板综",
+      "selected": true,
+      "scale": 0.5979,
+      "fee": 0.6,
+      "history": {
+        "ytd": "5.2149",
+        "year": "6.8281"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159290.html",
+      "periods": {
+        "ytd": {
+          "nav": -13.9320668,
+          "excess": 5.4347218
+        },
+        "year": {
+          "nav": -9.6585759,
+          "excess": 7.1136002
+        },
+        "quarter": {
+          "nav": -20.7877075,
+          "excess": 0.1173071
+        }
+      },
+      "originalNote": "超额最高(6.83%)"
+    },
+    {
+      "name": "招商创业板综合增强策略ETF",
+      "code": "159291.SZ",
+      "group": "创业板综",
+      "selected": true,
+      "scale": 0.2144,
+      "fee": 0.9,
+      "history": {
+        "ytd": "3.5029",
+        "year": "3.3365"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159291.html",
+      "periods": {
+        "ytd": {
+          "nav": -14.9706731,
+          "excess": 4.3961155
+        },
+        "year": {
+          "nav": -12.4100892,
+          "excess": 4.3620869
+        },
+        "quarter": {
+          "nav": -21.5040825,
+          "excess": -0.5990679
+        }
+      },
+      "originalNote": "超额3.34%"
+    },
+    {
+      "name": "建信创业板综合增强策略ETF",
+      "code": "159293.SZ",
+      "group": "创业板综",
+      "selected": false,
+      "scale": 0.2087,
+      "fee": 0.6,
+      "history": {
+        "ytd": "1.4192",
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_159293.html",
+      "periods": {
+        "ytd": {
+          "nav": -17.3486743,
+          "excess": 2.0181143
+        },
+        "year": {
+          "nav": null,
+          "excess": null,
+          "status": "未满一年"
+        },
+        "quarter": {
+          "nav": -21.6669827,
+          "excess": -0.7619681
+        }
+      }
+    },
+    {
+      "name": "鹏华上证科创板50成份增强策略ETF",
+      "code": "588460.SH",
+      "group": "科创50",
+      "selected": true,
+      "scale": 13.8717,
+      "fee": 1.1,
+      "history": {
+        "ytd": "2.0905",
+        "year": "3.1033"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588460.html",
+      "periods": {
+        "ytd": {
+          "nav": 6.4903395,
+          "excess": 2.5073013
+        },
+        "year": {
+          "nav": 9.7428958,
+          "excess": 3.8663354
+        },
+        "quarter": {
+          "nav": -15.1208572,
+          "excess": -1.5291163
+        }
+      },
+      "originalNote": "规模断层第一"
+    },
+    {
+      "name": "招商上证科创板50成份增强策略ETF",
+      "code": "588450.SH",
+      "group": "科创50",
+      "selected": true,
+      "scale": 2.4431,
+      "fee": 0.6,
+      "history": {
+        "ytd": "0.6827",
+        "year": "3.0784"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588450.html",
+      "periods": {
+        "ytd": {
+          "nav": 4.9800682,
+          "excess": 0.99703
+        },
+        "year": {
+          "nav": 9.259816,
+          "excess": 3.3832556
+        },
+        "quarter": {
+          "nav": -14.0891684,
+          "excess": -0.4974275
+        }
+      },
+      "originalNote": "低费率+超额3.08%"
+    },
+    {
+      "name": "南方上证科创板50成份增强策略ETF",
+      "code": "588370.SH",
+      "group": "科创50",
+      "selected": false,
+      "scale": 1.7109,
+      "fee": 0.6,
+      "history": {
+        "ytd": "0.1159",
+        "year": "1.8333"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588370.html",
+      "periods": {
+        "ytd": {
+          "nav": 4.2911233,
+          "excess": 0.3080851
+        },
+        "year": {
+          "nav": 7.9703833,
+          "excess": 2.0938229
+        },
+        "quarter": {
+          "nav": -13.9236111,
+          "excess": -0.3318702
+        }
+      }
+    },
+    {
+      "name": "易方达上证科创板100增强策略ETF",
+      "code": "588500.SH",
+      "group": "科创100",
+      "selected": false,
+      "scale": 1.2843,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-6.0089",
+        "year": "-4.8439"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588500.html",
+      "periods": {
+        "ytd": {
+          "nav": -4.8702754,
+          "excess": -5.2962218
+        },
+        "year": {
+          "nav": 4.0071868,
+          "excess": -4.1360154
+        },
+        "quarter": {
+          "nav": -23.132947,
+          "excess": -3.192658
+        }
+      }
+    },
+    {
+      "name": "广发上证科创板100增强策略ETF",
+      "code": "588680.SH",
+      "group": "科创100",
+      "selected": true,
+      "scale": 0.8685,
+      "fee": 0.6,
+      "history": {
+        "ytd": "3.3791",
+        "year": "2.9509"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588680.html",
+      "periods": {
+        "ytd": {
+          "nav": 4.0390041,
+          "excess": 3.6130577
+        },
+        "year": {
+          "nav": 11.0882089,
+          "excess": 2.9450067
+        },
+        "quarter": {
+          "nav": -17.2415151,
+          "excess": 2.6987739
+        }
+      },
+      "originalNote": "超额为正(2.95%)"
+    },
+    {
+      "name": "华宝上证科创板综合增强策略ETF",
+      "code": "589280.SH",
+      "group": "科创综指",
+      "selected": false,
+      "scale": 1.3482,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-21.8897",
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_589280.html",
+      "periods": {
+        "ytd": {
+          "nav": null,
+          "excess": null,
+          "status": "净值未覆盖起点"
+        },
+        "year": {
+          "nav": null,
+          "excess": null,
+          "status": "未满一年"
+        },
+        "quarter": {
+          "nav": -17.8197294,
+          "excess": -0.6490578
+        }
+      }
+    },
+    {
+      "name": "易方达上证科创板综合增强策略ETF",
+      "code": "588550.SH",
+      "group": "科创综指",
+      "selected": true,
+      "scale": 0.9546,
+      "fee": 0.6,
+      "history": {
+        "ytd": "0.2669",
+        "year": "1.5625"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588550.html",
+      "periods": {
+        "ytd": {
+          "nav": -2.1619607,
+          "excess": 1.5991321
+        },
+        "year": {
+          "nav": 3.550646,
+          "excess": 3.0675414
+        },
+        "quarter": {
+          "nav": -20.4741706,
+          "excess": -3.303499
+        }
+      },
+      "originalNote": "超额1.56%"
+    },
+    {
+      "name": "嘉实上证科创板综合增强策略ETF",
+      "code": "588670.SH",
+      "group": "科创综指",
+      "selected": true,
+      "scale": 0.6283,
+      "fee": 0.6,
+      "history": {
+        "ytd": "3.0158",
+        "year": "4.144"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588670.html",
+      "periods": {
+        "ytd": {
+          "nav": -0.2095118,
+          "excess": 3.551581
+        },
+        "year": {
+          "nav": 5.2054189,
+          "excess": 4.7223143
+        },
+        "quarter": {
+          "nav": -16.9630404,
+          "excess": 0.2076312
+        }
+      },
+      "originalNote": "超额最高(4.14%)"
+    },
+    {
+      "name": "银华上证科创板综合增强策略ETF",
+      "code": "588690.SH",
+      "group": "科创综指",
+      "selected": false,
+      "scale": 0.5909,
+      "fee": 0.6,
+      "history": {
+        "ytd": "-3.3628",
+        "year": "-3.8419"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588690.html",
+      "periods": {
+        "ytd": {
+          "nav": -6.211533,
+          "excess": -2.4504402
+        },
+        "year": {
+          "nav": -2.4234066,
+          "excess": -2.9065112
+        },
+        "quarter": {
+          "nav": -16.0450924,
+          "excess": 1.1255792
+        }
+      }
+    },
+    {
+      "name": "永赢上证科创板综合价格增强策略ETF",
+      "code": "588520.SH",
+      "group": "科创价格",
+      "selected": true,
+      "scale": 0.2958,
+      "fee": 0.6,
+      "history": {
+        "ytd": null,
+        "year": null
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588520.html",
+      "periods": {
+        "ytd": {
+          "nav": -7.7067817,
+          "excess": -3.9456889
+        },
+        "year": {
+          "nav": -1.9653564,
+          "excess": -2.448461
+        },
+        "quarter": {
+          "nav": -13.8466042,
+          "excess": 3.3240674
+        }
+      },
+      "originalNote": "唯一可选(超额缺失)"
+    },
+    {
+      "name": "广发中证科创创业50增强策略ETF",
+      "code": "588320.SH",
+      "group": "科创创业50",
+      "selected": true,
+      "scale": 2.5775,
+      "fee": 0.55,
+      "history": {
+        "ytd": "-0.4821",
+        "year": "-0.3854"
+      },
+      "navUrl": "https://fundf10.eastmoney.com/jjjz_588320.html",
+      "periods": {
+        "ytd": {
+          "nav": -14.2818684,
+          "excess": -0.1355172
+        },
+        "year": {
+          "nav": -10.5052351,
+          "excess": 0.0854324
+        },
+        "quarter": {
+          "nav": -23.8459699,
+          "excess": 0.2879895
+        }
+      },
+      "originalNote": "唯一可选(合计费率最低0.55%)"
+    }
+  ]
+};
+const enhancementData = window.ETFEnhancementComparison;
+const enhancementPeriods = [["ytd", "今年以来"], ["year", "近一年"], ["quarter", "近三个月"]];
+const enhancementColumns = [["nav", "指增净值收益"], ["excess", "相对价格指数超额（百分点）"], ["scale", "规模（亿元）"], ["fee", "合计费率"]];
+function enhancementFormat(value, suffix) {
+  if (value == null) return "—";
+  const rounded = Number(value.toFixed(2));
+  return (rounded > 0 ? "+" : "") + rounded.toFixed(2) + suffix;
 }
+function EnhancementDetails({
+  product
+}) {
+  const report = product.contract;
+  const old = product.history;
+  return /*#__PURE__*/React.createElement("details", {
+    className: "ie-details"
+  }, /*#__PURE__*/React.createElement("summary", {
+    "aria-label": product.name + "详情"
+  }, "\u67E5\u770B"), /*#__PURE__*/React.createElement("div", {
+    className: "ie-details-body"
+  }, /*#__PURE__*/React.createElement("strong", null, "\u5408\u540C\u57FA\u51C6\u6838\u5BF9"), report ? /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("p", null, report[0], " \xB7 2026 \u5E74\u4E00\u5B63\u62A5\uFF08\u622A\u81F3 2026-03-31\uFF09"), /*#__PURE__*/React.createElement("p", null, "\u62A5\u544A\u671F\u51C0\u503C ", enhancementFormat(report[1], "%"), " \xB7 \u57FA\u51C6 ", enhancementFormat(report[2], "%"), " \xB7 \u8D85\u989D ", enhancementFormat(report[3], " 个百分点")), /*#__PURE__*/React.createElement("a", {
+    href: report[4],
+    target: "_blank",
+    rel: "noreferrer"
+  }, "\u57FA\u91D1\u5B9A\u671F\u62A5\u544A")) : /*#__PURE__*/React.createElement("p", null, "\u5C1A\u672A\u5F55\u5165\u5408\u540C\u57FA\u51C6\u6570\u636E\u3002", /*#__PURE__*/React.createElement("a", {
+    href: "https://fundf10.eastmoney.com/jjgg_" + product.code.split(".")[0] + ".html",
+    target: "_blank",
+    rel: "noreferrer"
+  }, "\u67E5\u770B\u57FA\u91D1\u516C\u544A")), /*#__PURE__*/React.createElement("strong", null, "\u539F\u59CB\u5DE5\u4F5C\u7C3F"), /*#__PURE__*/React.createElement("p", null, "\u539F\u8868\u4ECA\u5E74\u8D85\u989D ", old.ytd == null || old.ytd === "" ? "—" : old.ytd + "%", " \xB7 \u8FD1\u4E00\u5E74\u8D85\u989D ", old.year == null || old.year === "" ? "—" : old.year + "%"), /*#__PURE__*/React.createElement("p", null, "\u539F\u8868\u672A\u6CE8\u660E\u6570\u636E\u622A\u6B62\u65E5\u548C\u8BA1\u7B97\u53E3\u5F84\uFF0C\u4EC5\u4F9B\u5BF9\u7167\u3002"), /*#__PURE__*/React.createElement("a", {
+    href: product.navUrl,
+    target: "_blank",
+    rel: "noreferrer"
+  }, "\u5386\u53F2\u51C0\u503C")));
+}
+function IndexEnhancementPage() {
+  const {
+    asOf,
+    groups,
+    products
+  } = enhancementData;
+  const [index, setIndex] = React.useState("沪深300");
+  const [period, setPeriod] = React.useState("ytd");
+  const [query, setQuery] = React.useState("");
+  const [selectedOnly, setSelectedOnly] = React.useState(false);
+  const [sort, setSort] = React.useState({
+    key: "excess",
+    descending: true
+  });
+  const search = query.trim().toLowerCase();
+  const filtered = products.filter(row => (!index || row.group === index) && (!selectedOnly || row.selected) && (!search || (row.name + " " + row.code).toLowerCase().includes(search)));
+  function changeSort(key) {
+    setSort(previous => ({
+      key,
+      descending: previous.key === key ? !previous.descending : key !== "fee"
+    }));
+  }
+  function compare(a, b) {
+    const left = a.periods[period][sort.key] ?? a[sort.key];
+    const right = b.periods[period][sort.key] ?? b[sort.key];
+    if (left == null) return right == null ? 0 : 1;
+    if (right == null) return -1;
+    return (sort.descending ? -1 : 1) * (left - right);
+  }
+  return /*#__PURE__*/React.createElement("main", {
+    id: "main-content",
+    className: "v2-main enhancement-page"
+  }, /*#__PURE__*/React.createElement("header", {
+    className: "ie-hero"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "v2-kicker"
+  }, "INDEX ENHANCEMENT"), /*#__PURE__*/React.createElement("h1", null, "\u6307\u6570\u589E\u5F3A"), /*#__PURE__*/React.createElement("p", null, "\u6BD4\u8F83\u589E\u5F3A ETF \u7684\u51C0\u503C\u6536\u76CA\uFF0C\u4EE5\u53CA\u5B83\u8DD1\u8D62\u6216\u8DD1\u8F93\u6807\u7684\u4EF7\u683C\u6307\u6570\u591A\u5C11\u3002"), /*#__PURE__*/React.createElement("div", {
+    className: "ie-cover"
+  }, /*#__PURE__*/React.createElement("span", null, "\u622A\u81F3 ", asOf), /*#__PURE__*/React.createElement("span", null, products.length, " \u53EA ETF \xB7 ", groups.filter(group => group.code).length, "/", groups.length, " \u7EC4\u6709\u4EF7\u683C\u6307\u6570\u57FA\u51C6"))), /*#__PURE__*/React.createElement("div", {
+    className: "ie-controls"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ie-periods",
+    role: "group",
+    "aria-label": "\u6536\u76CA\u6BD4\u8F83\u533A\u95F4"
+  }, enhancementPeriods.map(([key, label]) => /*#__PURE__*/React.createElement("button", {
+    key: key,
+    type: "button",
+    "aria-pressed": period === key,
+    onClick: () => setPeriod(key)
+  }, label))), /*#__PURE__*/React.createElement("label", {
+    className: "ie-control"
+  }, "\u8DDF\u8E2A\u6307\u6570", /*#__PURE__*/React.createElement("select", {
+    value: index,
+    onChange: event => setIndex(event.target.value)
+  }, /*#__PURE__*/React.createElement("option", {
+    value: ""
+  }, "\u5168\u90E8\u6307\u6570"), groups.map(group => /*#__PURE__*/React.createElement("option", {
+    key: group.name
+  }, group.name)))), /*#__PURE__*/React.createElement("label", {
+    className: "ie-control"
+  }, "\u641C\u7D22", /*#__PURE__*/React.createElement("input", {
+    placeholder: "\u4EA7\u54C1\u540D\u79F0\u6216\u4EE3\u7801",
+    value: query,
+    onChange: event => setQuery(event.target.value)
+  })), /*#__PURE__*/React.createElement("label", {
+    className: "ie-check"
+  }, /*#__PURE__*/React.createElement("input", {
+    type: "checkbox",
+    checked: selectedOnly,
+    onChange: event => setSelectedOnly(event.target.checked)
+  }), " \u53EA\u770B\u539F\u8868\u5165\u9009")), /*#__PURE__*/React.createElement("div", {
+    className: "ie-results",
+    "aria-live": "polite"
+  }, "\u663E\u793A ", filtered.length, " \u53EA ETF"), !filtered.length && /*#__PURE__*/React.createElement("div", {
+    className: "ie-empty"
+  }, "\u5F53\u524D\u6761\u4EF6\u4E0B\u6CA1\u6709\u5339\u914D\u7684 ETF\u3002", selectedOnly && /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: () => setSelectedOnly(false)
+  }, "\u67E5\u770B\u5168\u91CF\u4EA7\u54C1")), groups.map(group => {
+    const rows = filtered.filter(row => row.group === group.name).sort(compare);
+    if (!rows.length) return null;
+    const window = group.periods[period];
+    return /*#__PURE__*/React.createElement("section", {
+      className: "ie-group",
+      key: group.name
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "ie-group-head"
+    }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", null, group.name), /*#__PURE__*/React.createElement("p", null, window.start, " \u81F3 ", window.end, " \xB7 ", rows.length, " \u53EA ETF")), /*#__PURE__*/React.createElement("div", {
+      className: "ie-index-value"
+    }, /*#__PURE__*/React.createElement("span", null, "\u4EF7\u683C\u6307\u6570\u6536\u76CA"), /*#__PURE__*/React.createElement("strong", null, enhancementFormat(window.index, "%")), group.code ? /*#__PURE__*/React.createElement("a", {
+      href: group.url,
+      target: "_blank",
+      rel: "noreferrer"
+    }, group.benchmark, " \xB7 ", group.code) : /*#__PURE__*/React.createElement("small", null, "\u4EF7\u683C\u6307\u6570\u5E8F\u5217\u5F85\u6838\u5B9E"))), group.note && /*#__PURE__*/React.createElement("div", {
+      className: "ie-group-note"
+    }, group.note), /*#__PURE__*/React.createElement("div", {
+      className: "ie-scroll",
+      tabIndex: "0",
+      role: "region",
+      "aria-label": group.name + "产品对比表，可横向滚动"
+    }, /*#__PURE__*/React.createElement("table", {
+      "aria-label": group.name + "产品对比"
+    }, /*#__PURE__*/React.createElement("thead", null, /*#__PURE__*/React.createElement("tr", null, /*#__PURE__*/React.createElement("th", {
+      scope: "col"
+    }, "\u4EA7\u54C1"), enhancementColumns.map(([key, label]) => /*#__PURE__*/React.createElement("th", {
+      key: key,
+      scope: "col",
+      className: key === "excess" ? "ie-excess" : undefined,
+      "aria-sort": sort.key === key ? sort.descending ? "descending" : "ascending" : undefined
+    }, /*#__PURE__*/React.createElement("button", {
+      type: "button",
+      onClick: () => changeSort(key)
+    }, label, sort.key === key && /*#__PURE__*/React.createElement("span", {
+      "aria-hidden": "true"
+    }, " ", sort.descending ? "↓" : "↑")))), /*#__PURE__*/React.createElement("th", {
+      scope: "col"
+    }, "\u8BE6\u60C5"))), /*#__PURE__*/React.createElement("tbody", null, rows.map(row => {
+      const metrics = row.periods[period];
+      const positive = metrics.excess > 0 ? "ie-up" : metrics.excess < 0 ? "ie-down" : "";
+      return /*#__PURE__*/React.createElement("tr", {
+        key: row.code
+      }, /*#__PURE__*/React.createElement("th", {
+        scope: "row"
+      }, /*#__PURE__*/React.createElement("span", null, row.name), /*#__PURE__*/React.createElement("small", null, row.code, row.selected && /*#__PURE__*/React.createElement("span", {
+        className: "ie-selected"
+      }, "\u539F\u8868\u5165\u9009"))), /*#__PURE__*/React.createElement("td", null, enhancementFormat(metrics.nav, "%")), /*#__PURE__*/React.createElement("td", {
+        className: "ie-excess " + positive
+      }, /*#__PURE__*/React.createElement("strong", null, enhancementFormat(metrics.excess, "")), metrics.status && /*#__PURE__*/React.createElement("small", null, metrics.status)), /*#__PURE__*/React.createElement("td", null, row.scale.toFixed(2)), /*#__PURE__*/React.createElement("td", null, row.fee.toFixed(2), "%"), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(EnhancementDetails, {
+        product: row
+      })));
+    })))), group.source && /*#__PURE__*/React.createElement("div", {
+      className: "ie-group-note"
+    }, "\u6307\u6570\u70B9\u4F4D\u6765\u6E90 \xB7 ", group.source));
+  }), /*#__PURE__*/React.createElement("details", {
+    className: "ie-method",
+    id: "enhancement-method"
+  }, /*#__PURE__*/React.createElement("summary", null, "\u6536\u76CA\u53E3\u5F84\u548C\u6570\u636E\u6765\u6E90"), /*#__PURE__*/React.createElement("p", null, "\u8D85\u989D\uFF1D\u6307\u589E ETF \u540C\u671F\u51C0\u503C\u6536\u76CA \u2212 \u4EF7\u683C\u6307\u6570\u6536\u76CA\uFF0C\u5355\u4F4D\u4E3A\u767E\u5206\u70B9\u3002\u4EF7\u683C\u6307\u6570\u6536\u76CA\u4E0D\u542B\u6210\u5206\u80A1\u73B0\u91D1\u5206\u7EA2\u518D\u6295\u8D44\u3002\u57FA\u91D1\u51C0\u503C\u6309\u5206\u7EA2\u518D\u6295\u8D44\u53E3\u5F84\u8BA1\u7B97\uFF0C\u5DF2\u53CD\u6620\u57FA\u91D1\u8FD0\u4F5C\u8D39\u7528\uFF0C\u672A\u8BA1\u5165\u4E2A\u4EBA\u573A\u5185\u4EA4\u6613\u6210\u672C\u3002"), /*#__PURE__*/React.createElement("p", null, "\u4ECA\u5E74\u4EE5\u6765\u4EE5\u4E0A\u5E74\u6700\u540E\u4E00\u4E2A\u4EA4\u6613\u65E5\u6536\u76D8\u4E3A\u8D77\u70B9\u3002\u8FD1\u4E00\u5E74\u548C\u8FD1\u4E09\u4E2A\u6708\u6309\u65E5\u5386\u56DE\u63A8\uFF0C\u9047\u975E\u4EA4\u6613\u65E5\u53D6\u6B64\u524D\u6700\u8FD1\u4EA4\u6613\u65E5\u3002\u540C\u7EC4\u57FA\u91D1\u4F7F\u7528\u5171\u540C\u6709\u6570\u636E\u7684\u622A\u6B62\u65E5\u3002\u51C0\u503C\u6216\u6307\u6570\u7F3A\u5931\u65F6\u4E0D\u53C2\u4E0E\u8D85\u989D\u6392\u5E8F\u3002"), /*#__PURE__*/React.createElement("p", null, "\u6307\u6570\u70B9\u4F4D\u6765\u81EA\u4E2D\u8BC1\u6307\u6570\u5B98\u7F51\uFF0C\u521B\u4E1A\u677F\u6307\u3001\u521B\u4E1A\u677F\u7EFC\u6765\u81EA WeStock\u3002\u57FA\u91D1\u5386\u53F2\u51C0\u503C\u6765\u81EA\u5929\u5929\u57FA\u91D1\uFF0C\u89C4\u6A21\u3001\u5408\u8BA1\u8D39\u7387\u548C\u539F\u8868\u5165\u9009\u6765\u81EA\u300A\u5BBD\u57FA\u6307\u6570\u589E\u5F3A ETF \u4F18\u9009\u300B\uFF0C\u539F\u8868\u6570\u636E\u65E5\u671F\u672A\u6CE8\u660E\u3002")));
+}
+
 function initialView() {
   const value = window.location.hash.slice(1);
   return ["portal","research","screen","6040","highs","enhancement"].includes(value) ? value : "portal";
