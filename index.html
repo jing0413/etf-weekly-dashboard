@@ -2194,7 +2194,7 @@ body {
 }
 
 @media (max-width: 720px) {
-  .v2-global-nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; overflow: visible; scrollbar-width: none; }
+  .v2-global-nav { display: flex; gap: 0; overflow-x: auto; scrollbar-width: thin; }
   .v2-global-nav::-webkit-scrollbar { display: none; }
   .v2-global-nav button, .v2-global-nav a { min-width: 0; padding-inline: 3px; font-size: 11px; }
   .v10-highs-page { padding-inline: 14px; }
@@ -2308,7 +2308,7 @@ body {
 
 /* ---- 03 研究工具入口卡 ---- */
 .v11-tools-section { margin-top: 42px; }
-.v11-tools-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.v11-tools-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .v11-tool-card {
   display: flex;
   flex-direction: column;
@@ -6201,6 +6201,11 @@ window.ETFHighsV11 = {
       stats: [[overview.screenedRows || 0, "只入选产品"], [overview.uniqueIndices || 0, "个可比指数"], [filterAsOf, "快照日期"]],
       goLabel: "\u5F00\u59CB\u7B5B\u9009",
       onOpen: () => onScreen({})
+    }), /*#__PURE__*/React.createElement(ToolCard, {
+      eyebrow: "INDEX ENHANCEMENT", title: "指增优选",
+      desc: "按跟踪指数集中比较增强 ETF 的超额收益、规模与费率。",
+      stats: [[28, "只优选产品"], [56, "只全量产品"], [16, "个跟踪指数"]],
+      goLabel: "查看指增", onOpen: () => { window.location.href = "index-enhancement.html"; }
     })));
   }
 
@@ -6436,7 +6441,7 @@ function Header({
     type: "button",
     "aria-current": view === "highs" ? "page" : undefined,
     onClick: () => onNavigate("highs")
-  }, "ETF \u521B\u65B0\u9AD8"))));
+  }, "ETF \u521B\u65B0\u9AD8"), /*#__PURE__*/React.createElement("a", { href: "index-enhancement.html" }, "指数增强"))));
 }
 function StrategyControl({
   strategies,
