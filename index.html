@@ -6312,7 +6312,7 @@ window.ETFHighsV11 = {
       onOpen: () => onScreen({})
     }), /*#__PURE__*/React.createElement(ToolCard, {
       eyebrow: "INDEX ENHANCEMENT", title: "指数增强",
-      desc: "同一指数、同一期间，对照价格指数收益、指增净值收益和超额。",
+      desc: "同一指数、同一期间，对照价格指数涨跌幅、ETF 场内涨跌幅和超额。",
       stats: [[56, "只增强 ETF"], [16, "组有价格指数基准"], ["2026-12-02", "数据截至"]],
       goLabel: "查看指增", onOpen: () => { window.location.hash = "enhancement"; }
     })));
@@ -6945,7 +6945,7 @@ function Footer({
   }, /*#__PURE__*/React.createElement("span", null, "ETF \u7814\u7A76\u5DE5\u5177\u7BB1 \xB7 \u5468\u5EA6\u4E0E\u6708\u5EA6\u7B56\u7565"), /*#__PURE__*/React.createElement("span", null, "\u5404\u7B56\u7565\u622A\u6B62\u65E5\u89C1\u5361\u7247\u4E0E\u8BE6\u60C5 \xB7 \u4EC5\u4F9B\u7814\u7A76\u53C2\u8003"));
 }
 
-// Index enhancement compares fund returns with the related price index.
+// Index enhancement compares unadjusted ETF closes with the related price index.
 window.ETFEnhancementComparison = {
   "asOf": "2026-12-02",
   "groups": [
@@ -7347,22 +7347,28 @@ window.ETFEnhancementComparison = {
         "ytd": "9.6221",
         "year": "12.046"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_563090.html",
       "periods": {
         "ytd": {
-          "nav": 2.8276194,
-          "excess": 9.1661796
+          "priceReturn": 2.8067362,
+          "excess": 9.1452964,
+          "startClose": 1.247,
+          "endClose": 1.282
         },
         "year": {
-          "nav": 7.171481,
-          "excess": 11.8540865
+          "priceReturn": 7.1906355,
+          "excess": 11.873241,
+          "startClose": 1.196,
+          "endClose": 1.282
         },
         "quarter": {
-          "nav": -9.3944099,
-          "excess": -6.8059195
+          "priceReturn": -9.5271701,
+          "excess": -6.9386797,
+          "startClose": 1.417,
+          "endClose": 1.282
         }
       },
-      "originalNote": "唯一可选(近1年超额12.05%)"
+      "originalNote": "唯一可选(近1年超额12.05%)",
+      "marketUrl": "https://gu.qq.com/sh563090"
     },
     {
       "name": "国泰沪深300增强策略ETF",
@@ -7375,19 +7381,24 @@ window.ETFEnhancementComparison = {
         "ytd": "9.9716",
         "year": "11.0115"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561300.html",
       "periods": {
         "ytd": {
-          "nav": -1.2756127,
-          "excess": 10.6867453
+          "priceReturn": -1.2060302,
+          "excess": 10.7563278,
+          "startClose": 0.995,
+          "endClose": 0.983
         },
         "year": {
-          "nav": 1.1318037,
-          "excess": 11.6325799
+          "priceReturn": 1.2358393,
+          "excess": 11.7366155,
+          "startClose": 0.971,
+          "endClose": 0.983
         },
         "quarter": {
-          "nav": -7.1860246,
-          "excess": 3.1893965
+          "priceReturn": -7.2641509,
+          "excess": 3.1112702,
+          "startClose": 1.06,
+          "endClose": 0.983
         }
       },
       "originalNote": "规模+超额双料第一(11.01%)",
@@ -7397,7 +7408,8 @@ window.ETFEnhancementComparison = {
         -3.89,
         1.01,
         "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-04-22/561300_20260422_7HLQ.pdf#page=5"
-      ]
+      ],
+      "marketUrl": "https://gu.qq.com/sh561300"
     },
     {
       "name": "华宝沪深300增强策略ETF",
@@ -7410,22 +7422,28 @@ window.ETFEnhancementComparison = {
         "ytd": "5.5053",
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_562070.html",
       "periods": {
         "ytd": {
-          "nav": -5.9204625,
-          "excess": 6.0418955
+          "priceReturn": -6.2562066,
+          "excess": 5.7061514,
+          "startClose": 1.007,
+          "endClose": 0.944
         },
         "year": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "未满一年"
+          "startClose": null,
+          "endClose": 0.944,
+          "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "nav": -9.3014317,
-          "excess": 1.0739894
+          "priceReturn": -9.4049904,
+          "excess": 0.9704307,
+          "startClose": 1.042,
+          "endClose": 0.944
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh562070"
     },
     {
       "name": "招商沪深300增强策略ETF",
@@ -7438,21 +7456,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-0.0441",
         "year": "1.5257"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561990.html",
       "periods": {
         "ytd": {
-          "nav": -11.4185206,
-          "excess": 0.5438374
+          "priceReturn": -11.5019011,
+          "excess": 0.4604569,
+          "startClose": 1.052,
+          "endClose": 0.931
         },
         "year": {
-          "nav": -8.50437,
-          "excess": 1.9964062
+          "priceReturn": -8.546169,
+          "excess": 1.9546072,
+          "startClose": 1.018,
+          "endClose": 0.931
         },
         "quarter": {
-          "nav": -8.2340195,
-          "excess": 2.1414016
+          "priceReturn": -8.2758621,
+          "excess": 2.099559,
+          "startClose": 1.015,
+          "endClose": 0.931
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh561990"
     },
     {
       "name": "景顺长城沪深300增强策略ETF",
@@ -7465,21 +7489,27 @@ window.ETFEnhancementComparison = {
         "ytd": "2.8302",
         "year": "3.9107"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159238.html",
       "periods": {
         "ytd": {
-          "nav": -8.9435484,
-          "excess": 3.0188096
+          "priceReturn": -9.1202583,
+          "excess": 2.8420997,
+          "startClose": 1.239,
+          "endClose": 1.126
         },
         "year": {
-          "nav": -6.4695162,
-          "excess": 4.03126
+          "priceReturn": -7.0189926,
+          "excess": 3.4817836,
+          "startClose": 1.211,
+          "endClose": 1.126
         },
         "quarter": {
-          "nav": -12.1733043,
-          "excess": -1.7978832
+          "priceReturn": -12.4416796,
+          "excess": -2.0662585,
+          "startClose": 1.286,
+          "endClose": 1.126
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159238"
     },
     {
       "name": "华安沪深300增强策略ETF",
@@ -7492,22 +7522,28 @@ window.ETFEnhancementComparison = {
         "ytd": "5.2448",
         "year": "5.16"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561000.html",
       "periods": {
         "ytd": {
-          "nav": -6.9252718,
-          "excess": 5.0370862
+          "priceReturn": -6.501548,
+          "excess": 5.46081,
+          "startClose": 1.292,
+          "endClose": 1.208
         },
         "year": {
-          "nav": -5.6298381,
-          "excess": 4.8709381
+          "priceReturn": -5.254902,
+          "excess": 5.2458742,
+          "startClose": 1.275,
+          "endClose": 1.208
         },
         "quarter": {
-          "nav": -7.4888855,
-          "excess": 2.8865356
+          "priceReturn": -7.2196621,
+          "excess": 3.155759,
+          "startClose": 1.302,
+          "endClose": 1.208
         }
       },
-      "originalNote": "超额5.16%"
+      "originalNote": "超额5.16%",
+      "marketUrl": "https://gu.qq.com/sh561000"
     },
     {
       "name": "易方达中证A50增强策略ETF",
@@ -7520,21 +7556,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-2.0021",
         "year": "-1.6498"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_512030.html",
       "periods": {
         "ytd": {
-          "nav": -13.2461677,
-          "excess": -2.1048482
+          "priceReturn": -13.0081301,
+          "excess": -1.8668106,
+          "startClose": 1.107,
+          "endClose": 0.963
         },
         "year": {
-          "nav": -11.3598673,
-          "excess": -1.5653884
+          "priceReturn": -11.2442396,
+          "excess": -1.4497607,
+          "startClose": 1.085,
+          "endClose": 0.963
         },
         "quarter": {
-          "nav": -12.1530314,
-          "excess": -2.9515383
+          "priceReturn": -12.295082,
+          "excess": -3.0935889,
+          "startClose": 1.098,
+          "endClose": 0.963
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh512030"
     },
     {
       "name": "华夏中证A500增强策略ETF",
@@ -7547,22 +7589,28 @@ window.ETFEnhancementComparison = {
         "ytd": "5.836",
         "year": "6.1234"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_512370.html",
       "periods": {
         "ytd": {
-          "nav": -6.925405,
-          "excess": 6.035136
+          "priceReturn": -7.1364853,
+          "excess": 5.8240557,
+          "startClose": 1.121,
+          "endClose": 1.041
         },
         "year": {
-          "nav": -4.0029379,
-          "excess": 6.2271948
+          "priceReturn": -4.1436464,
+          "excess": 6.0864863,
+          "startClose": 1.086,
+          "endClose": 1.041
         },
         "quarter": {
-          "nav": -12.1639785,
-          "excess": 0.348023
+          "priceReturn": -12.3737374,
+          "excess": 0.1382641,
+          "startClose": 1.188,
+          "endClose": 1.041
         }
       },
-      "originalNote": "规模第一+超额6.12%"
+      "originalNote": "规模第一+超额6.12%",
+      "marketUrl": "https://gu.qq.com/sh512370"
     },
     {
       "name": "华安中证A500增强策略ETF",
@@ -7575,21 +7623,27 @@ window.ETFEnhancementComparison = {
         "ytd": "2.5803",
         "year": "1.9114"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561090.html",
       "periods": {
         "ytd": {
-          "nav": -10.5263158,
-          "excess": 2.4342252
+          "priceReturn": -10.5621806,
+          "excess": 2.3983604,
+          "startClose": 1.174,
+          "endClose": 1.05
         },
         "year": {
-          "nav": -8.5195166,
-          "excess": 1.7106161
+          "priceReturn": -8.3769634,
+          "excess": 1.8531693,
+          "startClose": 1.146,
+          "endClose": 1.05
         },
         "quarter": {
-          "nav": -13.0905187,
-          "excess": -0.5785172
+          "priceReturn": -13.0074565,
+          "excess": -0.495455,
+          "startClose": 1.207,
+          "endClose": 1.05
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh561090"
     },
     {
       "name": "工银中证A500增强策略ETF",
@@ -7602,22 +7656,28 @@ window.ETFEnhancementComparison = {
         "ytd": "7.4781",
         "year": "9.5714"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159249.html",
       "periods": {
         "ytd": {
-          "nav": -5.4932027,
-          "excess": 7.4673383
+          "priceReturn": -5.6872038,
+          "excess": 7.2733372,
+          "startClose": 1.266,
+          "endClose": 1.194
         },
         "year": {
-          "nav": -0.7141078,
-          "excess": 9.5160249
+          "priceReturn": -0.7481297,
+          "excess": 9.482003,
+          "startClose": 1.203,
+          "endClose": 1.194
         },
         "quarter": {
-          "nav": -13.1473814,
-          "excess": -0.6353799
+          "priceReturn": -13.2897603,
+          "excess": -0.7777588,
+          "startClose": 1.377,
+          "endClose": 1.194
         }
       },
-      "originalNote": "超额最高(9.57%)"
+      "originalNote": "超额最高(9.57%)",
+      "marketUrl": "https://gu.qq.com/sz159249"
     },
     {
       "name": "国泰中证A500增强策略ETF",
@@ -7630,22 +7690,28 @@ window.ETFEnhancementComparison = {
         "ytd": "4.6264",
         "year": "4.6916"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159226.html",
       "periods": {
         "ytd": {
-          "nav": -7.525207,
-          "excess": 5.435334
+          "priceReturn": -7.8753076,
+          "excess": 5.0852334,
+          "startClose": 1.219,
+          "endClose": 1.123
         },
         "year": {
-          "nav": -4.6246195,
-          "excess": 5.6055132
+          "priceReturn": -5.0718512,
+          "excess": 5.1582815,
+          "startClose": 1.183,
+          "endClose": 1.123
         },
         "quarter": {
-          "nav": -10.2545744,
-          "excess": 2.2574271
+          "priceReturn": -10.589172,
+          "excess": 1.9228295,
+          "startClose": 1.256,
+          "endClose": 1.123
         }
       },
-      "originalNote": "超额4.69%"
+      "originalNote": "超额4.69%",
+      "marketUrl": "https://gu.qq.com/sz159226"
     },
     {
       "name": "摩根中证A500增强策略ETF",
@@ -7658,21 +7724,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-2.953",
         "year": "-3.2814"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_563550.html",
       "periods": {
         "ytd": {
-          "nav": -15.3510218,
-          "excess": -2.3904808
+          "priceReturn": -15.6507414,
+          "excess": -2.6902004,
+          "startClose": 1.214,
+          "endClose": 1.024
         },
         "year": {
-          "nav": -13.1320819,
-          "excess": -2.9019492
+          "priceReturn": -13.4404057,
+          "excess": -3.210273,
+          "startClose": 1.183,
+          "endClose": 1.024
         },
         "quarter": {
-          "nav": -17.2333226,
-          "excess": -4.7213211
+          "priceReturn": -17.4858985,
+          "excess": -4.973897,
+          "startClose": 1.241,
+          "endClose": 1.024
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh563550"
     },
     {
       "name": "易方达中证A500增强策略ETF",
@@ -7685,21 +7757,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-0.8442",
         "year": "-0.7419"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_563600.html",
       "periods": {
         "ytd": {
-          "nav": -13.5176799,
-          "excess": -0.5571389
+          "priceReturn": -13.7065637,
+          "excess": -0.7460227,
+          "startClose": 1.036,
+          "endClose": 0.894
         },
         "year": {
-          "nav": -10.7753479,
-          "excess": -0.5452152
+          "priceReturn": -10.9561753,
+          "excess": -0.7260426,
+          "startClose": 1.004,
+          "endClose": 0.894
         },
         "quarter": {
-          "nav": -13.0653753,
-          "excess": -0.5533738
+          "priceReturn": -13.2880698,
+          "excess": -0.7760683,
+          "startClose": 1.031,
+          "endClose": 0.894
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh563600"
     },
     {
       "name": "国联安中证A500增强策略ETF",
@@ -7712,21 +7790,27 @@ window.ETFEnhancementComparison = {
         "ytd": "0.1101",
         "year": "0.1282"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_563630.html",
       "periods": {
         "ytd": {
-          "nav": -12.4817162,
-          "excess": 0.4788248
+          "priceReturn": -12.6726239,
+          "excess": 0.2879171,
+          "startClose": 1.231,
+          "endClose": 1.075
         },
         "year": {
-          "nav": -9.7233864,
-          "excess": 0.5067463
+          "priceReturn": -10.2671119,
+          "excess": -0.0369792,
+          "startClose": 1.198,
+          "endClose": 1.075
         },
         "quarter": {
-          "nav": -14.3470654,
-          "excess": -1.8350639
+          "priceReturn": -14.6147736,
+          "excess": -2.1027721,
+          "startClose": 1.259,
+          "endClose": 1.075
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh563630"
     },
     {
       "name": "天弘中证A500增强策略ETF",
@@ -7739,21 +7823,27 @@ window.ETFEnhancementComparison = {
         "ytd": "3.1223",
         "year": "3.2055"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159240.html",
       "periods": {
         "ytd": {
-          "nav": -9.7074896,
-          "excess": 3.2530514
+          "priceReturn": -9.5813205,
+          "excess": 3.3792205,
+          "startClose": 1.242,
+          "endClose": 1.123
         },
         "year": {
-          "nav": -6.9482402,
-          "excess": 3.2818925
+          "priceReturn": -6.9594035,
+          "excess": 3.2707292,
+          "startClose": 1.207,
+          "endClose": 1.123
         },
         "quarter": {
-          "nav": -12.184447,
-          "excess": 0.3275545
+          "priceReturn": -12.1970289,
+          "excess": 0.3149726,
+          "startClose": 1.279,
+          "endClose": 1.123
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159240"
     },
     {
       "name": "华泰柏瑞中证500增强策略ETF",
@@ -7766,21 +7856,27 @@ window.ETFEnhancementComparison = {
         "ytd": "1.817",
         "year": "2.7444"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561550.html",
       "periods": {
         "ytd": {
-          "nav": -10.2441697,
-          "excess": 1.713792
+          "priceReturn": -10.4068858,
+          "excess": 1.5510759,
+          "startClose": 1.278,
+          "endClose": 1.145
         },
         "year": {
-          "nav": -4.1934675,
-          "excess": 2.4463064
+          "priceReturn": -4.3441938,
+          "excess": 2.2955801,
+          "startClose": 1.197,
+          "endClose": 1.145
         },
         "quarter": {
-          "nav": -17.5485262,
-          "excess": -2.5872687
+          "priceReturn": -17.7442529,
+          "excess": -2.7829954,
+          "startClose": 1.392,
+          "endClose": 1.145
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh561550"
     },
     {
       "name": "易方达中证500增强策略ETF",
@@ -7793,22 +7889,28 @@ window.ETFEnhancementComparison = {
         "ytd": "10.012",
         "year": "9.7138"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_563030.html",
       "periods": {
         "ytd": {
-          "nav": -2.5494277,
-          "excess": 9.408534
+          "priceReturn": -2.6726058,
+          "excess": 9.2853559,
+          "startClose": 1.347,
+          "endClose": 1.311
         },
         "year": {
-          "nav": 2.3657089,
-          "excess": 9.0054828
+          "priceReturn": 2.2620905,
+          "excess": 8.9018644,
+          "startClose": 1.282,
+          "endClose": 1.311
         },
         "quarter": {
-          "nav": -16.035863,
-          "excess": -1.0746055
+          "priceReturn": -15.9076331,
+          "excess": -0.9463756,
+          "startClose": 1.559,
+          "endClose": 1.311
         }
       },
-      "originalNote": "超额断层第一(9.71%)，费率低"
+      "originalNote": "超额断层第一(9.71%)，费率低",
+      "marketUrl": "https://gu.qq.com/sh563030"
     },
     {
       "name": "景顺长城中证500增强策略ETF",
@@ -7821,22 +7923,28 @@ window.ETFEnhancementComparison = {
         "ytd": "5.5113",
         "year": "4.8529"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159610.html",
       "periods": {
         "ytd": {
-          "nav": -6.4931556,
-          "excess": 5.4648061
+          "priceReturn": -6.4864865,
+          "excess": 5.4714752,
+          "startClose": 1.11,
+          "endClose": 1.038
         },
         "year": {
-          "nav": -1.8156028,
-          "excess": 4.8241711
+          "priceReturn": -1.5180266,
+          "excess": 5.1217473,
+          "startClose": 1.054,
+          "endClose": 1.038
         },
         "quarter": {
-          "nav": -16.882805,
-          "excess": -1.9215475
+          "priceReturn": -16.96,
+          "excess": -1.9987425,
+          "startClose": 1.25,
+          "endClose": 1.038
         }
       },
-      "originalNote": "超额第三(4.85%)"
+      "originalNote": "超额第三(4.85%)",
+      "marketUrl": "https://gu.qq.com/sz159610"
     },
     {
       "name": "博时中证500增强策略ETF",
@@ -7849,22 +7957,28 @@ window.ETFEnhancementComparison = {
         "ytd": "4.5873",
         "year": "5.5954"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159678.html",
       "periods": {
         "ytd": {
-          "nav": -6.6604995,
-          "excess": 5.2974622
+          "priceReturn": -6.6999287,
+          "excess": 5.258033,
+          "startClose": 1.403,
+          "endClose": 1.309
         },
         "year": {
-          "nav": -0.4024298,
-          "excess": 6.2373441
+          "priceReturn": -0.3046458,
+          "excess": 6.3351281,
+          "startClose": 1.313,
+          "endClose": 1.309
         },
         "quarter": {
-          "nav": -14.2847808,
-          "excess": 0.6764767
+          "priceReturn": -14.4444444,
+          "excess": 0.5168131,
+          "startClose": 1.53,
+          "endClose": 1.309
         }
       },
-      "originalNote": "超额第二(5.60%)"
+      "originalNote": "超额第二(5.60%)",
+      "marketUrl": "https://gu.qq.com/sz159678"
     },
     {
       "name": "招商中证500增强策略ETF",
@@ -7877,21 +7991,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-3.4102",
         "year": "-4.0821"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561950.html",
       "periods": {
         "ytd": {
-          "nav": -14.5426851,
-          "excess": -2.5847234
+          "priceReturn": -15.0,
+          "excess": -3.0420383,
+          "startClose": 1.38,
+          "endClose": 1.173
         },
         "year": {
-          "nav": -10.0610687,
-          "excess": -3.4212948
+          "priceReturn": -10.2524866,
+          "excess": -3.6127127,
+          "startClose": 1.307,
+          "endClose": 1.173
         },
         "quarter": {
-          "nav": -14.1441376,
-          "excess": 0.8171199
+          "priceReturn": -14.4420131,
+          "excess": 0.5192444,
+          "startClose": 1.371,
+          "endClose": 1.173
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh561950"
     },
     {
       "name": "南方中证500增强策略ETF",
@@ -7904,21 +8024,27 @@ window.ETFEnhancementComparison = {
         "ytd": "1.2451",
         "year": "1.2186"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_560100.html",
       "periods": {
         "ytd": {
-          "nav": -10.6422165,
-          "excess": 1.3157452
+          "priceReturn": -10.5684548,
+          "excess": 1.3895069,
+          "startClose": 1.249,
+          "endClose": 1.117
         },
         "year": {
-          "nav": -5.5362736,
-          "excess": 1.1035003
+          "priceReturn": -5.499154,
+          "excess": 1.1406199,
+          "startClose": 1.182,
+          "endClose": 1.117
         },
         "quarter": {
-          "nav": -16.0472465,
-          "excess": -1.085989
+          "priceReturn": -16.0781367,
+          "excess": -1.1168792,
+          "startClose": 1.331,
+          "endClose": 1.117
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh560100"
     },
     {
       "name": "汇添富中证500增强策略ETF",
@@ -7931,21 +8057,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-0.231",
         "year": "-0.8224"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_560950.html",
       "periods": {
         "ytd": {
-          "nav": -12.0702597,
-          "excess": -0.112298
+          "priceReturn": -11.9728916,
+          "excess": -0.0149299,
+          "startClose": 1.328,
+          "endClose": 1.169
         },
         "year": {
-          "nav": -7.5234862,
-          "excess": -0.8837123
+          "priceReturn": -7.5889328,
+          "excess": -0.9491589,
+          "startClose": 1.265,
+          "endClose": 1.169
         },
         "quarter": {
-          "nav": -14.0950425,
-          "excess": 0.866215
+          "priceReturn": -14.2333089,
+          "excess": 0.7279486,
+          "startClose": 1.363,
+          "endClose": 1.169
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh560950"
     },
     {
       "name": "银华中证800增强策略ETF",
@@ -7958,22 +8090,28 @@ window.ETFEnhancementComparison = {
         "ytd": "1.5966",
         "year": "2.6369"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159517.html",
       "periods": {
         "ytd": {
-          "nav": -10.0201644,
-          "excess": 1.9027115
+          "priceReturn": -9.9301784,
+          "excess": 1.9926975,
+          "startClose": 1.289,
+          "endClose": 1.161
         },
         "year": {
-          "nav": -6.4731963,
-          "excess": 2.9705885
+          "priceReturn": -6.2953995,
+          "excess": 3.1483853,
+          "startClose": 1.239,
+          "endClose": 1.161
         },
         "quarter": {
-          "nav": -13.1781786,
-          "excess": -1.5521213
+          "priceReturn": -13.0988024,
+          "excess": -1.4727451,
+          "startClose": 1.336,
+          "endClose": 1.161
         }
       },
-      "originalNote": "唯一可选(近1年超额2.64%)"
+      "originalNote": "唯一可选(近1年超额2.64%)",
+      "marketUrl": "https://gu.qq.com/sz159517"
     },
     {
       "name": "招商中证1000增强策略ETF",
@@ -7986,22 +8124,28 @@ window.ETFEnhancementComparison = {
         "ytd": "8.6927",
         "year": "9.0687"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159680.html",
       "periods": {
         "ytd": {
-          "nav": -8.0031436,
-          "excess": 9.2916763
+          "priceReturn": -7.8688525,
+          "excess": 9.4259674,
+          "startClose": 1.525,
+          "endClose": 1.405
         },
         "year": {
-          "nav": -4.5006459,
-          "excess": 9.6038887
+          "priceReturn": -4.4867437,
+          "excess": 9.6177909,
+          "startClose": 1.471,
+          "endClose": 1.405
         },
         "quarter": {
-          "nav": -15.1136089,
-          "excess": 2.0555789
+          "priceReturn": -15.1057402,
+          "excess": 2.0634476,
+          "startClose": 1.655,
+          "endClose": 1.405
         }
       },
-      "originalNote": "规模最大+超额9.07%，综合最稳"
+      "originalNote": "规模最大+超额9.07%，综合最稳",
+      "marketUrl": "https://gu.qq.com/sz159680"
     },
     {
       "name": "华泰柏瑞中证1000增强策略ETF",
@@ -8014,22 +8158,28 @@ window.ETFEnhancementComparison = {
         "ytd": "10.2457",
         "year": "11.7626"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561590.html",
       "periods": {
         "ytd": {
-          "nav": -7.0874139,
-          "excess": 10.207406
+          "priceReturn": -7.0494186,
+          "excess": 10.2454013,
+          "startClose": 1.376,
+          "endClose": 1.279
         },
         "year": {
-          "nav": -2.2588523,
-          "excess": 11.8456823
+          "priceReturn": -2.2171254,
+          "excess": 11.8874092,
+          "startClose": 1.308,
+          "endClose": 1.279
         },
         "quarter": {
-          "nav": -14.2761529,
-          "excess": 2.8930349
+          "priceReturn": -14.3908969,
+          "excess": 2.7782909,
+          "startClose": 1.494,
+          "endClose": 1.279
         }
       },
-      "originalNote": "近1年超额最高(11.76%)"
+      "originalNote": "近1年超额最高(11.76%)",
+      "marketUrl": "https://gu.qq.com/sh561590"
     },
     {
       "name": "工银中证1000增强策略ETF",
@@ -8042,21 +8192,27 @@ window.ETFEnhancementComparison = {
         "ytd": "4.5555",
         "year": "6.3998"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561280.html",
       "periods": {
         "ytd": {
-          "nav": -12.5008067,
-          "excess": 4.7940132
+          "priceReturn": -12.0051914,
+          "excess": 5.2896285,
+          "startClose": 1.541,
+          "endClose": 1.356
         },
         "year": {
-          "nav": -7.4854998,
-          "excess": 6.6190348
+          "priceReturn": -7.3770492,
+          "excess": 6.7274854,
+          "startClose": 1.464,
+          "endClose": 1.356
         },
         "quarter": {
-          "nav": -15.7050485,
-          "excess": 1.4641393
+          "priceReturn": -15.4086089,
+          "excess": 1.7605789,
+          "startClose": 1.603,
+          "endClose": 1.356
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh561280"
     },
     {
       "name": "国泰中证1000增强策略ETF",
@@ -8069,21 +8225,27 @@ window.ETFEnhancementComparison = {
         "ytd": "3.1651",
         "year": "3.9939"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159679.html",
       "periods": {
         "ytd": {
-          "nav": -13.6459555,
-          "excess": 3.6488644
+          "priceReturn": -13.6825645,
+          "excess": 3.6122554,
+          "startClose": 1.279,
+          "endClose": 1.104
         },
         "year": {
-          "nav": -9.5085995,
-          "excess": 4.5959351
+          "priceReturn": -9.5081967,
+          "excess": 4.5963379,
+          "startClose": 1.22,
+          "endClose": 1.104
         },
         "quarter": {
-          "nav": -13.8479532,
-          "excess": 3.3212346
+          "priceReturn": -13.8173302,
+          "excess": 3.3518576,
+          "startClose": 1.281,
+          "endClose": 1.104
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159679"
     },
     {
       "name": "银华中证1000增强策略ETF",
@@ -8096,21 +8258,27 @@ window.ETFEnhancementComparison = {
         "ytd": "5.5701",
         "year": "5.914"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159677.html",
       "periods": {
         "ytd": {
-          "nav": -11.4256898,
-          "excess": 5.8691301
+          "priceReturn": -11.7435159,
+          "excess": 5.551304,
+          "startClose": 1.388,
+          "endClose": 1.225
         },
         "year": {
-          "nav": -7.9371022,
-          "excess": 6.1674324
+          "priceReturn": -8.1709145,
+          "excess": 5.9336201,
+          "startClose": 1.334,
+          "endClose": 1.225
         },
         "quarter": {
-          "nav": -15.2010483,
-          "excess": 1.9681395
+          "priceReturn": -15.7496561,
+          "excess": 1.4195317,
+          "startClose": 1.454,
+          "endClose": 1.225
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159677"
     },
     {
       "name": "博时中证1000增强策略ETF",
@@ -8123,21 +8291,27 @@ window.ETFEnhancementComparison = {
         "ytd": "8.2469",
         "year": "8.7637"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_561780.html",
       "periods": {
         "ytd": {
-          "nav": -8.3196945,
-          "excess": 8.9751254
+          "priceReturn": -8.1855389,
+          "excess": 9.109281,
+          "startClose": 1.466,
+          "endClose": 1.346
         },
         "year": {
-          "nav": -4.6997944,
-          "excess": 9.4047402
+          "priceReturn": -4.674221,
+          "excess": 9.4303136,
+          "startClose": 1.412,
+          "endClose": 1.346
         },
         "quarter": {
-          "nav": -13.1131649,
-          "excess": 4.0560229
+          "priceReturn": -12.9366106,
+          "excess": 4.2325772,
+          "startClose": 1.546,
+          "endClose": 1.346
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh561780"
     },
     {
       "name": "天弘中证1000增强策略ETF",
@@ -8150,21 +8324,27 @@ window.ETFEnhancementComparison = {
         "ytd": "6.3628",
         "year": "6.9259"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159685.html",
       "periods": {
         "ytd": {
-          "nav": -10.7867465,
-          "excess": 6.5080734
+          "priceReturn": -10.8108108,
+          "excess": 6.4840091,
+          "startClose": 1.369,
+          "endClose": 1.221
         },
         "year": {
-          "nav": -7.1970847,
-          "excess": 6.9074499
+          "priceReturn": -7.0776256,
+          "excess": 7.026909,
+          "startClose": 1.314,
+          "endClose": 1.221
         },
         "quarter": {
-          "nav": -16.1533713,
-          "excess": 1.0158165
+          "priceReturn": -16.1401099,
+          "excess": 1.0290779,
+          "startClose": 1.456,
+          "endClose": 1.221
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159685"
     },
     {
       "name": "鹏华中证1000增强策略ETF",
@@ -8177,21 +8357,27 @@ window.ETFEnhancementComparison = {
         "ytd": "2.1711",
         "year": "3.6651"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_560590.html",
       "periods": {
         "ytd": {
-          "nav": -15.1068123,
-          "excess": 2.1880076
+          "priceReturn": -14.9930265,
+          "excess": 2.3017934,
+          "startClose": 1.434,
+          "endClose": 1.219
         },
         "year": {
-          "nav": -10.3336763,
-          "excess": 3.7708583
+          "priceReturn": -10.3676471,
+          "excess": 3.7368875,
+          "startClose": 1.36,
+          "endClose": 1.219
         },
         "quarter": {
-          "nav": -15.2777778,
-          "excess": 1.89141
+          "priceReturn": -14.8148148,
+          "excess": 2.354373,
+          "startClose": 1.431,
+          "endClose": 1.219
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh560590"
     },
     {
       "name": "招商中证2000增强策略ETF",
@@ -8204,22 +8390,28 @@ window.ETFEnhancementComparison = {
         "ytd": "11.1901",
         "year": "10.3434"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159552.html",
       "periods": {
         "ytd": {
-          "nav": -5.2075621,
-          "excess": 11.9988202
+          "priceReturn": -5.2735338,
+          "excess": 11.9328485,
+          "startClose": 2.029,
+          "endClose": 1.922
         },
         "year": {
-          "nav": -3.2544081,
-          "excess": 11.1463485
+          "priceReturn": -3.1738035,
+          "excess": 11.2269531,
+          "startClose": 1.985,
+          "endClose": 1.922
         },
         "quarter": {
-          "nav": -15.2178712,
-          "excess": 0.7066023
+          "priceReturn": -15.2930807,
+          "excess": 0.6313928,
+          "startClose": 2.269,
+          "endClose": 1.922
         }
       },
-      "originalNote": "规模+超额双第一(10.34%)"
+      "originalNote": "规模+超额双第一(10.34%)",
+      "marketUrl": "https://gu.qq.com/sz159552"
     },
     {
       "name": "银华中证2000增强策略ETF",
@@ -8232,22 +8424,28 @@ window.ETFEnhancementComparison = {
         "ytd": "9.712",
         "year": "9.4715"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159555.html",
       "periods": {
         "ytd": {
-          "nav": -6.9825436,
-          "excess": 10.2238387
+          "priceReturn": -7.1211199,
+          "excess": 10.0852624,
+          "startClose": 1.643,
+          "endClose": 1.526
         },
         "year": {
-          "nav": -4.6511628,
-          "excess": 9.7495938
+          "priceReturn": -4.8628429,
+          "excess": 9.5379137,
+          "startClose": 1.604,
+          "endClose": 1.526
         },
         "quarter": {
-          "nav": -13.9827887,
-          "excess": 1.9416848
+          "priceReturn": -14.0765766,
+          "excess": 1.8478969,
+          "startClose": 1.776,
+          "endClose": 1.526
         }
       },
-      "originalNote": "超额9.47%"
+      "originalNote": "超额9.47%",
+      "marketUrl": "https://gu.qq.com/sz159555"
     },
     {
       "name": "海富通中证2000增强策略ETF",
@@ -8260,21 +8458,27 @@ window.ETFEnhancementComparison = {
         "ytd": "3.3774",
         "year": "2.6421"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159553.html",
       "periods": {
         "ytd": {
-          "nav": -13.023838,
-          "excess": 4.1825443
+          "priceReturn": -13.3695652,
+          "excess": 3.8368171,
+          "startClose": 1.84,
+          "endClose": 1.594
         },
         "year": {
-          "nav": -10.8402142,
-          "excess": 3.5605424
+          "priceReturn": -11.247216,
+          "excess": 3.1535406,
+          "startClose": 1.796,
+          "endClose": 1.594
         },
         "quarter": {
-          "nav": -13.7001836,
-          "excess": 2.2242899
+          "priceReturn": -13.9773341,
+          "excess": 1.9471394,
+          "startClose": 1.853,
+          "endClose": 1.594
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159553"
     },
     {
       "name": "平安中证2000增强策略ETF",
@@ -8287,21 +8491,27 @@ window.ETFEnhancementComparison = {
         "ytd": "3.9244",
         "year": "3.7024"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159556.html",
       "periods": {
         "ytd": {
-          "nav": -13.1710927,
-          "excess": 4.0352896
+          "priceReturn": -14.3902439,
+          "excess": 2.8161384,
+          "startClose": 1.23,
+          "endClose": 1.053
         },
         "year": {
-          "nav": -10.6816644,
-          "excess": 3.7190922
+          "priceReturn": -10.7627119,
+          "excess": 3.6380447,
+          "startClose": 1.18,
+          "endClose": 1.053
         },
         "quarter": {
-          "nav": -14.0263758,
-          "excess": 1.8980977
+          "priceReturn": -14.3902439,
+          "excess": 1.5342296,
+          "startClose": 1.23,
+          "endClose": 1.053
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159556"
     },
     {
       "name": "鹏华上证综合增强策略ETF",
@@ -8314,25 +8524,31 @@ window.ETFEnhancementComparison = {
         "ytd": "10.5965",
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_562710.html",
       "periods": {
         "ytd": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "净值未覆盖起点"
+          "startClose": null,
+          "endClose": 1.025,
+          "status": "行情未覆盖区间起点"
         },
         "year": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "未满一年"
+          "startClose": null,
+          "endClose": 1.025,
+          "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "净值未覆盖起点"
+          "startClose": null,
+          "endClose": 1.025,
+          "status": "行情未覆盖区间起点"
         }
       },
-      "originalNote": "今年超额最高(10.60%)"
+      "originalNote": "今年超额最高(10.60%)",
+      "marketUrl": "https://gu.qq.com/sh562710"
     },
     {
       "name": "嘉实上证综合增强策略ETF",
@@ -8345,19 +8561,24 @@ window.ETFEnhancementComparison = {
         "ytd": "2.5495",
         "year": "1.7511"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_562810.html",
       "periods": {
         "ytd": {
-          "nav": -5.1451417,
-          "excess": 2.440954
+          "priceReturn": -5.2173913,
+          "excess": 2.3687044,
+          "startClose": 1.15,
+          "endClose": 1.09
         },
         "year": {
-          "nav": -4.3889619,
-          "excess": 1.5106561
+          "priceReturn": -4.3859649,
+          "excess": 1.5136531,
+          "startClose": 1.14,
+          "endClose": 1.09
         },
         "quarter": {
-          "nav": -6.4781491,
-          "excess": 0.4643255
+          "priceReturn": -6.4377682,
+          "excess": 0.5047064,
+          "startClose": 1.165,
+          "endClose": 1.09
         }
       },
       "contract": [
@@ -8366,7 +8587,8 @@ window.ETFEnhancementComparison = {
         -1.94,
         -2.74,
         "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2026-04-22/562810_20260422_N8TC.pdf#page=3"
-      ]
+      ],
+      "marketUrl": "https://gu.qq.com/sh562810"
     },
     {
       "name": "招商上证综合增强策略ETF",
@@ -8379,23 +8601,30 @@ window.ETFEnhancementComparison = {
         "ytd": "6.2275",
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_563930.html",
       "periods": {
         "ytd": {
-          "nav": -0.4796163,
-          "excess": 7.1064794
+          "priceReturn": null,
+          "excess": null,
+          "startClose": null,
+          "endClose": 0.994,
+          "status": "行情未覆盖区间起点"
         },
         "year": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "未满一年"
+          "startClose": null,
+          "endClose": 0.994,
+          "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "nav": -5.9401265,
-          "excess": 1.0023481
+          "priceReturn": -6.0491493,
+          "excess": 0.8933253,
+          "startClose": 1.058,
+          "endClose": 0.994
         }
       },
-      "originalNote": "今年超额6.23%"
+      "originalNote": "今年超额6.23%",
+      "marketUrl": "https://gu.qq.com/sh563930"
     },
     {
       "name": "富国创业板增强策略ETF",
@@ -8408,22 +8637,28 @@ window.ETFEnhancementComparison = {
         "ytd": "5.7846",
         "year": "6.7174"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159676.html",
       "periods": {
         "ytd": {
-          "nav": -16.223218,
-          "excess": 6.2192374
+          "priceReturn": -16.5034965,
+          "excess": 5.9389589,
+          "startClose": 1.43,
+          "endClose": 1.194
         },
         "year": {
-          "nav": -11.8145637,
-          "excess": 7.2939136
+          "priceReturn": -11.8819188,
+          "excess": 7.2265585,
+          "startClose": 1.355,
+          "endClose": 1.194
         },
         "quarter": {
-          "nav": -22.536579,
-          "excess": 2.4597981
+          "priceReturn": -22.7684347,
+          "excess": 2.2279424,
+          "startClose": 1.546,
+          "endClose": 1.194
         }
       },
-      "originalNote": "规模+超额双优(6.72%)"
+      "originalNote": "规模+超额双优(6.72%)",
+      "marketUrl": "https://gu.qq.com/sz159676"
     },
     {
       "name": "嘉实创业板增强策略ETF",
@@ -8436,22 +8671,28 @@ window.ETFEnhancementComparison = {
         "ytd": "0.7095",
         "year": "0.3941"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159675.html",
       "periods": {
         "ytd": {
-          "nav": -21.7903238,
-          "excess": 0.6521316
+          "priceReturn": -21.8113208,
+          "excess": 0.6311346,
+          "startClose": 1.325,
+          "endClose": 1.036
         },
         "year": {
-          "nav": -18.7166614,
-          "excess": 0.3918159
+          "priceReturn": -18.6174391,
+          "excess": 0.4910382,
+          "startClose": 1.273,
+          "endClose": 1.036
         },
         "quarter": {
-          "nav": -24.5412176,
-          "excess": 0.4551595
+          "priceReturn": -24.4347192,
+          "excess": 0.5616579,
+          "startClose": 1.371,
+          "endClose": 1.036
         }
       },
-      "originalNote": "低费率"
+      "originalNote": "低费率",
+      "marketUrl": "https://gu.qq.com/sz159675"
     },
     {
       "name": "国联创业板综合增强策略ETF",
@@ -8464,24 +8705,30 @@ window.ETFEnhancementComparison = {
         "ytd": "-1.6023",
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_158022.html",
       "periods": {
         "ytd": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "净值未覆盖起点"
+          "startClose": null,
+          "endClose": 0.798,
+          "status": "行情未覆盖区间起点"
         },
         "year": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "未满一年"
+          "startClose": null,
+          "endClose": 0.798,
+          "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "净值未覆盖起点"
+          "startClose": null,
+          "endClose": 0.798,
+          "status": "行情未覆盖区间起点"
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz158022"
     },
     {
       "name": "华宝创业板综合增强策略ETF",
@@ -8494,22 +8741,28 @@ window.ETFEnhancementComparison = {
         "ytd": "2.7523",
         "year": "3.3376"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159292.html",
       "periods": {
         "ytd": {
-          "nav": -16.3571819,
-          "excess": 3.0096067
+          "priceReturn": -16.5907019,
+          "excess": 2.7760867,
+          "startClose": 1.097,
+          "endClose": 0.915
         },
         "year": {
-          "nav": -13.1310267,
-          "excess": 3.6411494
+          "priceReturn": -13.5977337,
+          "excess": 3.1744424,
+          "startClose": 1.059,
+          "endClose": 0.915
         },
         "quarter": {
-          "nav": -20.7571576,
-          "excess": 0.147857
+          "priceReturn": -21.3917526,
+          "excess": -0.486738,
+          "startClose": 1.164,
+          "endClose": 0.915
         }
       },
-      "originalNote": "规模第二+低费率"
+      "originalNote": "规模第二+低费率",
+      "marketUrl": "https://gu.qq.com/sz159292"
     },
     {
       "name": "东财创业板综合增强策略ETF",
@@ -8522,22 +8775,28 @@ window.ETFEnhancementComparison = {
         "ytd": "5.2149",
         "year": "6.8281"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159290.html",
       "periods": {
         "ytd": {
-          "nav": -13.9320668,
-          "excess": 5.4347218
+          "priceReturn": -14.0384615,
+          "excess": 5.3283271,
+          "startClose": 1.04,
+          "endClose": 0.894
         },
         "year": {
-          "nav": -9.6585759,
-          "excess": 7.1136002
+          "priceReturn": -9.7880928,
+          "excess": 6.9840833,
+          "startClose": 0.991,
+          "endClose": 0.894
         },
         "quarter": {
-          "nav": -20.7877075,
-          "excess": 0.1173071
+          "priceReturn": -21.0944395,
+          "excess": -0.1894249,
+          "startClose": 1.133,
+          "endClose": 0.894
         }
       },
-      "originalNote": "超额最高(6.83%)"
+      "originalNote": "超额最高(6.83%)",
+      "marketUrl": "https://gu.qq.com/sz159290"
     },
     {
       "name": "招商创业板综合增强策略ETF",
@@ -8550,22 +8809,28 @@ window.ETFEnhancementComparison = {
         "ytd": "3.5029",
         "year": "3.3365"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159291.html",
       "periods": {
         "ytd": {
-          "nav": -14.9706731,
-          "excess": 4.3961155
+          "priceReturn": -15.0978565,
+          "excess": 4.2689321,
+          "startClose": 1.073,
+          "endClose": 0.911
         },
         "year": {
-          "nav": -12.4100892,
-          "excess": 4.3620869
+          "priceReturn": -12.4038462,
+          "excess": 4.3683299,
+          "startClose": 1.04,
+          "endClose": 0.911
         },
         "quarter": {
-          "nav": -21.5040825,
-          "excess": -0.5990679
+          "priceReturn": -21.8696398,
+          "excess": -0.9646252,
+          "startClose": 1.166,
+          "endClose": 0.911
         }
       },
-      "originalNote": "超额3.34%"
+      "originalNote": "超额3.34%",
+      "marketUrl": "https://gu.qq.com/sz159291"
     },
     {
       "name": "建信创业板综合增强策略ETF",
@@ -8578,22 +8843,29 @@ window.ETFEnhancementComparison = {
         "ytd": "1.4192",
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_159293.html",
       "periods": {
         "ytd": {
-          "nav": -17.3486743,
-          "excess": 2.0181143
+          "priceReturn": null,
+          "excess": null,
+          "startClose": null,
+          "endClose": 0.828,
+          "status": "行情未覆盖区间起点"
         },
         "year": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "未满一年"
+          "startClose": null,
+          "endClose": 0.828,
+          "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "nav": -21.6669827,
-          "excess": -0.7619681
+          "priceReturn": -21.5165877,
+          "excess": -0.6115731,
+          "startClose": 1.055,
+          "endClose": 0.828
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sz159293"
     },
     {
       "name": "鹏华上证科创板50成份增强策略ETF",
@@ -8606,22 +8878,28 @@ window.ETFEnhancementComparison = {
         "ytd": "2.0905",
         "year": "3.1033"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588460.html",
       "periods": {
         "ytd": {
-          "nav": 6.4903395,
-          "excess": 2.5073013
+          "priceReturn": 6.4294632,
+          "excess": 2.446425,
+          "startClose": 1.602,
+          "endClose": 1.705
         },
         "year": {
-          "nav": 9.7428958,
-          "excess": 3.8663354
+          "priceReturn": 10.0,
+          "excess": 4.1234396,
+          "startClose": 1.55,
+          "endClose": 1.705
         },
         "quarter": {
-          "nav": -15.1208572,
-          "excess": -1.5291163
+          "priceReturn": -14.9625935,
+          "excess": -1.3708526,
+          "startClose": 2.005,
+          "endClose": 1.705
         }
       },
-      "originalNote": "规模断层第一"
+      "originalNote": "规模断层第一",
+      "marketUrl": "https://gu.qq.com/sh588460"
     },
     {
       "name": "招商上证科创板50成份增强策略ETF",
@@ -8634,22 +8912,28 @@ window.ETFEnhancementComparison = {
         "ytd": "0.6827",
         "year": "3.0784"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588450.html",
       "periods": {
         "ytd": {
-          "nav": 4.9800682,
-          "excess": 0.99703
+          "priceReturn": 4.610951,
+          "excess": 0.6279128,
+          "startClose": 1.735,
+          "endClose": 1.815
         },
         "year": {
-          "nav": 9.259816,
-          "excess": 3.3832556
+          "priceReturn": 8.9435774,
+          "excess": 3.067017,
+          "startClose": 1.666,
+          "endClose": 1.815
         },
         "quarter": {
-          "nav": -14.0891684,
-          "excess": -0.4974275
+          "priceReturn": -14.1438032,
+          "excess": -0.5520623,
+          "startClose": 2.114,
+          "endClose": 1.815
         }
       },
-      "originalNote": "低费率+超额3.08%"
+      "originalNote": "低费率+超额3.08%",
+      "marketUrl": "https://gu.qq.com/sh588450"
     },
     {
       "name": "南方上证科创板50成份增强策略ETF",
@@ -8662,21 +8946,27 @@ window.ETFEnhancementComparison = {
         "ytd": "0.1159",
         "year": "1.8333"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588370.html",
       "periods": {
         "ytd": {
-          "nav": 4.2911233,
-          "excess": 0.3080851
+          "priceReturn": 3.8488453,
+          "excess": -0.1341929,
+          "startClose": 1.429,
+          "endClose": 1.484
         },
         "year": {
-          "nav": 7.9703833,
-          "excess": 2.0938229
+          "priceReturn": 7.6923077,
+          "excess": 1.8157473,
+          "startClose": 1.378,
+          "endClose": 1.484
         },
         "quarter": {
-          "nav": -13.9236111,
-          "excess": -0.3318702
+          "priceReturn": -14.2196532,
+          "excess": -0.6279123,
+          "startClose": 1.73,
+          "endClose": 1.484
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh588370"
     },
     {
       "name": "易方达上证科创板100增强策略ETF",
@@ -8689,21 +8979,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-6.0089",
         "year": "-4.8439"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588500.html",
       "periods": {
         "ytd": {
-          "nav": -4.8702754,
-          "excess": -5.2962218
+          "priceReturn": -4.1958042,
+          "excess": -4.6217506,
+          "startClose": 2.002,
+          "endClose": 1.918
         },
         "year": {
-          "nav": 4.0071868,
-          "excess": -4.1360154
+          "priceReturn": 4.6372068,
+          "excess": -3.5059954,
+          "startClose": 1.833,
+          "endClose": 1.918
         },
         "quarter": {
-          "nav": -23.132947,
-          "excess": -3.192658
+          "priceReturn": -22.8789706,
+          "excess": -2.9386816,
+          "startClose": 2.487,
+          "endClose": 1.918
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh588500"
     },
     {
       "name": "广发上证科创板100增强策略ETF",
@@ -8716,22 +9012,28 @@ window.ETFEnhancementComparison = {
         "ytd": "3.3791",
         "year": "2.9509"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588680.html",
       "periods": {
         "ytd": {
-          "nav": 4.0390041,
-          "excess": 3.6130577
+          "priceReturn": 4.0594059,
+          "excess": 3.6334595,
+          "startClose": 2.02,
+          "endClose": 2.102
         },
         "year": {
-          "nav": 11.0882089,
-          "excess": 2.9450067
+          "priceReturn": 10.9234828,
+          "excess": 2.7802806,
+          "startClose": 1.895,
+          "endClose": 2.102
         },
         "quarter": {
-          "nav": -17.2415151,
-          "excess": 2.6987739
+          "priceReturn": -17.3742138,
+          "excess": 2.5660752,
+          "startClose": 2.544,
+          "endClose": 2.102
         }
       },
-      "originalNote": "超额为正(2.95%)"
+      "originalNote": "超额为正(2.95%)",
+      "marketUrl": "https://gu.qq.com/sh588680"
     },
     {
       "name": "华宝上证科创板综合增强策略ETF",
@@ -8744,23 +9046,29 @@ window.ETFEnhancementComparison = {
         "ytd": "-21.8897",
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_589280.html",
       "periods": {
         "ytd": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "净值未覆盖起点"
+          "startClose": null,
+          "endClose": 0.755,
+          "status": "行情未覆盖区间起点"
         },
         "year": {
-          "nav": null,
+          "priceReturn": null,
           "excess": null,
-          "status": "未满一年"
+          "startClose": null,
+          "endClose": 0.755,
+          "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "nav": -17.8197294,
-          "excess": -0.6490578
+          "priceReturn": -17.6663032,
+          "excess": -0.4956316,
+          "startClose": 0.917,
+          "endClose": 0.755
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh589280"
     },
     {
       "name": "易方达上证科创板综合增强策略ETF",
@@ -8773,22 +9081,28 @@ window.ETFEnhancementComparison = {
         "ytd": "0.2669",
         "year": "1.5625"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588550.html",
       "periods": {
         "ytd": {
-          "nav": -2.1619607,
-          "excess": 1.5991321
+          "priceReturn": -1.7757009,
+          "excess": 1.9853919,
+          "startClose": 1.07,
+          "endClose": 1.051
         },
         "year": {
-          "nav": 3.550646,
-          "excess": 3.0675414
+          "priceReturn": 3.751234,
+          "excess": 3.2681294,
+          "startClose": 1.013,
+          "endClose": 1.051
         },
         "quarter": {
-          "nav": -20.4741706,
-          "excess": -3.303499
+          "priceReturn": -20.4992436,
+          "excess": -3.328572,
+          "startClose": 1.322,
+          "endClose": 1.051
         }
       },
-      "originalNote": "超额1.56%"
+      "originalNote": "超额1.56%",
+      "marketUrl": "https://gu.qq.com/sh588550"
     },
     {
       "name": "嘉实上证科创板综合增强策略ETF",
@@ -8801,22 +9115,28 @@ window.ETFEnhancementComparison = {
         "ytd": "3.0158",
         "year": "4.144"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588670.html",
       "periods": {
         "ytd": {
-          "nav": -0.2095118,
-          "excess": 3.551581
+          "priceReturn": -0.2094972,
+          "excess": 3.5515956,
+          "startClose": 1.432,
+          "endClose": 1.429
         },
         "year": {
-          "nav": 5.2054189,
-          "excess": 4.7223143
+          "priceReturn": 5.0735294,
+          "excess": 4.5904248,
+          "startClose": 1.36,
+          "endClose": 1.429
         },
         "quarter": {
-          "nav": -16.9630404,
-          "excess": 0.2076312
+          "priceReturn": -16.7249417,
+          "excess": 0.4457299,
+          "startClose": 1.716,
+          "endClose": 1.429
         }
       },
-      "originalNote": "超额最高(4.14%)"
+      "originalNote": "超额最高(4.14%)",
+      "marketUrl": "https://gu.qq.com/sh588670"
     },
     {
       "name": "银华上证科创板综合增强策略ETF",
@@ -8829,21 +9149,27 @@ window.ETFEnhancementComparison = {
         "ytd": "-3.3628",
         "year": "-3.8419"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588690.html",
       "periods": {
         "ytd": {
-          "nav": -6.211533,
-          "excess": -2.4504402
+          "priceReturn": -6.7988669,
+          "excess": -3.0377741,
+          "startClose": 1.059,
+          "endClose": 0.987
         },
         "year": {
-          "nav": -2.4234066,
-          "excess": -2.9065112
+          "priceReturn": -2.5666338,
+          "excess": -3.0497384,
+          "startClose": 1.013,
+          "endClose": 0.987
         },
         "quarter": {
-          "nav": -16.0450924,
-          "excess": 1.1255792
+          "priceReturn": -16.3559322,
+          "excess": 0.8147394,
+          "startClose": 1.18,
+          "endClose": 0.987
         }
-      }
+      },
+      "marketUrl": "https://gu.qq.com/sh588690"
     },
     {
       "name": "永赢上证科创板综合价格增强策略ETF",
@@ -8856,22 +9182,28 @@ window.ETFEnhancementComparison = {
         "ytd": null,
         "year": null
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588520.html",
       "periods": {
         "ytd": {
-          "nav": -7.7067817,
-          "excess": -3.9456889
+          "priceReturn": -7.5531078,
+          "excess": -3.792015,
+          "startClose": 1.271,
+          "endClose": 1.175
         },
         "year": {
-          "nav": -1.9653564,
-          "excess": -2.448461
+          "priceReturn": -2.2462562,
+          "excess": -2.7293608,
+          "startClose": 1.202,
+          "endClose": 1.175
         },
         "quarter": {
-          "nav": -13.8466042,
-          "excess": 3.3240674
+          "priceReturn": -13.9194139,
+          "excess": 3.2512577,
+          "startClose": 1.365,
+          "endClose": 1.175
         }
       },
-      "originalNote": "唯一可选(超额缺失)"
+      "originalNote": "唯一可选(超额缺失)",
+      "marketUrl": "https://gu.qq.com/sh588520"
     },
     {
       "name": "广发中证科创创业50增强策略ETF",
@@ -8884,35 +9216,43 @@ window.ETFEnhancementComparison = {
         "ytd": "-0.4821",
         "year": "-0.3854"
       },
-      "navUrl": "https://fundf10.eastmoney.com/jjjz_588320.html",
       "periods": {
         "ytd": {
-          "nav": -14.2818684,
-          "excess": -0.1355172
+          "priceReturn": -14.7474747,
+          "excess": -0.6011235,
+          "startClose": 1.485,
+          "endClose": 1.266
         },
         "year": {
-          "nav": -10.5052351,
-          "excess": 0.0854324
+          "priceReturn": -10.8450704,
+          "excess": -0.2544029,
+          "startClose": 1.42,
+          "endClose": 1.266
         },
         "quarter": {
-          "nav": -23.8459699,
-          "excess": 0.2879895
+          "priceReturn": -24.2822967,
+          "excess": -0.1483373,
+          "startClose": 1.672,
+          "endClose": 1.266
         }
       },
-      "originalNote": "唯一可选(合计费率最低0.55%)"
+      "originalNote": "唯一可选(合计费率最低0.55%)",
+      "marketUrl": "https://gu.qq.com/sh588320"
     }
   ]
 };
 const enhancementData = window.ETFEnhancementComparison;
 const enhancementPeriods = [["ytd", "今年以来"], ["year", "近一年"], ["quarter", "近三个月"]];
-const enhancementColumns = [["nav", "指增净值收益"], ["excess", "相对价格指数超额（百分点）"], ["scale", "规模（亿元）"], ["fee", "合计费率"]];
+const enhancementColumns = [["priceReturn", "ETF 场内涨跌幅"], ["excess", "相对价格指数超额（百分点）"], ["scale", "规模（亿元）"], ["fee", "合计费率"]];
 function enhancementFormat(value, suffix) {
   if (value == null) return "—";
   const rounded = Number(value.toFixed(2));
   return (rounded > 0 ? "+" : "") + rounded.toFixed(2) + suffix;
 }
 function EnhancementDetails({
-  product
+  product,
+  metrics,
+  dates
 }) {
   const report = product.contract;
   const old = product.history;
@@ -8922,7 +9262,11 @@ function EnhancementDetails({
     "aria-label": product.name + "详情"
   }, "\u67E5\u770B"), /*#__PURE__*/React.createElement("div", {
     className: "ie-details-body"
-  }, /*#__PURE__*/React.createElement("strong", null, "\u5408\u540C\u57FA\u51C6\u6838\u5BF9"), report ? /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("p", null, report[0], " \xB7 2026 \u5E74\u4E00\u5B63\u62A5\uFF08\u622A\u81F3 2026-03-31\uFF09"), /*#__PURE__*/React.createElement("p", null, "\u62A5\u544A\u671F\u51C0\u503C ", enhancementFormat(report[1], "%"), " \xB7 \u57FA\u51C6 ", enhancementFormat(report[2], "%"), " \xB7 \u8D85\u989D ", enhancementFormat(report[3], " 个百分点")), /*#__PURE__*/React.createElement("a", {
+  }, /*#__PURE__*/React.createElement("strong", null, "\u573A\u5185\u6536\u76D8\u4EF7\uFF08\u4E0D\u590D\u6743\uFF09"), /*#__PURE__*/React.createElement("p", null, dates.start, "\uFF1A", metrics.startClose == null ? "—" : metrics.startClose.toFixed(3) + " 元", /*#__PURE__*/React.createElement("br", null), dates.end, "\uFF1A", metrics.endClose.toFixed(3), " \u5143"), /*#__PURE__*/React.createElement("a", {
+    href: product.marketUrl,
+    target: "_blank",
+    rel: "noreferrer"
+  }, "\u67E5\u770B\u573A\u5185\u884C\u60C5"), /*#__PURE__*/React.createElement("strong", null, "\u5408\u540C\u57FA\u51C6\u6838\u5BF9\uFF08\u57FA\u91D1\u51C0\u503C\u53E3\u5F84\uFF09"), report ? /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("p", null, report[0], " \xB7 2026 \u5E74\u4E00\u5B63\u62A5\uFF08\u622A\u81F3 2026-03-31\uFF09"), /*#__PURE__*/React.createElement("p", null, "\u62A5\u544A\u671F\u51C0\u503C ", enhancementFormat(report[1], "%"), " \xB7 \u57FA\u51C6 ", enhancementFormat(report[2], "%"), " \xB7 \u8D85\u989D ", enhancementFormat(report[3], " 个百分点")), /*#__PURE__*/React.createElement("a", {
     href: report[4],
     target: "_blank",
     rel: "noreferrer"
@@ -8930,11 +9274,7 @@ function EnhancementDetails({
     href: "https://fundf10.eastmoney.com/jjgg_" + product.code.split(".")[0] + ".html",
     target: "_blank",
     rel: "noreferrer"
-  }, "\u67E5\u770B\u57FA\u91D1\u516C\u544A")), /*#__PURE__*/React.createElement("strong", null, "\u539F\u59CB\u5DE5\u4F5C\u7C3F"), /*#__PURE__*/React.createElement("p", null, "\u539F\u8868\u4ECA\u5E74\u8D85\u989D ", old.ytd == null || old.ytd === "" ? "—" : old.ytd + "%", " \xB7 \u8FD1\u4E00\u5E74\u8D85\u989D ", old.year == null || old.year === "" ? "—" : old.year + "%"), /*#__PURE__*/React.createElement("p", null, "\u539F\u8868\u672A\u6CE8\u660E\u6570\u636E\u622A\u6B62\u65E5\u548C\u8BA1\u7B97\u53E3\u5F84\uFF0C\u4EC5\u4F9B\u5BF9\u7167\u3002"), /*#__PURE__*/React.createElement("a", {
-    href: product.navUrl,
-    target: "_blank",
-    rel: "noreferrer"
-  }, "\u5386\u53F2\u51C0\u503C")));
+  }, "\u67E5\u770B\u57FA\u91D1\u516C\u544A")), /*#__PURE__*/React.createElement("strong", null, "\u539F\u59CB\u5DE5\u4F5C\u7C3F"), /*#__PURE__*/React.createElement("p", null, "\u539F\u8868\u4ECA\u5E74\u8D85\u989D ", old.ytd == null || old.ytd === "" ? "—" : old.ytd + "%", " \xB7 \u8FD1\u4E00\u5E74\u8D85\u989D ", old.year == null || old.year === "" ? "—" : old.year + "%"), /*#__PURE__*/React.createElement("p", null, "\u539F\u8868\u672A\u6CE8\u660E\u6570\u636E\u622A\u6B62\u65E5\u548C\u8BA1\u7B97\u53E3\u5F84\uFF0C\u4EC5\u4F9B\u5BF9\u7167\u3002")));
 }
 function IndexEnhancementPage() {
   const {
@@ -8972,7 +9312,7 @@ function IndexEnhancementPage() {
     className: "ie-hero"
   }, /*#__PURE__*/React.createElement("div", {
     className: "v2-kicker"
-  }, "INDEX ENHANCEMENT"), /*#__PURE__*/React.createElement("h1", null, "\u6307\u6570\u589E\u5F3A"), /*#__PURE__*/React.createElement("p", null, "\u6BD4\u8F83\u589E\u5F3A ETF \u7684\u51C0\u503C\u6536\u76CA\uFF0C\u4EE5\u53CA\u5B83\u8DD1\u8D62\u6216\u8DD1\u8F93\u6807\u7684\u4EF7\u683C\u6307\u6570\u591A\u5C11\u3002"), /*#__PURE__*/React.createElement("div", {
+  }, "INDEX ENHANCEMENT"), /*#__PURE__*/React.createElement("h1", null, "\u6307\u6570\u589E\u5F3A"), /*#__PURE__*/React.createElement("p", null, "\u7528\u573A\u5185\u6536\u76D8\u4EF7\u6BD4\u8F83\u589E\u5F3A ETF \u4E0E\u6807\u7684\u4EF7\u683C\u6307\u6570\u7684\u540C\u671F\u6DA8\u8DCC\u5E45\u3002"), /*#__PURE__*/React.createElement("div", {
     className: "ie-cover"
   }, /*#__PURE__*/React.createElement("span", null, "\u622A\u81F3 ", asOf), /*#__PURE__*/React.createElement("span", null, products.length, " \u53EA ETF \xB7 ", groups.filter(group => group.code).length, "/", groups.length, " \u7EC4\u6709\u4EF7\u683C\u6307\u6570\u57FA\u51C6"))), /*#__PURE__*/React.createElement("div", {
     className: "ie-controls"
@@ -9017,15 +9357,15 @@ function IndexEnhancementPage() {
   }, "\u67E5\u770B\u5168\u91CF\u4EA7\u54C1")), groups.map(group => {
     const rows = filtered.filter(row => row.group === group.name).sort(compare);
     if (!rows.length) return null;
-    const window = group.periods[period];
+    const dates = group.periods[period];
     return /*#__PURE__*/React.createElement("section", {
       className: "ie-group",
       key: group.name
     }, /*#__PURE__*/React.createElement("div", {
       className: "ie-group-head"
-    }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", null, group.name), /*#__PURE__*/React.createElement("p", null, window.start, " \u81F3 ", window.end, " \xB7 ", rows.length, " \u53EA ETF")), /*#__PURE__*/React.createElement("div", {
+    }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h2", null, group.name), /*#__PURE__*/React.createElement("p", null, dates.start, " \u81F3 ", dates.end, " \xB7 ", rows.length, " \u53EA ETF")), /*#__PURE__*/React.createElement("div", {
       className: "ie-index-value"
-    }, /*#__PURE__*/React.createElement("span", null, "\u4EF7\u683C\u6307\u6570\u6536\u76CA"), /*#__PURE__*/React.createElement("strong", null, enhancementFormat(window.index, "%")), group.code ? /*#__PURE__*/React.createElement("a", {
+    }, /*#__PURE__*/React.createElement("span", null, "\u4EF7\u683C\u6307\u6570\u6536\u76CA"), /*#__PURE__*/React.createElement("strong", null, enhancementFormat(dates.index, "%")), group.code ? /*#__PURE__*/React.createElement("a", {
       href: group.url,
       target: "_blank",
       rel: "noreferrer"
@@ -9061,10 +9401,12 @@ function IndexEnhancementPage() {
         scope: "row"
       }, /*#__PURE__*/React.createElement("span", null, row.name), /*#__PURE__*/React.createElement("small", null, row.code, row.selected && /*#__PURE__*/React.createElement("span", {
         className: "ie-selected"
-      }, "\u539F\u8868\u5165\u9009"))), /*#__PURE__*/React.createElement("td", null, enhancementFormat(metrics.nav, "%")), /*#__PURE__*/React.createElement("td", {
+      }, "\u539F\u8868\u5165\u9009"))), /*#__PURE__*/React.createElement("td", null, enhancementFormat(metrics.priceReturn, "%")), /*#__PURE__*/React.createElement("td", {
         className: "ie-excess " + positive
       }, /*#__PURE__*/React.createElement("strong", null, enhancementFormat(metrics.excess, "")), metrics.status && /*#__PURE__*/React.createElement("small", null, metrics.status)), /*#__PURE__*/React.createElement("td", null, row.scale.toFixed(2)), /*#__PURE__*/React.createElement("td", null, row.fee.toFixed(2), "%"), /*#__PURE__*/React.createElement("td", null, /*#__PURE__*/React.createElement(EnhancementDetails, {
-        product: row
+        product: row,
+        metrics: metrics,
+        dates: dates
       })));
     })))), group.source && /*#__PURE__*/React.createElement("div", {
       className: "ie-group-note"
@@ -9072,7 +9414,7 @@ function IndexEnhancementPage() {
   }), /*#__PURE__*/React.createElement("details", {
     className: "ie-method",
     id: "enhancement-method"
-  }, /*#__PURE__*/React.createElement("summary", null, "\u6536\u76CA\u53E3\u5F84\u548C\u6570\u636E\u6765\u6E90"), /*#__PURE__*/React.createElement("p", null, "\u8D85\u989D\uFF1D\u6307\u589E ETF \u540C\u671F\u51C0\u503C\u6536\u76CA \u2212 \u4EF7\u683C\u6307\u6570\u6536\u76CA\uFF0C\u5355\u4F4D\u4E3A\u767E\u5206\u70B9\u3002\u4EF7\u683C\u6307\u6570\u6536\u76CA\u4E0D\u542B\u6210\u5206\u80A1\u73B0\u91D1\u5206\u7EA2\u518D\u6295\u8D44\u3002\u57FA\u91D1\u51C0\u503C\u6309\u5206\u7EA2\u518D\u6295\u8D44\u53E3\u5F84\u8BA1\u7B97\uFF0C\u5DF2\u53CD\u6620\u57FA\u91D1\u8FD0\u4F5C\u8D39\u7528\uFF0C\u672A\u8BA1\u5165\u4E2A\u4EBA\u573A\u5185\u4EA4\u6613\u6210\u672C\u3002"), /*#__PURE__*/React.createElement("p", null, "\u4ECA\u5E74\u4EE5\u6765\u4EE5\u4E0A\u5E74\u6700\u540E\u4E00\u4E2A\u4EA4\u6613\u65E5\u6536\u76D8\u4E3A\u8D77\u70B9\u3002\u8FD1\u4E00\u5E74\u548C\u8FD1\u4E09\u4E2A\u6708\u6309\u65E5\u5386\u56DE\u63A8\uFF0C\u9047\u975E\u4EA4\u6613\u65E5\u53D6\u6B64\u524D\u6700\u8FD1\u4EA4\u6613\u65E5\u3002\u540C\u7EC4\u57FA\u91D1\u4F7F\u7528\u5171\u540C\u6709\u6570\u636E\u7684\u622A\u6B62\u65E5\u3002\u51C0\u503C\u6216\u6307\u6570\u7F3A\u5931\u65F6\u4E0D\u53C2\u4E0E\u8D85\u989D\u6392\u5E8F\u3002"), /*#__PURE__*/React.createElement("p", null, "\u6307\u6570\u70B9\u4F4D\u6765\u81EA\u4E2D\u8BC1\u6307\u6570\u5B98\u7F51\uFF0C\u521B\u4E1A\u677F\u6307\u3001\u521B\u4E1A\u677F\u7EFC\u6765\u81EA WeStock\u3002\u57FA\u91D1\u5386\u53F2\u51C0\u503C\u6765\u81EA\u5929\u5929\u57FA\u91D1\uFF0C\u89C4\u6A21\u3001\u5408\u8BA1\u8D39\u7387\u548C\u539F\u8868\u5165\u9009\u6765\u81EA\u300A\u5BBD\u57FA\u6307\u6570\u589E\u5F3A ETF \u4F18\u9009\u300B\uFF0C\u539F\u8868\u6570\u636E\u65E5\u671F\u672A\u6CE8\u660E\u3002")));
+  }, /*#__PURE__*/React.createElement("summary", null, "\u6536\u76CA\u53E3\u5F84\u548C\u6570\u636E\u6765\u6E90"), /*#__PURE__*/React.createElement("p", null, "\u884C\u60C5\u8D85\u989D\uFF1DETF \u540C\u671F\u573A\u5185\u6DA8\u8DCC\u5E45 \u2212 \u4EF7\u683C\u6307\u6570\u6DA8\u8DCC\u5E45\uFF0C\u5355\u4F4D\u4E3A\u767E\u5206\u70B9\u3002ETF \u7528\u4E0D\u590D\u6743\u65E5\u6536\u76D8\u4EF7\u8BA1\u7B97\uFF0C\u6307\u6570\u7528\u4EF7\u683C\u70B9\u4F4D\u8BA1\u7B97\u3002ETF \u5206\u7EA2\u4E0D\u8BA1\u5165\u6DA8\u8DCC\u5E45\uFF0C\u573A\u5185\u6298\u6EA2\u4EF7\u548C\u9664\u606F\u4F1A\u5F71\u54CD\u6BD4\u8F83\u7ED3\u679C\u3002"), /*#__PURE__*/React.createElement("p", null, "\u4ECA\u5E74\u4EE5\u6765\u4EE5\u4E0A\u5E74\u6700\u540E\u4E00\u4E2A\u4EA4\u6613\u65E5\u6536\u76D8\u4E3A\u8D77\u70B9\u3002\u8FD1\u4E00\u5E74\u548C\u8FD1\u4E09\u4E2A\u6708\u6309\u65E5\u5386\u56DE\u63A8\uFF0C\u9047\u975E\u4EA4\u6613\u65E5\u53D6\u6B64\u524D\u6700\u8FD1\u4EA4\u6613\u65E5\u3002ETF \u548C\u6307\u6570\u4F7F\u7528\u76F8\u540C\u7684\u8D77\u6B62\u4EA4\u6613\u65E5\u3002\u533A\u95F4\u8D77\u70B9\u7F3A\u5C11 ETF \u884C\u60C5\u65F6\u4E0D\u53C2\u4E0E\u8D85\u989D\u6392\u5E8F\u3002"), /*#__PURE__*/React.createElement("p", null, "\u6307\u6570\u70B9\u4F4D\u6765\u81EA\u4E2D\u8BC1\u6307\u6570\u5B98\u7F51\uFF0C\u521B\u4E1A\u677F\u6307\u3001\u521B\u4E1A\u677F\u7EFC\u6765\u81EA WeStock\u3002ETF \u573A\u5185\u6536\u76D8\u4EF7\u6765\u81EA\u817E\u8BAF\u884C\u60C5\uFF0C\u89C4\u6A21\u3001\u5408\u8BA1\u8D39\u7387\u548C\u539F\u8868\u5165\u9009\u6765\u81EA\u300A\u5BBD\u57FA\u6307\u6570\u589E\u5F3A ETF \u4F18\u9009\u300B\uFF0C\u539F\u8868\u6570\u636E\u65E5\u671F\u672A\u6CE8\u660E\u3002")));
 }
 
 function initialView() {
