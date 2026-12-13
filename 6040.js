@@ -117,7 +117,14 @@ function ETF6040TableV12({
 }) {
   const [sortKey, setSortKey] = React.useState("ytd");
   const [activeCategory, setActiveCategory] = React.useState("all");
-  const sorter = (a, b) => sortKey === "vol" ? a.vol - b.vol : b[sortKey] - a[sortKey];
+  const sorter = (a, b) => {
+    const av = a[sortKey],
+      bv = b[sortKey];
+    if (av == null && bv == null) return 0;
+    if (av == null) return 1;
+    if (bv == null) return -1;
+    return sortKey === "vol" ? av - bv : bv - av;
+  };
   const categories = activeCategory === "all" ? data.categories : data.categories.filter(item => item.key === activeCategory);
   const bestYtd = Math.max(...data.products.map(item => item.ytd).filter(Number.isFinite));
   const smallestDrawdown = Math.max(...data.products.map(item => item.drawdown).filter(Number.isFinite));
@@ -147,6 +154,8 @@ function ETF6040TableV12({
     value: sortKey,
     onChange: event => setSortKey(event.target.value)
   }, React.createElement("option", {
+    value: "week"
+  }, "\u5468\u6DA8\u5E45"), React.createElement("option", {
     value: "ytd"
   }, "\u4ECA\u5E74\u4EE5\u6765"), React.createElement("option", {
     value: "vol"
@@ -171,7 +180,7 @@ function ETF6040TableV12({
       className: "v12-table-scroll",
       tabIndex: "0",
       "aria-label": `${category.label} ETF 对比表`
-    }, React.createElement("table", null, React.createElement("thead", null, React.createElement("tr", null, ["产品", "海外 40% 方向", "今年以来", "成立以来", "年化波动", "最大回撤", "规模", "管理费率"].map(label => React.createElement("th", {
+    }, React.createElement("table", null, React.createElement("thead", null, React.createElement("tr", null, ["产品", "海外 40% 方向", "周涨幅", "今年以来", "成立以来", "年化波动", "最大回撤", "规模", "管理费率"].map(label => React.createElement("th", {
       key: label
     }, label)))), React.createElement("tbody", null, rows.map(item => React.createElement("tr", {
       className: item.focus ? "v12-focus-row" : undefined,
@@ -186,7 +195,9 @@ function ETF6040TableV12({
       className: "v12-overseas-direction"
     }, item.overseas), React.createElement("small", {
       className: "v12-overseas-leaders"
-    }, React.createElement("b", null, "\u4EE3\u8868\uFF1A"), item.leaders)), React.createElement("td", {
+    }, React.createElement("b", null, "\u4EE3\u8868\uFF1A"), item.leaders)), React.createElement("td", null, React.createElement(ETF6040ValueV12, {
+      value: item.week
+    })), React.createElement("td", {
       className: item.ytd === bestYtd ? "v12-metric-highlight" : undefined
     }, React.createElement(ETF6040ValueV12, {
       value: item.ytd
