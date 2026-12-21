@@ -1,6 +1,6 @@
 /* data-enhancement.js */
 window.ETFEnhancementComparison = {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-21",
   "groups": [
     {
       "name": "上证50",
@@ -9,18 +9,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -7.640296
+          "end": "2026-12-21",
+          "index": -8.7409761
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -6.0073857
+          "end": "2026-12-21",
+          "index": -7.1275257
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -3.9426374
+          "end": "2026-12-21",
+          "index": -5.0873837
         }
       },
       "source": "中证指数官网",
@@ -33,18 +33,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -13.8271554
+          "end": "2026-12-21",
+          "index": -13.8767241
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -12.3966287
+          "end": "2026-12-21",
+          "index": -12.4470203
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -12.2737555
+          "end": "2026-12-21",
+          "index": -12.3242177
         }
       },
       "source": "中证指数官网",
@@ -57,18 +57,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -12.2008525
+          "end": "2026-12-21",
+          "index": -12.2623883
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -10.8700714
+          "end": "2026-12-21",
+          "index": -10.9325398
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -10.2841562
+          "end": "2026-12-21",
+          "index": -10.3470353
         }
       },
       "source": "中证指数官网",
@@ -81,18 +81,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -14.8512623
+          "end": "2026-12-21",
+          "index": -14.6351292
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -12.1800853
+          "end": "2026-12-21",
+          "index": -11.957172
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -14.4124815
+          "end": "2026-12-21",
+          "index": -14.1952346
         }
       },
       "source": "中证指数官网",
@@ -105,18 +105,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -13.1094006
+          "end": "2026-12-21",
+          "index": -11.9718725
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -7.8607293
+          "end": "2026-12-21",
+          "index": -6.6544882
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -16.073406
+          "end": "2026-12-21",
+          "index": -14.9746812
         }
       },
       "source": "中证指数官网",
@@ -129,18 +129,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -13.6011783
+          "end": "2026-12-21",
+          "index": -13.3515294
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -11.1692928
+          "end": "2026-12-21",
+          "index": -10.9126169
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -13.3099477
+          "end": "2026-12-21",
+          "index": -13.0594573
         }
       },
       "source": "中证指数官网",
@@ -153,18 +153,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -19.2142099
+          "end": "2026-12-21",
+          "index": -17.5936124
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -16.0978852
+          "end": "2026-12-21",
+          "index": -14.4147729
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -19.0913975
+          "end": "2026-12-21",
+          "index": -17.4683363
         }
       },
       "source": "中证指数官网",
@@ -177,18 +177,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -18.9024828
+          "end": "2026-12-21",
+          "index": -17.1158487
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -16.1543328
+          "end": "2026-12-21",
+          "index": -14.307155
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -17.646835
+          "end": "2026-12-21",
+          "index": -15.8325381
         }
       },
       "source": "中证指数官网",
@@ -201,18 +201,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -8.5602342
+          "end": "2026-12-21",
+          "index": -8.6821086
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -6.8915815
+          "end": "2026-12-21",
+          "index": -7.01568
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -7.9233041
+          "end": "2026-12-21",
+          "index": -8.0460275
         }
       },
       "source": "中证指数官网",
@@ -225,18 +225,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -27.6667628
+          "end": "2026-12-21",
+          "index": -26.1569469
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -24.5572911
+          "end": "2026-12-21",
+          "index": -22.982571
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -30.0486709
+          "end": "2026-12-21",
+          "index": -28.5885728
         }
       },
       "source": "WeStock · 国证指数",
@@ -249,18 +249,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -23.3011342
+          "end": "2026-12-21",
+          "index": -21.4565695
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -20.8331222
+          "end": "2026-12-21",
+          "index": -18.9292032
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -24.7643612
+          "end": "2026-12-21",
+          "index": -22.9549863
         }
       },
       "source": "WeStock · 国证指数",
@@ -273,18 +273,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": 0.2807618
+          "end": "2026-12-21",
+          "index": -1.0582503
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": 2.1071752
+          "end": "2026-12-21",
+          "index": 0.7437757
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -16.6681194
+          "end": "2026-12-21",
+          "index": -17.7808193
         }
       },
       "source": "中证指数官网",
@@ -297,18 +297,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -4.8129065
+          "end": "2026-12-21",
+          "index": -2.8276314
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": 2.5018225
+          "end": "2026-12-21",
+          "index": 4.6396576
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -24.1163775
+          "end": "2026-12-21",
+          "index": -22.5337064
         }
       },
       "source": "中证指数官网",
@@ -321,18 +321,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -6.6744986
+          "end": "2026-12-21",
+          "index": -6.4333386
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -2.5584088
+          "end": "2026-12-21",
+          "index": -2.3066125
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -19.6781495
+          "end": "2026-12-21",
+          "index": -19.4705919
         }
       },
       "source": "中证指数官网",
@@ -346,18 +346,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -6.6744986
+          "end": "2026-12-21",
+          "index": -6.4333386
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -2.5584088
+          "end": "2026-12-21",
+          "index": -2.3066125
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -19.6781495
+          "end": "2026-12-21",
+          "index": -19.4705919
         }
       },
       "source": "中证指数官网",
@@ -370,18 +370,18 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "start": "2025-12-31",
-          "end": "2026-12-11",
-          "index": -20.4442573
+          "end": "2026-12-21",
+          "index": -19.8732699
         },
         "year": {
           "start": "2025-12-02",
-          "end": "2026-12-11",
-          "index": -17.1494054
+          "end": "2026-12-21",
+          "index": -16.5547701
         },
         "quarter": {
           "start": "2026-09-02",
-          "end": "2026-12-11",
-          "index": -29.6992115
+          "end": "2026-12-21",
+          "index": -29.1946487
         }
       },
       "source": "中证指数官网",
@@ -402,22 +402,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -0.2405774,
-          "excess": 7.3997186,
+          "priceReturn": 0.8821171,
+          "excess": 9.6230932,
           "startClose": 1.247,
-          "endClose": 1.244
+          "endClose": 1.258
         },
         "year": {
-          "priceReturn": 4.0133779,
-          "excess": 10.0207636,
+          "priceReturn": 5.1839465,
+          "excess": 12.3114722,
           "startClose": 1.196,
-          "endClose": 1.244
+          "endClose": 1.258
         },
         "quarter": {
-          "priceReturn": -12.208892,
-          "excess": -8.2662546,
+          "priceReturn": -11.2208892,
+          "excess": -6.1335055,
           "startClose": 1.417,
-          "endClose": 1.244
+          "endClose": 1.258
         }
       },
       "originalNote": "唯一可选(近1年超额12.05%)",
@@ -437,19 +437,19 @@ window.ETFEnhancementComparison = {
       "periods": {
         "ytd": {
           "priceReturn": -3.5175879,
-          "excess": 10.3095675,
+          "excess": 10.3591362,
           "startClose": 0.995,
           "endClose": 0.96
         },
         "year": {
           "priceReturn": -1.1328527,
-          "excess": 11.263776,
+          "excess": 11.3141676,
           "startClose": 0.971,
           "endClose": 0.96
         },
         "quarter": {
           "priceReturn": -9.4339623,
-          "excess": 2.8397932,
+          "excess": 2.8902554,
           "startClose": 1.06,
           "endClose": 0.96
         }
@@ -477,23 +477,23 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -8.5402185,
-          "excess": 5.2869369,
+          "priceReturn": -8.3416087,
+          "excess": 5.5351154,
           "startClose": 1.007,
-          "endClose": 0.921
+          "endClose": 0.923
         },
         "year": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.921,
+          "endClose": 0.923,
           "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "priceReturn": -11.6122841,
-          "excess": 0.6614714,
+          "priceReturn": -11.4203455,
+          "excess": 0.9038722,
           "startClose": 1.042,
-          "endClose": 0.921
+          "endClose": 0.923
         }
       },
       "marketUrl": "https://gu.qq.com/sh562070"
@@ -511,22 +511,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -11.7870722,
-          "excess": 2.0400832,
+          "priceReturn": -11.4068441,
+          "excess": 2.46988,
           "startClose": 1.052,
-          "endClose": 0.928
+          "endClose": 0.932
         },
         "year": {
-          "priceReturn": -8.8408644,
-          "excess": 3.5557643,
+          "priceReturn": -8.4479371,
+          "excess": 3.9990832,
           "startClose": 1.018,
-          "endClose": 0.928
+          "endClose": 0.932
         },
         "quarter": {
-          "priceReturn": -8.5714286,
-          "excess": 3.7023269,
+          "priceReturn": -8.1773399,
+          "excess": 4.1468778,
           "startClose": 1.015,
-          "endClose": 0.928
+          "endClose": 0.932
         }
       },
       "marketUrl": "https://gu.qq.com/sh561990"
@@ -544,22 +544,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -11.2187248,
-          "excess": 2.6084306,
+          "priceReturn": -10.976594,
+          "excess": 2.9001301,
           "startClose": 1.239,
-          "endClose": 1.1
+          "endClose": 1.103
         },
         "year": {
-          "priceReturn": -9.1659785,
-          "excess": 3.2306502,
+          "priceReturn": -8.9182494,
+          "excess": 3.5287709,
           "startClose": 1.211,
-          "endClose": 1.1
+          "endClose": 1.103
         },
         "quarter": {
-          "priceReturn": -14.4634526,
-          "excess": -2.1896971,
+          "priceReturn": -14.2301711,
+          "excess": -1.9059534,
           "startClose": 1.286,
-          "endClose": 1.1
+          "endClose": 1.103
         }
       },
       "marketUrl": "https://gu.qq.com/sz159238"
@@ -577,22 +577,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -8.3591331,
-          "excess": 5.4680223,
+          "priceReturn": -8.4365325,
+          "excess": 5.4401916,
           "startClose": 1.292,
-          "endClose": 1.184
+          "endClose": 1.183
         },
         "year": {
-          "priceReturn": -7.1372549,
-          "excess": 5.2593738,
+          "priceReturn": -7.2156863,
+          "excess": 5.231334,
           "startClose": 1.275,
-          "endClose": 1.184
+          "endClose": 1.183
         },
         "quarter": {
-          "priceReturn": -9.06298,
-          "excess": 3.2107755,
+          "priceReturn": -9.1397849,
+          "excess": 3.1844328,
           "startClose": 1.302,
-          "endClose": 1.184
+          "endClose": 1.183
         }
       },
       "originalNote": "超额5.16%",
@@ -611,22 +611,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -13.5501355,
-          "excess": -1.349283,
+          "priceReturn": -13.1887986,
+          "excess": -0.9264103,
           "startClose": 1.107,
-          "endClose": 0.957
+          "endClose": 0.961
         },
         "year": {
-          "priceReturn": -11.797235,
-          "excess": -0.9271636,
+          "priceReturn": -11.4285714,
+          "excess": -0.4960316,
           "startClose": 1.085,
-          "endClose": 0.957
+          "endClose": 0.961
         },
         "quarter": {
-          "priceReturn": -12.8415301,
-          "excess": -2.5573739,
+          "priceReturn": -12.4772313,
+          "excess": -2.130196,
           "startClose": 1.098,
-          "endClose": 0.957
+          "endClose": 0.961
         }
       },
       "marketUrl": "https://gu.qq.com/sh512030"
@@ -644,22 +644,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -9.5450491,
-          "excess": 5.3062132,
+          "priceReturn": -8.6529884,
+          "excess": 5.9821408,
           "startClose": 1.121,
-          "endClose": 1.014
+          "endClose": 1.024
         },
         "year": {
-          "priceReturn": -6.6298343,
-          "excess": 5.550251,
+          "priceReturn": -5.7090239,
+          "excess": 6.2481481,
           "startClose": 1.086,
-          "endClose": 1.014
+          "endClose": 1.024
         },
         "quarter": {
-          "priceReturn": -14.6464646,
-          "excess": -0.2339831,
+          "priceReturn": -13.8047138,
+          "excess": 0.3905208,
           "startClose": 1.188,
-          "endClose": 1.014
+          "endClose": 1.024
         }
       },
       "originalNote": "规模第一+超额6.12%",
@@ -678,22 +678,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -12.6916525,
-          "excess": 2.1596098,
+          "priceReturn": -12.2657581,
+          "excess": 2.3693711,
           "startClose": 1.174,
-          "endClose": 1.025
+          "endClose": 1.03
         },
         "year": {
-          "priceReturn": -10.5584642,
-          "excess": 1.6216211,
+          "priceReturn": -10.122164,
+          "excess": 1.835008,
           "startClose": 1.146,
-          "endClose": 1.025
+          "endClose": 1.03
         },
         "quarter": {
-          "priceReturn": -15.0787075,
-          "excess": -0.666226,
+          "priceReturn": -14.6644573,
+          "excess": -0.4692227,
           "startClose": 1.207,
-          "endClose": 1.025
+          "endClose": 1.03
         }
       },
       "marketUrl": "https://gu.qq.com/sh561090"
@@ -711,22 +711,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -7.9778831,
-          "excess": 6.8733792,
+          "priceReturn": -7.0300158,
+          "excess": 7.6051134,
           "startClose": 1.266,
-          "endClose": 1.165
+          "endClose": 1.177
         },
         "year": {
-          "priceReturn": -3.1587697,
-          "excess": 9.0213156,
+          "priceReturn": -2.1612635,
+          "excess": 9.7959085,
           "startClose": 1.203,
-          "endClose": 1.165
+          "endClose": 1.177
         },
         "quarter": {
-          "priceReturn": -15.3957879,
-          "excess": -0.9833064,
+          "priceReturn": -14.5243282,
+          "excess": -0.3290936,
           "startClose": 1.377,
-          "endClose": 1.165
+          "endClose": 1.177
         }
       },
       "originalNote": "超额最高(9.57%)",
@@ -745,22 +745,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -9.5980312,
-          "excess": 5.2532311,
+          "priceReturn": -9.4339623,
+          "excess": 5.2011669,
           "startClose": 1.219,
-          "endClose": 1.102
+          "endClose": 1.104
         },
         "year": {
-          "priceReturn": -6.8469992,
-          "excess": 5.3330861,
+          "priceReturn": -6.6779374,
+          "excess": 5.2792346,
           "startClose": 1.183,
-          "endClose": 1.102
+          "endClose": 1.104
         },
         "quarter": {
-          "priceReturn": -12.2611465,
-          "excess": 2.151335,
+          "priceReturn": -12.1019108,
+          "excess": 2.0933238,
           "startClose": 1.256,
-          "endClose": 1.102
+          "endClose": 1.104
         }
       },
       "originalNote": "超额4.69%",
@@ -779,22 +779,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -17.6276771,
-          "excess": -2.7764148,
+          "priceReturn": -17.2981878,
+          "excess": -2.6630586,
           "startClose": 1.214,
-          "endClose": 1.0
+          "endClose": 1.004
         },
         "year": {
-          "priceReturn": -15.4691462,
-          "excess": -3.2890609,
+          "priceReturn": -15.1310228,
+          "excess": -3.1738508,
           "startClose": 1.183,
-          "endClose": 1.0
+          "endClose": 1.004
         },
         "quarter": {
-          "priceReturn": -19.4198227,
-          "excess": -5.0073412,
+          "priceReturn": -19.097502,
+          "excess": -4.9022674,
           "startClose": 1.241,
-          "endClose": 1.0
+          "endClose": 1.004
         }
       },
       "marketUrl": "https://gu.qq.com/sh563550"
@@ -812,22 +812,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -15.4440154,
-          "excess": -0.5927531,
+          "priceReturn": -14.4787645,
+          "excess": 0.1563647,
           "startClose": 1.036,
-          "endClose": 0.876
+          "endClose": 0.886
         },
         "year": {
-          "priceReturn": -12.749004,
-          "excess": -0.5689187,
+          "priceReturn": -11.752988,
+          "excess": 0.204184,
           "startClose": 1.004,
-          "endClose": 0.876
+          "endClose": 0.886
         },
         "quarter": {
-          "priceReturn": -15.0339476,
-          "excess": -0.6214661,
+          "priceReturn": -14.0640155,
+          "excess": 0.1312191,
           "startClose": 1.031,
-          "endClose": 0.876
+          "endClose": 0.886
         }
       },
       "marketUrl": "https://gu.qq.com/sh563600"
@@ -845,22 +845,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -15.0284322,
-          "excess": -0.1771699,
+          "priceReturn": -14.8659626,
+          "excess": -0.2308334,
           "startClose": 1.231,
-          "endClose": 1.046
+          "endClose": 1.048
         },
         "year": {
-          "priceReturn": -12.687813,
-          "excess": -0.5077277,
+          "priceReturn": -12.5208681,
+          "excess": -0.5636961,
           "startClose": 1.198,
-          "endClose": 1.046
+          "endClose": 1.048
         },
         "quarter": {
-          "priceReturn": -16.918189,
-          "excess": -2.5057075,
+          "priceReturn": -16.7593328,
+          "excess": -2.5640982,
           "startClose": 1.259,
-          "endClose": 1.046
+          "endClose": 1.048
         }
       },
       "marketUrl": "https://gu.qq.com/sh563630"
@@ -878,22 +878,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -11.5942029,
-          "excess": 3.2570594,
+          "priceReturn": -10.7085346,
+          "excess": 3.9265946,
           "startClose": 1.242,
-          "endClose": 1.098
+          "endClose": 1.109
         },
         "year": {
-          "priceReturn": -9.0306545,
-          "excess": 3.1494308,
+          "priceReturn": -8.1193041,
+          "excess": 3.8378679,
           "startClose": 1.207,
-          "endClose": 1.098
+          "endClose": 1.109
         },
         "quarter": {
-          "priceReturn": -14.151681,
-          "excess": 0.2608005,
+          "priceReturn": -13.2916341,
+          "excess": 0.9036005,
           "startClose": 1.279,
-          "endClose": 1.098
+          "endClose": 1.109
         }
       },
       "marketUrl": "https://gu.qq.com/sz159240"
@@ -911,22 +911,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -11.5805947,
-          "excess": 1.5288059,
+          "priceReturn": -10.2503912,
+          "excess": 1.7214813,
           "startClose": 1.278,
-          "endClose": 1.13
+          "endClose": 1.147
         },
         "year": {
-          "priceReturn": -5.5973266,
-          "excess": 2.2634027,
+          "priceReturn": -4.1771094,
+          "excess": 2.4773788,
           "startClose": 1.197,
-          "endClose": 1.13
+          "endClose": 1.147
         },
         "quarter": {
-          "priceReturn": -18.8218391,
-          "excess": -2.7484331,
+          "priceReturn": -17.6005747,
+          "excess": -2.6258935,
           "startClose": 1.392,
-          "endClose": 1.13
+          "endClose": 1.147
         }
       },
       "marketUrl": "https://gu.qq.com/sh561550"
@@ -944,22 +944,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -3.8604306,
-          "excess": 9.24897,
+          "priceReturn": -2.0786934,
+          "excess": 9.8931791,
           "startClose": 1.347,
-          "endClose": 1.295
+          "endClose": 1.319
         },
         "year": {
-          "priceReturn": 1.0140406,
-          "excess": 8.8747699,
+          "priceReturn": 2.8861154,
+          "excess": 9.5406036,
           "startClose": 1.282,
-          "endClose": 1.295
+          "endClose": 1.319
         },
         "quarter": {
-          "priceReturn": -16.933932,
-          "excess": -0.860526,
+          "priceReturn": -15.3944836,
+          "excess": -0.4198024,
           "startClose": 1.559,
-          "endClose": 1.295
+          "endClose": 1.319
         }
       },
       "originalNote": "超额断层第一(9.71%)，费率低",
@@ -978,22 +978,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -7.4774775,
-          "excess": 5.6319231,
+          "priceReturn": -6.3963964,
+          "excess": 5.5754761,
           "startClose": 1.11,
-          "endClose": 1.027
+          "endClose": 1.039
         },
         "year": {
-          "priceReturn": -2.5616698,
-          "excess": 5.2990595,
+          "priceReturn": -1.4231499,
+          "excess": 5.2313383,
           "startClose": 1.054,
-          "endClose": 1.027
+          "endClose": 1.039
         },
         "quarter": {
-          "priceReturn": -17.84,
-          "excess": -1.766594,
+          "priceReturn": -16.88,
+          "excess": -1.9053188,
           "startClose": 1.25,
-          "endClose": 1.027
+          "endClose": 1.039
         }
       },
       "originalNote": "超额第三(4.85%)",
@@ -1012,22 +1012,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -7.6977904,
-          "excess": 5.4116102,
+          "priceReturn": -6.7712046,
+          "excess": 5.2006679,
           "startClose": 1.403,
-          "endClose": 1.295
+          "endClose": 1.308
         },
         "year": {
-          "priceReturn": -1.3709063,
-          "excess": 6.489823,
+          "priceReturn": -0.3808073,
+          "excess": 6.2736809,
           "startClose": 1.313,
-          "endClose": 1.295
+          "endClose": 1.308
         },
         "quarter": {
-          "priceReturn": -15.3594771,
-          "excess": 0.7139289,
+          "priceReturn": -14.5098039,
+          "excess": 0.4648773,
           "startClose": 1.53,
-          "endClose": 1.295
+          "endClose": 1.308
         }
       },
       "originalNote": "超额第二(5.60%)",
@@ -1046,22 +1046,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -16.8115942,
-          "excess": -3.7021936,
+          "priceReturn": -16.2318841,
+          "excess": -4.2600116,
           "startClose": 1.38,
-          "endClose": 1.148
+          "endClose": 1.156
         },
         "year": {
-          "priceReturn": -12.165264,
-          "excess": -4.3045347,
+          "priceReturn": -11.5531752,
+          "excess": -4.898687,
           "startClose": 1.307,
-          "endClose": 1.148
+          "endClose": 1.156
         },
         "quarter": {
-          "priceReturn": -16.2654996,
-          "excess": -0.1920936,
+          "priceReturn": -15.681984,
+          "excess": -0.7073028,
           "startClose": 1.371,
-          "endClose": 1.148
+          "endClose": 1.156
         }
       },
       "marketUrl": "https://gu.qq.com/sh561950"
@@ -1079,22 +1079,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -11.6092874,
-          "excess": 1.5001132,
+          "priceReturn": -10.0080064,
+          "excess": 1.9638661,
           "startClose": 1.249,
-          "endClose": 1.104
+          "endClose": 1.124
         },
         "year": {
-          "priceReturn": -6.5989848,
-          "excess": 1.2617445,
+          "priceReturn": -4.9069374,
+          "excess": 1.7475508,
           "startClose": 1.182,
-          "endClose": 1.104
+          "endClose": 1.124
         },
         "quarter": {
-          "priceReturn": -17.054846,
-          "excess": -0.98144,
+          "priceReturn": -15.5522164,
+          "excess": -0.5775352,
           "startClose": 1.331,
-          "endClose": 1.104
+          "endClose": 1.124
         }
       },
       "marketUrl": "https://gu.qq.com/sh560100"
@@ -1112,22 +1112,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -13.1024096,
-          "excess": 0.006991,
+          "priceReturn": -11.9728916,
+          "excess": -0.0010191,
           "startClose": 1.328,
-          "endClose": 1.154
+          "endClose": 1.169
         },
         "year": {
-          "priceReturn": -8.7747036,
-          "excess": -0.9139743,
+          "priceReturn": -7.5889328,
+          "excess": -0.9344446,
           "startClose": 1.265,
-          "endClose": 1.154
+          "endClose": 1.169
         },
         "quarter": {
-          "priceReturn": -15.3338225,
-          "excess": 0.7395835,
+          "priceReturn": -14.2333089,
+          "excess": 0.7413723,
           "startClose": 1.363,
-          "endClose": 1.154
+          "endClose": 1.169
         }
       },
       "marketUrl": "https://gu.qq.com/sh560950"
@@ -1145,22 +1145,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -12.7230411,
-          "excess": 0.8781372,
+          "priceReturn": -11.8696664,
+          "excess": 1.481863,
           "startClose": 1.289,
-          "endClose": 1.125
+          "endClose": 1.136
         },
         "year": {
-          "priceReturn": -9.2009685,
-          "excess": 1.9683243,
+          "priceReturn": -8.3131558,
+          "excess": 2.5994611,
           "startClose": 1.239,
-          "endClose": 1.125
+          "endClose": 1.136
         },
         "quarter": {
-          "priceReturn": -15.7934132,
-          "excess": -2.4834655,
+          "priceReturn": -14.9700599,
+          "excess": -1.9106026,
           "startClose": 1.336,
-          "endClose": 1.125
+          "endClose": 1.136
         }
       },
       "originalNote": "唯一可选(近1年超额2.64%)",
@@ -1179,22 +1179,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -10.4918033,
-          "excess": 8.7224066,
+          "priceReturn": -8.3278689,
+          "excess": 9.2657435,
           "startClose": 1.525,
-          "endClose": 1.365
+          "endClose": 1.398
         },
         "year": {
-          "priceReturn": -7.2059823,
-          "excess": 8.8919029,
+          "priceReturn": -4.9626105,
+          "excess": 9.4521624,
           "startClose": 1.471,
-          "endClose": 1.365
+          "endClose": 1.398
         },
         "quarter": {
-          "priceReturn": -17.5226586,
-          "excess": 1.5687389,
+          "priceReturn": -15.5287009,
+          "excess": 1.9396354,
           "startClose": 1.655,
-          "endClose": 1.365
+          "endClose": 1.398
         }
       },
       "originalNote": "规模最大+超额9.07%，综合最稳",
@@ -1213,22 +1213,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -8.0668605,
-          "excess": 11.1473494,
+          "priceReturn": -6.1046512,
+          "excess": 11.4889612,
           "startClose": 1.376,
-          "endClose": 1.265
+          "endClose": 1.292
         },
         "year": {
-          "priceReturn": -3.2874618,
-          "excess": 12.8104234,
+          "priceReturn": -1.2232416,
+          "excess": 13.1915313,
           "startClose": 1.308,
-          "endClose": 1.265
+          "endClose": 1.292
         },
         "quarter": {
-          "priceReturn": -15.3279786,
-          "excess": 3.7634189,
+          "priceReturn": -13.5207497,
+          "excess": 3.9475866,
           "startClose": 1.494,
-          "endClose": 1.265
+          "endClose": 1.292
         }
       },
       "originalNote": "近1年超额最高(11.76%)",
@@ -1247,22 +1247,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -13.4977287,
-          "excess": 5.7164812,
+          "priceReturn": -10.9020117,
+          "excess": 6.6916007,
           "startClose": 1.541,
-          "endClose": 1.333
+          "endClose": 1.373
         },
         "year": {
-          "priceReturn": -8.9480874,
-          "excess": 7.1497978,
+          "priceReturn": -6.215847,
+          "excess": 8.1989259,
           "startClose": 1.464,
-          "endClose": 1.333
+          "endClose": 1.373
         },
         "quarter": {
-          "priceReturn": -16.8434186,
-          "excess": 2.2479789,
+          "priceReturn": -14.3480973,
+          "excess": 3.120239,
           "startClose": 1.603,
-          "endClose": 1.333
+          "endClose": 1.373
         }
       },
       "marketUrl": "https://gu.qq.com/sh561280"
@@ -1280,22 +1280,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -16.028147,
-          "excess": 3.1860629,
+          "priceReturn": -14.3080532,
+          "excess": 3.2855592,
           "startClose": 1.279,
-          "endClose": 1.074
+          "endClose": 1.096
         },
         "year": {
-          "priceReturn": -11.9672131,
-          "excess": 4.1306721,
+          "priceReturn": -10.1639344,
+          "excess": 4.2508385,
           "startClose": 1.22,
-          "endClose": 1.074
+          "endClose": 1.096
         },
         "quarter": {
-          "priceReturn": -16.1592506,
-          "excess": 2.9321469,
+          "priceReturn": -14.4418423,
+          "excess": 3.026494,
           "startClose": 1.281,
-          "endClose": 1.074
+          "endClose": 1.096
         }
       },
       "marketUrl": "https://gu.qq.com/sz159679"
@@ -1313,22 +1313,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -14.0489914,
-          "excess": 5.1652185,
+          "priceReturn": -11.815562,
+          "excess": 5.7780504,
           "startClose": 1.388,
-          "endClose": 1.193
+          "endClose": 1.224
         },
         "year": {
-          "priceReturn": -10.5697151,
-          "excess": 5.5281701,
+          "priceReturn": -8.2458771,
+          "excess": 6.1688958,
           "startClose": 1.334,
-          "endClose": 1.193
+          "endClose": 1.224
         },
         "quarter": {
-          "priceReturn": -17.9504814,
-          "excess": 1.1409161,
+          "priceReturn": -15.8184319,
+          "excess": 1.6499044,
           "startClose": 1.454,
-          "endClose": 1.193
+          "endClose": 1.224
         }
       },
       "marketUrl": "https://gu.qq.com/sz159677"
@@ -1346,22 +1346,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -9.8226467,
-          "excess": 9.3915632,
+          "priceReturn": -7.4351978,
+          "excess": 10.1584146,
           "startClose": 1.466,
-          "endClose": 1.322
+          "endClose": 1.357
         },
         "year": {
-          "priceReturn": -6.3739377,
-          "excess": 9.7239475,
+          "priceReturn": -3.8951841,
+          "excess": 10.5195888,
           "startClose": 1.412,
-          "endClose": 1.322
+          "endClose": 1.357
         },
         "quarter": {
-          "priceReturn": -14.4890039,
-          "excess": 4.6023936,
+          "priceReturn": -12.225097,
+          "excess": 5.2432393,
           "startClose": 1.546,
-          "endClose": 1.322
+          "endClose": 1.357
         }
       },
       "marketUrl": "https://gu.qq.com/sh561780"
@@ -1379,22 +1379,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -13.1482834,
-          "excess": 6.0659265,
+          "priceReturn": -11.0299489,
+          "excess": 6.5636635,
           "startClose": 1.369,
-          "endClose": 1.189
+          "endClose": 1.218
         },
         "year": {
-          "priceReturn": -9.5129376,
-          "excess": 6.5849476,
+          "priceReturn": -7.3059361,
+          "excess": 7.1088368,
           "startClose": 1.314,
-          "endClose": 1.189
+          "endClose": 1.218
         },
         "quarter": {
-          "priceReturn": -18.3379121,
-          "excess": 0.7534854,
+          "priceReturn": -16.3461538,
+          "excess": 1.1221825,
           "startClose": 1.456,
-          "endClose": 1.189
+          "endClose": 1.218
         }
       },
       "marketUrl": "https://gu.qq.com/sz159685"
@@ -1412,22 +1412,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -16.6666667,
-          "excess": 2.5475432,
+          "priceReturn": -14.9232915,
+          "excess": 2.6703209,
           "startClose": 1.434,
-          "endClose": 1.195
+          "endClose": 1.22
         },
         "year": {
-          "priceReturn": -12.1323529,
-          "excess": 3.9655323,
+          "priceReturn": -10.2941176,
+          "excess": 4.1206553,
           "startClose": 1.36,
-          "endClose": 1.195
+          "endClose": 1.22
         },
         "quarter": {
-          "priceReturn": -16.4919637,
-          "excess": 2.5994338,
+          "priceReturn": -14.7449336,
+          "excess": 2.7234027,
           "startClose": 1.431,
-          "endClose": 1.195
+          "endClose": 1.22
         }
       },
       "marketUrl": "https://gu.qq.com/sh560590"
@@ -1445,22 +1445,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -9.117792,
-          "excess": 9.7846908,
+          "priceReturn": -7.343519,
+          "excess": 9.7723297,
           "startClose": 2.029,
-          "endClose": 1.844
+          "endClose": 1.88
         },
         "year": {
-          "priceReturn": -7.1032746,
-          "excess": 9.0510582,
+          "priceReturn": -5.2896725,
+          "excess": 9.0174825,
           "startClose": 1.985,
-          "endClose": 1.844
+          "endClose": 1.88
         },
         "quarter": {
-          "priceReturn": -18.7307184,
-          "excess": -1.0838834,
+          "priceReturn": -17.1441164,
+          "excess": -1.3115783,
           "startClose": 2.269,
-          "endClose": 1.844
+          "endClose": 1.88
         }
       },
       "originalNote": "规模+超额双第一(10.34%)",
@@ -1479,23 +1479,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -8.8253195,
-          "excess": 10.0771633,
+          "priceReturn": -6.3907486,
+          "excess": 10.7251001,
           "startClose": 1.643,
-          "endClose": 1.498
+          "endClose": 1.538
         },
         "year": {
-          "priceReturn": null,
-          "excess": null,
-          "startClose": null,
-          "endClose": 1.498,
-          "status": "行情未覆盖区间起点"
+          "priceReturn": -4.1147132,
+          "excess": 10.1924418,
+          "startClose": 1.604,
+          "endClose": 1.538
         },
         "quarter": {
-          "priceReturn": -15.6531532,
-          "excess": 1.9936818,
+          "priceReturn": -13.4009009,
+          "excess": 2.4316372,
           "startClose": 1.776,
-          "endClose": 1.498
+          "endClose": 1.538
         }
       },
       "originalNote": "超额9.47%",
@@ -1514,23 +1513,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -15.923913,
-          "excess": 2.9785698,
+          "priceReturn": -13.8586957,
+          "excess": 3.257153,
           "startClose": 1.84,
-          "endClose": 1.547
+          "endClose": 1.585
         },
         "year": {
-          "priceReturn": null,
-          "excess": null,
-          "startClose": null,
-          "endClose": 1.547,
-          "status": "行情未覆盖区间起点"
+          "priceReturn": -11.7483296,
+          "excess": 2.5588254,
+          "startClose": 1.796,
+          "endClose": 1.585
         },
         "quarter": {
-          "priceReturn": -16.5137615,
-          "excess": 1.1330735,
+          "priceReturn": -14.4630329,
+          "excess": 1.3695052,
           "startClose": 1.853,
-          "endClose": 1.547
+          "endClose": 1.585
         }
       },
       "marketUrl": "https://gu.qq.com/sz159553"
@@ -1548,22 +1546,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -15.4471545,
-          "excess": 3.4553283,
+          "priceReturn": -12.5203252,
+          "excess": 4.5955235,
           "startClose": 1.23,
-          "endClose": 1.04
+          "endClose": 1.076
         },
         "year": {
-          "priceReturn": -11.8644068,
-          "excess": 4.289926,
+          "priceReturn": -8.8135593,
+          "excess": 5.4935957,
           "startClose": 1.18,
-          "endClose": 1.04
+          "endClose": 1.076
         },
         "quarter": {
-          "priceReturn": -15.4471545,
-          "excess": 2.1996805,
+          "priceReturn": -12.5203252,
+          "excess": 3.3122129,
           "startClose": 1.23,
-          "endClose": 1.04
+          "endClose": 1.076
         }
       },
       "marketUrl": "https://gu.qq.com/sz159556"
@@ -1584,21 +1582,21 @@ window.ETFEnhancementComparison = {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 1.019,
+          "endClose": 1.016,
           "status": "行情未覆盖区间起点"
         },
         "year": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 1.019,
+          "endClose": 1.016,
           "status": "行情未覆盖区间起点"
         },
         "quarter": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 1.019,
+          "endClose": 1.016,
           "status": "行情未覆盖区间起点"
         }
       },
@@ -1618,22 +1616,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -6.3478261,
-          "excess": 2.2124081,
+          "priceReturn": -5.826087,
+          "excess": 2.8560216,
           "startClose": 1.15,
-          "endClose": 1.077
+          "endClose": 1.083
         },
         "year": {
-          "priceReturn": -5.5263158,
-          "excess": 1.3652657,
+          "priceReturn": -5.0,
+          "excess": 2.01568,
           "startClose": 1.14,
-          "endClose": 1.077
+          "endClose": 1.083
         },
         "quarter": {
-          "priceReturn": -7.5536481,
-          "excess": 0.369656,
+          "priceReturn": -7.0386266,
+          "excess": 1.0074009,
           "startClose": 1.165,
-          "endClose": 1.077
+          "endClose": 1.083
         }
       },
       "contract": [
@@ -1661,21 +1659,21 @@ window.ETFEnhancementComparison = {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.975,
+          "endClose": 0.985,
           "status": "行情未覆盖区间起点"
         },
         "year": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.975,
+          "endClose": 0.985,
           "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "priceReturn": -7.8449905,
-          "excess": 0.0783136,
+          "priceReturn": -6.899811,
+          "excess": 1.1462165,
           "startClose": 1.058,
-          "endClose": 0.975
+          "endClose": 0.985
         }
       },
       "originalNote": "今年超额6.23%",
@@ -1694,22 +1692,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -22.027972,
-          "excess": 5.6387908,
+          "priceReturn": -20.3496503,
+          "excess": 5.8072966,
           "startClose": 1.43,
-          "endClose": 1.115
+          "endClose": 1.139
         },
         "year": {
-          "priceReturn": -17.7121771,
-          "excess": 6.845114,
+          "priceReturn": -15.9409594,
+          "excess": 7.0416116,
           "startClose": 1.355,
-          "endClose": 1.115
+          "endClose": 1.139
         },
         "quarter": {
-          "priceReturn": -27.8783959,
-          "excess": 2.170275,
+          "priceReturn": -26.3260026,
+          "excess": 2.2625702,
           "startClose": 1.546,
-          "endClose": 1.115
+          "endClose": 1.139
         }
       },
       "originalNote": "规模+超额双优(6.72%)",
@@ -1728,22 +1726,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -27.245283,
-          "excess": 0.4214798,
+          "priceReturn": -25.1320755,
+          "excess": 1.0248714,
           "startClose": 1.325,
-          "endClose": 0.964
+          "endClose": 0.992
         },
         "year": {
-          "priceReturn": -24.27337,
-          "excess": 0.2839211,
+          "priceReturn": -22.0738413,
+          "excess": 0.9087297,
           "startClose": 1.273,
-          "endClose": 0.964
+          "endClose": 0.992
         },
         "quarter": {
-          "priceReturn": -29.6863603,
-          "excess": 0.3623106,
+          "priceReturn": -27.6440554,
+          "excess": 0.9445174,
           "startClose": 1.371,
-          "endClose": 0.964
+          "endClose": 0.992
         }
       },
       "originalNote": "低费率",
@@ -1765,21 +1763,21 @@ window.ETFEnhancementComparison = {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.755,
+          "endClose": 0.774,
           "status": "行情未覆盖区间起点"
         },
         "year": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.755,
+          "endClose": 0.774,
           "status": "行情未覆盖区间起点"
         },
         "quarter": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.755,
+          "endClose": 0.774,
           "status": "行情未覆盖区间起点"
         }
       },
@@ -1798,22 +1796,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -19.5077484,
-          "excess": 3.7933858,
+          "priceReturn": -18.2315406,
+          "excess": 3.2250289,
           "startClose": 1.097,
-          "endClose": 0.883
+          "endClose": 0.897
         },
         "year": {
-          "priceReturn": -16.6194523,
-          "excess": 4.2136699,
+          "priceReturn": -15.2974504,
+          "excess": 3.6317528,
           "startClose": 1.059,
-          "endClose": 0.883
+          "endClose": 0.897
         },
         "quarter": {
-          "priceReturn": -24.1408935,
-          "excess": 0.6234677,
+          "priceReturn": -22.9381443,
+          "excess": 0.016842,
           "startClose": 1.164,
-          "endClose": 0.883
+          "endClose": 0.897
         }
       },
       "originalNote": "规模第二+低费率",
@@ -1832,22 +1830,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -17.9807692,
-          "excess": 5.320365,
+          "priceReturn": -16.0576923,
+          "excess": 5.3988772,
           "startClose": 1.04,
-          "endClose": 0.853
+          "endClose": 0.873
         },
         "year": {
-          "priceReturn": -13.925328,
-          "excess": 6.9077942,
+          "priceReturn": -11.9071645,
+          "excess": 7.0220387,
           "startClose": 0.991,
-          "endClose": 0.853
+          "endClose": 0.873
         },
         "quarter": {
-          "priceReturn": -24.7131509,
-          "excess": 0.0512103,
+          "priceReturn": -22.9479259,
+          "excess": 0.0070604,
           "startClose": 1.133,
-          "endClose": 0.853
+          "endClose": 0.873
         }
       },
       "originalNote": "超额最高(6.83%)",
@@ -1866,22 +1864,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -18.7325256,
-          "excess": 4.5686086,
+          "priceReturn": -16.9617894,
+          "excess": 4.4947801,
           "startClose": 1.073,
-          "endClose": 0.872
+          "endClose": 0.891
         },
         "year": {
-          "priceReturn": -16.1538462,
-          "excess": 4.679276,
+          "priceReturn": -14.3269231,
+          "excess": 4.6022801,
           "startClose": 1.04,
-          "endClose": 0.872
+          "endClose": 0.891
         },
         "quarter": {
-          "priceReturn": -25.2144082,
-          "excess": -0.450047,
+          "priceReturn": -23.5849057,
+          "excess": -0.6299194,
           "startClose": 1.166,
-          "endClose": 0.872
+          "endClose": 0.891
         }
       },
       "originalNote": "超额3.34%",
@@ -1903,21 +1901,21 @@ window.ETFEnhancementComparison = {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.791,
+          "endClose": 0.807,
           "status": "行情未覆盖区间起点"
         },
         "year": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.791,
+          "endClose": 0.807,
           "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "priceReturn": -25.0236967,
-          "excess": -0.2593355,
+          "priceReturn": -23.507109,
+          "excess": -0.5521227,
           "startClose": 1.055,
-          "endClose": 0.791
+          "endClose": 0.807
         }
       },
       "marketUrl": "https://gu.qq.com/sz159293"
@@ -1935,22 +1933,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": 1.4357054,
-          "excess": 1.1549436,
+          "priceReturn": 0.8739076,
+          "excess": 1.9321579,
           "startClose": 1.602,
-          "endClose": 1.625
+          "endClose": 1.616
         },
         "year": {
-          "priceReturn": 4.8387097,
-          "excess": 2.7315345,
+          "priceReturn": 4.2580645,
+          "excess": 3.5142888,
           "startClose": 1.55,
-          "endClose": 1.625
+          "endClose": 1.616
         },
         "quarter": {
-          "priceReturn": -18.9526185,
-          "excess": -2.2844991,
+          "priceReturn": -19.4014963,
+          "excess": -1.620677,
           "startClose": 2.005,
-          "endClose": 1.625
+          "endClose": 1.616
         }
       },
       "originalNote": "规模断层第一",
@@ -1969,22 +1967,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -0.9221902,
-          "excess": -1.202952,
+          "priceReturn": -0.8645533,
+          "excess": 0.193697,
           "startClose": 1.735,
-          "endClose": 1.719
+          "endClose": 1.72
         },
         "year": {
-          "priceReturn": 3.1812725,
-          "excess": 1.0740973,
+          "priceReturn": 3.2412965,
+          "excess": 2.4975208,
           "startClose": 1.666,
-          "endClose": 1.719
+          "endClose": 1.72
         },
         "quarter": {
-          "priceReturn": -18.6849574,
-          "excess": -2.016838,
+          "priceReturn": -18.6376537,
+          "excess": -0.8568344,
           "startClose": 2.114,
-          "endClose": 1.719
+          "endClose": 1.72
         }
       },
       "originalNote": "低费率+超额3.08%",
@@ -2003,22 +2001,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -0.279916,
-          "excess": -0.5606778,
+          "priceReturn": -0.489853,
+          "excess": 0.5683973,
           "startClose": 1.429,
-          "endClose": 1.425
+          "endClose": 1.422
         },
         "year": {
-          "priceReturn": 3.4107402,
-          "excess": 1.303565,
+          "priceReturn": 3.1930334,
+          "excess": 2.4492577,
           "startClose": 1.378,
-          "endClose": 1.425
+          "endClose": 1.422
         },
         "quarter": {
-          "priceReturn": -17.6300578,
-          "excess": -0.9619384,
+          "priceReturn": -17.8034682,
+          "excess": -0.0226489,
           "startClose": 1.73,
-          "endClose": 1.425
+          "endClose": 1.422
         }
       },
       "marketUrl": "https://gu.qq.com/sh588370"
@@ -2036,22 +2034,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -10.4395604,
-          "excess": -5.6266539,
+          "priceReturn": -9.1908092,
+          "excess": -6.3631778,
           "startClose": 2.002,
-          "endClose": 1.793
+          "endClose": 1.818
         },
         "year": {
-          "priceReturn": -2.1822149,
-          "excess": -4.6840374,
+          "priceReturn": -0.8183306,
+          "excess": -5.4579882,
           "startClose": 1.833,
-          "endClose": 1.793
+          "endClose": 1.818
         },
         "quarter": {
-          "priceReturn": -27.9051066,
-          "excess": -3.7887291,
+          "priceReturn": -26.8998794,
+          "excess": -4.366173,
           "startClose": 2.487,
-          "endClose": 1.793
+          "endClose": 1.818
         }
       },
       "marketUrl": "https://gu.qq.com/sh588500"
@@ -2069,22 +2067,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -1.4356436,
-          "excess": 3.3772629,
+          "priceReturn": 1.4356436,
+          "excess": 4.263275,
           "startClose": 2.02,
-          "endClose": 1.991
+          "endClose": 2.049
         },
         "year": {
-          "priceReturn": 5.0659631,
-          "excess": 2.5641406,
+          "priceReturn": 8.1266491,
+          "excess": 3.4869915,
           "startClose": 1.895,
-          "endClose": 1.991
+          "endClose": 2.049
         },
         "quarter": {
-          "priceReturn": -21.7374214,
-          "excess": 2.3789561,
+          "priceReturn": -19.4575472,
+          "excess": 3.0761592,
           "startClose": 2.544,
-          "endClose": 1.991
+          "endClose": 2.049
         }
       },
       "originalNote": "超额为正(2.95%)",
@@ -2106,21 +2104,21 @@ window.ETFEnhancementComparison = {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.725,
+          "endClose": 0.743,
           "status": "行情未覆盖区间起点"
         },
         "year": {
           "priceReturn": null,
           "excess": null,
           "startClose": null,
-          "endClose": 0.725,
+          "endClose": 0.743,
           "status": "行情未覆盖区间起点"
         },
         "quarter": {
-          "priceReturn": -20.9378408,
-          "excess": -1.2596913,
+          "priceReturn": -18.9749182,
+          "excess": 0.4956737,
           "startClose": 0.917,
-          "endClose": 0.725
+          "endClose": 0.743
         }
       },
       "marketUrl": "https://gu.qq.com/sh589280"
@@ -2138,22 +2136,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -6.0747664,
-          "excess": 0.5997322,
+          "priceReturn": -7.3831776,
+          "excess": -0.949839,
           "startClose": 1.07,
-          "endClose": 1.005
+          "endClose": 0.991
         },
         "year": {
-          "priceReturn": -0.7897335,
-          "excess": 1.7686753,
+          "priceReturn": -2.171767,
+          "excess": 0.1348455,
           "startClose": 1.013,
-          "endClose": 1.005
+          "endClose": 0.991
         },
         "quarter": {
-          "priceReturn": -23.97882,
-          "excess": -4.3006705,
+          "priceReturn": -25.0378215,
+          "excess": -5.5672296,
           "startClose": 1.322,
-          "endClose": 1.005
+          "endClose": 0.991
         }
       },
       "originalNote": "超额1.56%",
@@ -2172,22 +2170,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -4.5391061,
-          "excess": 2.1353925,
+          "priceReturn": -4.3296089,
+          "excess": 2.1037297,
           "startClose": 1.432,
-          "endClose": 1.367
+          "endClose": 1.37
         },
         "year": {
-          "priceReturn": 0.5147059,
-          "excess": 3.0731147,
+          "priceReturn": 0.7352941,
+          "excess": 3.0419066,
           "startClose": 1.36,
-          "endClose": 1.367
+          "endClose": 1.37
         },
         "quarter": {
-          "priceReturn": -20.3379953,
-          "excess": -0.6598458,
+          "priceReturn": -20.1631702,
+          "excess": -0.6925783,
           "startClose": 1.716,
-          "endClose": 1.367
+          "endClose": 1.37
         }
       },
       "originalNote": "超额最高(4.14%)",
@@ -2206,22 +2204,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -10.1038716,
-          "excess": -3.429373,
+          "priceReturn": -9.2540132,
+          "excess": -2.8206746,
           "startClose": 1.059,
-          "endClose": 0.952
+          "endClose": 0.961
         },
         "year": {
-          "priceReturn": -6.0217177,
-          "excess": -3.4633089,
+          "priceReturn": -5.1332675,
+          "excess": -2.826655,
           "startClose": 1.013,
-          "endClose": 0.952
+          "endClose": 0.961
         },
         "quarter": {
-          "priceReturn": -19.3220339,
-          "excess": 0.3561156,
+          "priceReturn": -18.559322,
+          "excess": 0.9112699,
           "startClose": 1.18,
-          "endClose": 0.952
+          "endClose": 0.961
         }
       },
       "marketUrl": "https://gu.qq.com/sh588690"
@@ -2239,22 +2237,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -9.9921322,
-          "excess": -3.3176336,
+          "priceReturn": -9.5987411,
+          "excess": -3.1654025,
           "startClose": 1.271,
-          "endClose": 1.144
+          "endClose": 1.149
         },
         "year": {
-          "priceReturn": -4.8252912,
-          "excess": -2.2668824,
+          "priceReturn": -4.4093178,
+          "excess": -2.1027053,
           "startClose": 1.202,
-          "endClose": 1.144
+          "endClose": 1.149
         },
         "quarter": {
-          "priceReturn": -16.1904762,
-          "excess": 3.4876733,
+          "priceReturn": -15.8241758,
+          "excess": 3.6464161,
           "startClose": 1.365,
-          "endClose": 1.144
+          "endClose": 1.149
         }
       },
       "originalNote": "唯一可选(超额缺失)",
@@ -2273,22 +2271,22 @@ window.ETFEnhancementComparison = {
       },
       "periods": {
         "ytd": {
-          "priceReturn": -20.0673401,
-          "excess": 0.3769172,
+          "priceReturn": -19.4612795,
+          "excess": 0.4119904,
           "startClose": 1.485,
-          "endClose": 1.187
+          "endClose": 1.196
         },
         "year": {
-          "priceReturn": -16.4084507,
-          "excess": 0.7409547,
+          "priceReturn": -15.7746479,
+          "excess": 0.7801222,
           "startClose": 1.42,
-          "endClose": 1.187
+          "endClose": 1.196
         },
         "quarter": {
-          "priceReturn": -29.007177,
-          "excess": 0.6920345,
+          "priceReturn": -28.4688995,
+          "excess": 0.7257492,
           "startClose": 1.672,
-          "endClose": 1.187
+          "endClose": 1.196
         }
       },
       "originalNote": "唯一可选(合计费率最低0.55%)",
